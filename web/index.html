@@ -7,7 +7,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796585909">
+<link rel="stylesheet" href="estilos.css?v=1796587638">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -155,6 +155,13 @@
 <div class="botones" id="b-terr" aria-label="Año"></div>
 <div class="grafico" id="g-ccaa"></div>
 <p class="nota">AEAT, Estadística de los declarantes del IRPF por municipios (datos base en Excel). La línea discontinua es el total del régimen común.</p>
+<p class="titulo-graf" id="tit-mapa-ccaa">Mapa por comunidad</p>
+<div class="botones" id="b-ccaa-medida" aria-label="Medida">
+  <button type="button" data-m="tasa" aria-pressed="true">% que deduce cuota</button>
+  <button type="button" data-m="num" aria-pressed="false">Número de declaraciones con cuota</button>
+</div>
+<div class="grafico" id="g-mapa-ccaa"></div>
+<p class="nota" id="nota-mapa-ccaa">Rampa por cuantiles: más oscuro = valor más alto. En gris, País Vasco y Navarra (régimen foral, sin datos). El número absoluto depende sobre todo del tamaño de cada comunidad: para comparar, mejor el porcentaje.</p>
 <p class="titulo-graf">Por provincias</p>
 <div class="grafico" id="g-mapa-prov"></div>
 <p class="nota">Rampa por cuantiles. En gris, País Vasco y Navarra (régimen foral, sin datos).</p>
@@ -305,9 +312,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796585909"></script>
-<script src="geo_provincias.js?v=1796585909"></script>
-<script src="graficos.js?v=1796585909"></script>
-<script src="app.js?v=1796585909"></script>
+<script src="datos.js?v=1796587638"></script>
+<script src="geo_provincias.js?v=1796587638"></script>
+<script src="graficos.js?v=1796587638"></script>
+<script src="app.js?v=1796587638"></script>
 </body>
 </html>

@@ -86,7 +86,31 @@
           extra: `${ent(r.declaraciones_cuota)} declaraciones · ${n(r.media_cuota, 0)} € de media` };
       });
       G.mapa("g-mapa-prov", window.GEO_PROV, vals);
+      añoTerr = a;
+      pintaMapaCCAA();
     }
+    let añoTerr = añosC[añosC.length - 1], medida = "tasa";
+    function pintaMapaCCAA() {
+      if (!window.GEO_CCAA) return;
+      const vals = { 15: { v: null, nombre: "Navarra" }, 16: { v: null, nombre: "País Vasco" } };
+      D.ccaa.filter((r) => r["año"] === añoTerr).forEach((r) => {
+        vals[r.codigo] = { v: medida === "tasa" ? (r.tasa == null ? null : r.tasa * 100) : r.declaraciones_cuota, nombre: r.nombre,
+          extra: medida === "tasa" ? `${ent(r.declaraciones_cuota)} declaraciones con cuota` : `${pct(r.tasa)} de las declaraciones con rentas del trabajo` };
+      });
+      const fmt = medida === "tasa" ? (v) => n(v, 1) + " %" : (v) => ent(v) + " declaraciones";
+      const fmtLeg = medida === "tasa" ? (v) => n(v, 1) : (v) => (v >= 1e5 ? n(v / 1000, 0) + " mil" : n(v / 1000, 1) + " mil");
+      G.mapa("g-mapa-ccaa", window.GEO_CCAA, vals, { fmt, fmtLeg, fuera: ["15", "16"] });
+      document.getElementById("tit-mapa-ccaa").textContent = (medida === "tasa" ?
+        "% de declaraciones con rentas del trabajo que deducen cuota sindical, por comunidad, " :
+        "Declaraciones con cuota sindical, por comunidad, ") + añoTerr;
+    }
+    document.getElementById("b-ccaa-medida").addEventListener("click", (e) => {
+      if (!e.target.dataset.m) return;
+      medida = e.target.dataset.m;
+      document.querySelectorAll("#b-ccaa-medida button").forEach((b) => b.setAttribute("aria-pressed", b === e.target));
+      pintaMapaCCAA();
+    });
+    cargar("geo_ccaa.js").then(() => G.registrar(pintaMapaCCAA));
     botones("b-terr", añosC, pintaTerr);
   }
 

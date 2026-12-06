@@ -21,6 +21,7 @@ from shapely.affinity import translate
 
 sys.path.insert(0, str(Path(__file__).parent))
 from cifras import calcular  # noqa: E402
+from territorio import PROV_CCAA  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 GEO = ROOT / "data" / "raw" / "geo"
@@ -31,10 +32,11 @@ DX, DY = 6.5, 7.6           # traslado de Canarias (grados)
 FUERA = {"01", "20", "48", "31"}  # País Vasco y Navarra: régimen foral (se dibujan en gris)
 
 
-def _proyectar(g: gpd.GeoDataFrame, tol: float):
+def _proyectar(g: gpd.GeoDataFrame, tol: float, trasladar=True):
     g = g.copy()
-    can = g.id.str[:2].isin(CANARIAS)
-    g.loc[can, "geometry"] = g.loc[can, "geometry"].apply(lambda s: translate(s, DX, DY))
+    if trasladar:
+        can = g.id.str[:2].isin(CANARIAS)
+        g.loc[can, "geometry"] = g.loc[can, "geometry"].apply(lambda s: translate(s, DX, DY))
     g["geometry"] = g.geometry.simplify(tol, preserve_topology=True)
     k = np.cos(np.radians(40))
     x0, y0, x1, y1 = -9.6, 34.9, 4.4, 43.9
@@ -78,10 +80,18 @@ def main():
                  "fuera": sorted(FUERA)}
     (W / "datos.js").write_text("window.DATOS = " + json.dumps(d, ensure_ascii=False) + ";\n")
     (W / "geo_provincias.js").write_text("window.GEO_PROV = " + json.dumps(gp) + ";\n")
+    # comunidades: provincias unidas (Canarias ya trasladada antes de unir)
+    cc = prov.copy()
+    can = cc.id.isin(CANARIAS)
+    cc.loc[can, "geometry"] = cc.loc[can, "geometry"].apply(lambda s: translate(s, DX, DY))
+    cc["id"] = cc.id.map(PROV_CCAA)
+    cc = cc.dissolve("id").reset_index()
+    gc, _, _ = _proyectar(cc, 0.01, trasladar=False)
+    (W / "geo_ccaa.js").write_text("window.GEO_CCAA = " + json.dumps(gc) + ";\n")
     mun = gpd.read_file(GEO / "es_municipios.topojson", layer="municipalities")
     gm, _, _ = _proyectar(mun, 0.004)
     (W / "geo_municipios.js").write_text("window.GEO_MUN = " + json.dumps(gm) + ";\n")
-    for f in ["datos.js", "geo_provincias.js", "geo_municipios.js"]:
+    for f in ["datos.js", "geo_provincias.js", "geo_ccaa.js", "geo_municipios.js"]:
         print(f, round((W / f).stat().st_size / 1e6, 2), "MB")
 
 

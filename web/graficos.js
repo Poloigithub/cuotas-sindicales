@@ -196,7 +196,7 @@
     for (const cod in geo) {
       if (o.filtro && !o.filtro(cod)) continue;
       const d = valores[cod];
-      const fuera = foral && M.fuera.includes(cod.slice(0, 2));
+      const fuera = foral && (o.fuera || M.fuera).includes(cod.slice(0, 2));
       const fill = fuera || !d || d.v == null ? css("--sin-dato") :
         o.categorias ? (o.categorias[d.v]?.color || css("--sin-dato")) : css(`--seq-${clase(d.v)}`);
       const p = el("path", { d: geo[cod], fill, stroke: "#ffffff", "stroke-width": o.borde ?? 0.6,
@@ -284,7 +284,7 @@
       return;
     }
     lg.innerHTML = lims.slice(0, 7).map((a, i) =>
-      `<span><i style="background:${css(`--seq-${i + 1}`)}"></i>${num(a, 1)}–${num(lims[i + 1], 1)}</span>`).join("") +
+      `<span><i style="background:${css(`--seq-${i + 1}`)}"></i>${(o.fmtLeg || ((v) => num(v, 1)))(a)}–${(o.fmtLeg || ((v) => num(v, 1)))(lims[i + 1])}</span>`).join("") +
       `<span><i style="background:${css("--sin-dato")}"></i>${o.etqSinDato || "sin dato / foral"}</span>`;
     c.append(lg);
   }
