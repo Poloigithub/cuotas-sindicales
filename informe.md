@@ -10,7 +10,7 @@ Fuentes: AEAT (Estadística de los declarantes del IRPF; estadística por munici
 2. **Caída hasta 2016 y subida después.** −3,2 % entre 2013 y 2016; +27,4 % entre 2016 y 2024, por encima del empleo asalariado (+21,7 %) pero en línea con las declaraciones con rentas del trabajo (+25,8 %). La tasa sobre declaraciones con rentas del trabajo oscila solo entre el 9,7 % (2020) y el 10,7 % (2013).
 3. **La cifra fiscal está al nivel de la afiliación de la OCDE, pero sin su tendencia a la baja.** La OCDE pasa del 16,1 % (2013) al 12,5 % (2023); la ratio fiscal, del 14,1 % al 13,2 %. Desde 2021 hay más declaraciones con cuota que afiliados estimados por la OCDE (+6 % en 2023). No son medidas equivalentes (ver «Marco»).
 4. **Hacienda no conoce la cuota sindical.** No está en el modelo 190 que presentan las empresas ni en ningún otro modelo informativo, así que el borrador no la trae y hay que anotarla a mano (casilla 0014).
-5. **Renta: forma de U invertida.** La tasa es máxima entre 30.000 y 60.000 € (17,7 % en 2024) y mínima por debajo de 12.000 € (1–5 %). Por encima de 150.000 € vuelve a bajar (5,8 %).
+5. **Renta: forma de U invertida, estable en el tiempo.** La tasa es máxima entre 30.000 y 60.000 € (17,7 % en 2024) y mínima por debajo de 12.000 € (1–5 %). Por encima de 150.000 € vuelve a bajar (5,8 %). Las caídas por tramo nominal desde 2013 (21.000–30.000 €: del 18,1 % al 12,4 %) son sobre todo deriva de tramo por la subida de salarios; por posición en la escala de rentas el perfil apenas cambia, salvo una bajada en el 10 % más alto (del 17,5 % al 15,3 %).
 6. **Las mujeres ya deducen cuota más que los hombres.** En las declaraciones individuales, 10,2 % frente a 12,0 % en 2013; se igualan en 2021 (10,4 %) y en 2024 las mujeres quedan por encima (10,7 % frente a 10,3 %). Su cuota media es menor (141 € frente a 154 €).
 7. **La población extranjera casi no aparece.** El 2,5 % de las declaraciones de personas extranjeras deduce cuota, frente al 10,8 % de las de nacionalidad española. La brecha es estable en toda la serie.
 8. **La cuota media baja en términos reales.** 148 € en 2024; en euros de 2024 era de 156 € en 2013 y llegó a 166 € en 2019. La inflación de 2022–2023 la recortó un 9 %.
@@ -107,6 +107,28 @@ El detalle de la norma (art. 19.2.d y art. 96 de la Ley del IRPF, modelo 190) es
 - El 43 % de las declaraciones con cuota está en el tramo de 30.000 a 60.000 €, y el 76 % entre 21.000 y 150.000 €.
 - La tasa baja en las rentas bajas es coherente con dos causas que no se pueden separar: menos afiliación en el empleo precario y ningún ahorro fiscal para quien no paga IRPF (art. 96: con un pagador no hay obligación de declarar por debajo de 22.000 €).
 - Los tramos están en euros corrientes: entre años, compárese la forma de la curva, no un tramo concreto.
+
+### Evolución por renta, 2013–2024
+
+Los tramos de la AEAT están en **euros corrientes**: con la subida de salarios, las declaraciones se desplazan hacia tramos más altos (el percentil 70 de las declaraciones con rentas del trabajo pasa de unos 24.000 € a unos 31.000 €). Por eso la serie se mira de dos formas.
+
+- **Por tramo nominal, la tasa cae en las rentas medias-bajas**: de 21.000 a 30.000 €, del 18,1 % (2013) al 12,4 % (2024); de 12.000 a 21.000 €, del 11,2 % al 8,8 %; de 30.000 a 60.000 €, del 19,3 % al 17,7 %. Sube algo de 60.000 a 150.000 € (del 14,3 % al 15,3 %).
+- **Pero es sobre todo deriva de tramo.** El tramo de 30.000-60.000 € reunía el 28 % de las declaraciones con cuota en 2013 y el 43 % en 2024; el de 12.000-21.000 €, del 28 % al 14 %. Si en 2024 cada tramo conservara la tasa de 2013, la tasa total sería del 11,9 %; si se conservara el reparto de 2013, del 9,0 %. Los dos efectos casi se anulan: la tasa total pasa del 10,7 % al 10,2 %.
+- **Por posición en la escala de rentas, el perfil es casi fijo.** Percentiles de declaraciones con rentas del trabajo de cada año (cada tramo se reparte de forma uniforme entre los percentiles que cubre; es una aproximación):
+
+| Posición | 2013 | 2016 | 2019 | 2022 | 2024 |
+|---|---:|---:|---:|---:|---:|
+| 0–30 % | 3,0 % | 2,3 % | 2,5 % | 2,9 % | 2,9 % |
+| 30–50 % | 8,6 % | 8,2 % | 8,2 % | 8,9 % | 8,5 % |
+| 50–70 % | 13,0 % | 12,5 % | 12,4 % | 12,5 % | 12,8 % |
+| 70–90 % | 18,6 % | 17,8 % | 17,1 % | 17,5 % | 17,7 % |
+| 90–100 % | 17,5 % | 16,8 % | 16,0 % | 15,6 % | 15,3 % |
+
+- El máximo está siempre en el 70–90 % de la escala. **El único cambio sostenido es la bajada en el 10 % de rentas más altas** (del 17,5 % al 15,3 %). La mitad de abajo no cambia.
+
+![Evolución por renta](outputs/figuras/f18_renta_evolucion.png)
+
+*Fuente: AEAT, Estadística de los declarantes del IRPF, 2013–2024. Régimen común. Tablas: `outputs/tablas/tasa_por_tramo.csv`, `tasa_por_percentil.csv`.*
 
 ### Por sexo
 

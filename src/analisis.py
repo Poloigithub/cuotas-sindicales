@@ -153,6 +153,63 @@ def fig_tramos(t: pd.DataFrame):
     estilo.guardar(fig, F / "f05_tasa_por_tramo")
 
 
+# --------------------------------------------- evolución del perfil por renta
+BANDAS = [(0, .3), (.3, .5), (.5, .7), (.7, .9), (.9, 1)]
+
+
+def tramos_evolucion(t: pd.DataFrame) -> dict:
+    """Serie 2013–último año del perfil por renta, de dos formas:
+    1) por tramo nominal (euros corrientes: con la subida de salarios hay deriva de tramo);
+    2) por posición en la distribución (percentiles de declaraciones con rentas del trabajo),
+       repartiendo cada tramo de forma uniforme entre los percentiles que cubre (aproximación).
+    Y una descomposición del cambio de la tasa total en composición y tasas dentro de tramo."""
+    w = t.pivot(index="año", columns="categoria", values="declaraciones_trabajo")[TRAMOS]
+    c = t.pivot(index="año", columns="categoria", values="declaraciones_cuota")[TRAMOS]
+    filas = []
+    for y in w.index:
+        n, k = w.loc[y].values, c.loc[y].values
+        F = np.concatenate([[0], np.cumsum(n) / n.sum()])
+        for a, b in BANDAS:
+            ov = np.clip(np.minimum(F[1:], b) - np.maximum(F[:-1], a), 0, None) / (F[1:] - F[:-1])
+            filas.append(dict(año=int(y), banda=f"P{int(a * 100)}–{int(b * 100)}",
+                              tasa=float((ov * k).sum() / (ov * n).sum())))
+    pc = pd.DataFrame(filas)
+    pc.to_csv(T / "tasa_por_percentil.csv", index=False)
+    y0, y1 = int(w.index.min()), int(w.index.max())
+    W, r = w.div(w.sum(axis=1), axis=0), c / w
+    comp = {"desde": y0, "hasta": y1,
+            "tasa_inicio": float(c.loc[y0].sum() / w.loc[y0].sum()),
+            "tasa_fin": float(c.loc[y1].sum() / w.loc[y1].sum()),
+            "fin_con_tasas_inicio": float((W.loc[y1] * r.loc[y0]).sum()),   # solo cambia la composición
+            "fin_con_pesos_inicio": float((W.loc[y0] * r.loc[y1]).sum()),   # solo cambian las tasas
+            "pct_cuota_30_60_inicio": float(c.loc[y0, "(30 - 60]"] / c.loc[y0].sum()),
+            "pct_cuota_30_60_fin": float(c.loc[y1, "(30 - 60]"] / c.loc[y1].sum()),
+            "pct_cuota_12_21_inicio": float(c.loc[y0, "(12 - 21]"] / c.loc[y0].sum()),
+            "pct_cuota_12_21_fin": float(c.loc[y1, "(12 - 21]"] / c.loc[y1].sum())}
+    (T / "tramos_composicion.json").write_text(json.dumps(comp, indent=1))
+    return {"percentiles": pc, "composicion": comp}
+
+
+def fig_tramos_evolucion(t: pd.DataFrame, ev: dict):
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(10, 4.2), sharey=True)
+    for i, k in enumerate(["(12 - 21]", "(21 - 30]", "(30 - 60]", "(60 - 150]"]):
+        q = t[t.categoria == k]
+        a1.plot(q.año, q.tasa * 100, color=estilo.SERIES[i], label=k.replace("(", "").replace("]", "") + " mil €")
+    a1.set_title("Por tramo (euros corrientes)")
+    a1.legend(fontsize=8)
+    pc = ev["percentiles"]
+    for i, (bnd, q) in enumerate(pc.groupby("banda", sort=False)):
+        a2.plot(q.año, q.tasa * 100, color=estilo.SERIES[i], label=bnd)
+    a2.set_title("Por posición en la distribución de rentas")
+    a2.legend(fontsize=8)
+    a1.set_ylim(0, None)
+    a1.set_ylabel("% con cuota sindical")
+    estilo.pie(fig, f"{FUENTE_IRPF}. Percentiles de declaraciones con rentas del trabajo; cada tramo se reparte "
+                    f"de forma uniforme entre los percentiles que cubre (aproximación). {estilo.NOTA_RC}")
+    fig.subplots_adjust(bottom=0.18)
+    estilo.guardar(fig, F / "f18_renta_evolucion")
+
+
 def grupo(d: pd.DataFrame, desag: str, cats: list[str]) -> pd.DataFrame:
     q = d[(d.nivel_territorial == "nacional") & (d.desagregacion == desag)
           & d.variable.isin(["cuota_sindical", "ingresos_integros_trabajo"]) & d.categoria.isin(cats)]
@@ -242,7 +299,7 @@ def _j(df: pd.DataFrame, cols) -> list[dict]:
     return json.loads(df[cols].to_json(orient="records", force_ascii=False))
 
 
-def exportar_web(e, t_tramo, sexo, nac, terr, sc=None, cp=None):
+def exportar_web(e, t_tramo, sexo, nac, terr, sc=None, cp=None, ev_renta=None):
     m = pd.read_csv(T / "marco_nacional.csv", index_col=0)
     datos = {
         "evolucion": _j(e.reset_index().rename(columns={"index": "año"}),
@@ -252,6 +309,8 @@ def exportar_web(e, t_tramo, sexo, nac, terr, sc=None, cp=None):
                          "afiliacion_ocde_pct"]),
         "marco": json.loads(m.reset_index().rename(columns={"index": "año"}).to_json(orient="records")),
         "tramos": _j(t_tramo, ["año", "categoria", "tasa", "media_cuota", "declaraciones_cuota"]),
+        "renta_percentiles": _j(ev_renta["percentiles"], ["año", "banda", "tasa"]) if ev_renta else None,
+        "renta_composicion": ev_renta["composicion"] if ev_renta else None,
         "sexo": _j(sexo, ["año", "categoria", "tasa", "media_cuota", "cuota_sindical"]),
         "nacionalidad": _j(nac, ["año", "categoria", "tasa", "media_cuota", "cuota_sindical"]),
     }
@@ -281,6 +340,8 @@ def main():
     fig_marco(e)
     t = tramos(d)
     fig_tramos(t)
+    ev_renta = tramos_evolucion(t)
+    fig_tramos_evolucion(t, ev_renta)
     sexo = grupo(d, "sexo", ["Varón", "Mujer"])
     fig_grupo(sexo, "f06_tasa_sexo", "% de declaraciones individuales con cuota sindical, por sexo",
               "Solo declaraciones individuales (las conjuntas, aparte).")
@@ -301,7 +362,7 @@ def main():
         fig_castello(cp)
     if terr is not None:
         mapas_castellon(terr, cp)
-    exportar_web(e, t, sexo, nac, terr, sc, cp)
+    exportar_web(e, t, sexo, nac, terr, sc, cp, ev_renta)
     print(e.round(3).to_string())
 
 

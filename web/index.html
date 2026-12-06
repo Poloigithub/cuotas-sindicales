@@ -7,7 +7,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796585398">
+<link rel="stylesheet" href="estilos.css?v=1796585909">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -112,13 +112,22 @@
 
 <section id="renta">
 <h2><span class="num">5.</span>Deducen cuota sobre todo las rentas medias</h2>
-<p class="entradilla">La tasa sube con la renta hasta los 60.000 € y luego baja. Las rentas bajas casi no deducen la cuota.</p>
+<p class="entradilla">La tasa sube con la renta hasta los 60.000 € y luego baja. Las rentas bajas casi no deducen la cuota. Y el perfil apenas ha cambiado desde 2013, salvo una bajada lenta en las rentas más altas.</p>
 <p class="titulo-graf">% de declaraciones con rentas del trabajo que deducen cuota sindical, por renta</p>
 <div class="botones" id="b-tramos" aria-label="Año"></div>
 <div class="grafico" id="g-tramos"></div>
 <p class="nota">AEAT. Tramos de rendimientos e imputaciones de la declaración, en miles de euros corrientes. Se omite el tramo de más de 601.000 €.</p>
 <p>En las rentas de 30.000 a 60.000 €, casi <b>una de cada cinco</b> declaraciones deduce cuota sindical. Por debajo de 12.000 €, menos de una de cada veinte. Encaja con dos explicaciones que no se excluyen: la afiliación es menor en el empleo precario y mal pagado, y a quien no paga IRPF la deducción no le ahorra nada, así que tiene menos motivos para anotarla.</p>
-<p>Los tramos están en euros corrientes: con la subida de salarios, cada año hay más declaraciones en los tramos altos. Por eso conviene comparar la forma de la curva, no un tramo concreto entre años.</p>
+<h3 id="renta-evolucion">¿Ha cambiado con los años?</h3>
+<p>A primera vista, sí: en los tramos de 12.000 a 30.000 € la tasa cae mucho. Entre 21.000 y 30.000 € pasa del <span data-c="tramo_21_30_ini">18,1 %</span> en <span data-c="renta_desde">2013</span> al <span data-c="tramo_21_30_fin">12,4 %</span> en <span data-c="año">2024</span>, y entre 12.000 y 21.000 €, del <span data-c="tramo_12_21_ini">11,2 %</span> al <span data-c="tramo_12_21_fin">8,8 %</span>. Pero la tasa total apenas se mueve (<span data-c="renta_tasa_ini">10,7 %</span> y <span data-c="tasa_rc">10,2 %</span>). ¿Cómo puede ser?</p>
+<p>Porque <b>los tramos están en euros corrientes y los sueldos suben</b>. Con la subida de salarios, muchas declaraciones que en 2013 estaban en el tramo de 21.000-30.000 € hoy están en el de 30.000-60.000 € (el 70 % de la escala de rentas pasó de unos 24.000 € a unos 31.000 €). Las declaraciones con cuota se han desplazado hacia arriba: el tramo de 30.000-60.000 € reunía el <span data-c="cuota_30_60_ini">28 %</span> de todas en <span data-c="renta_desde">2013</span> y el <span data-c="cuota_30_60_fin">43 %</span> en <span data-c="año">2024</span>; el de 12.000-21.000 €, del <span data-c="cuota_12_21_ini">28 %</span> al <span data-c="cuota_12_21_fin">14 %</span>. Si en <span data-c="año">2024</span> cada tramo mantuviera la tasa de <span data-c="renta_desde">2013</span>, la tasa total sería del <span data-c="renta_con_tasas_ini">11,9 %</span>; si se mantuviera el reparto de declaraciones de <span data-c="renta_desde">2013</span>, del <span data-c="renta_con_pesos_ini">9,0 %</span>. Los dos efectos casi se compensan.</p>
+<p class="titulo-graf">% que deduce cuota sindical, por tramo de renta (euros corrientes)</p>
+<div class="grafico" id="g-tramos-serie"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF, 2013-2024. Tramos de rendimientos e imputaciones, en miles de euros corrientes.</p>
+<p>Para comparar de verdad hay que mirar la <b>posición en la escala de rentas</b>, no el tramo en euros. Ordenando cada año las declaraciones de menor a mayor renta, el perfil es casi el mismo en doce años. Las que más deducen son las del 70-90 % de la escala (<span data-c="pct_p70_ini">18,6 %</span> en <span data-c="renta_desde">2013</span>, <span data-c="pct_p70_fin">17,7 %</span> en <span data-c="año">2024</span>). La mitad de abajo no cambia (del <span data-c="pct_p30_ini">8,6 %</span> al <span data-c="pct_p30_fin">8,5 %</span> en el 30-50 %). El único cambio claro está arriba: en el <b>10 % de rentas más altas</b> la tasa baja de forma continua, del <span data-c="pct_p90_ini">17,5 %</span> al <span data-c="pct_p90_fin">15,3 %</span>.</p>
+<p class="titulo-graf">% que deduce cuota sindical, por posición en la escala de rentas</p>
+<div class="grafico" id="g-percentiles"></div>
+<p class="nota">Percentiles de las declaraciones con rentas del trabajo de cada año (P70-90 = entre el 70 % y el 90 % de la escala, de menor a mayor renta). La AEAT solo publica tramos, así que cada tramo se reparte de forma uniforme entre los percentiles que cubre: es una aproximación. La unidad es la declaración.</p>
 </section>
 
 <section id="sexo">
@@ -296,9 +305,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796585398"></script>
-<script src="geo_provincias.js?v=1796585398"></script>
-<script src="graficos.js?v=1796585398"></script>
-<script src="app.js?v=1796585398"></script>
+<script src="datos.js?v=1796585909"></script>
+<script src="geo_provincias.js?v=1796585909"></script>
+<script src="graficos.js?v=1796585909"></script>
+<script src="app.js?v=1796585909"></script>
 </body>
 </html>

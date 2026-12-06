@@ -175,6 +175,22 @@
   }
 
 
+  // 5b. evolución del perfil por renta
+  {
+    const sel = ["(12 - 21]", "(21 - 30]", "(30 - 60]", "(60 - 150]"];
+    G.registrar(() => G.lineas("g-tramos-serie", sel.map((k, i) => ({
+      nombre: k.replace(/[()\]]/g, "").replace(" - ", "-") + " mil €",
+      puntos: D.tramos.filter((r) => r.categoria === k).map((r) => [r["año"], r.tasa * 100]) })),
+      { ymin: 0, ymax: 22, fmt: (v) => n(v, 0) + " %", fmtTip: (v) => n(v, 1) + " %", fmtFinal: (v) => n(v, 1) + " %" }));
+    if (D.renta_percentiles) {
+      const bandas = [...new Set(D.renta_percentiles.map((r) => r.banda))];
+      G.registrar(() => G.lineas("g-percentiles", bandas.map((b) => ({
+        nombre: b.replace("P", "") + " %",
+        puntos: D.renta_percentiles.filter((r) => r.banda === b).map((r) => [r["año"], r.tasa * 100]) })),
+        { ymin: 0, ymax: 22, fmt: (v) => n(v, 0) + " %", fmtTip: (v) => n(v, 1) + " %", fmtFinal: (v) => n(v, 1) + " %" }));
+    }
+  }
+
   // 12-14. profundización: denominadores, composición, delegados, municipios, 2020, convergencia
   const PR = D.profundizar;
   if (PR) {

@@ -46,6 +46,23 @@ def calcular() -> dict[str, str]:
     t = t[t.año == y].set_index("categoria").tasa
     c["tasa_30_60"] = pct(t["(30 - 60]"])
 
+    # evolución del perfil por renta
+    ta = pd.read_csv(T / "tasa_por_tramo.csv")
+    y0 = int(ta.año.min())
+    tr = ta.set_index(["año", "categoria"]).tasa
+    c["renta_desde"] = str(y0)
+    for k, cat in {"12_21": "(12 - 21]", "21_30": "(21 - 30]", "30_60": "(30 - 60]", "60_150": "(60 - 150]"}.items():
+        c[f"tramo_{k}_ini"], c[f"tramo_{k}_fin"] = pct(tr[(y0, cat)]), pct(tr[(y, cat)])
+    pc = pd.read_csv(T / "tasa_por_percentil.csv").set_index(["año", "banda"]).tasa
+    for k, b in {"p0": "P0–30", "p30": "P30–50", "p50": "P50–70", "p70": "P70–90", "p90": "P90–100"}.items():
+        c[f"pct_{k}_ini"], c[f"pct_{k}_fin"] = pct(pc[(y0, b)]), pct(pc[(y, b)])
+    co = json.loads((T / "tramos_composicion.json").read_text())
+    c["renta_tasa_ini"] = pct(co["tasa_inicio"])
+    c["renta_con_tasas_ini"] = pct(co["fin_con_tasas_inicio"])
+    c["renta_con_pesos_ini"] = pct(co["fin_con_pesos_inicio"])
+    c["cuota_30_60_ini"], c["cuota_30_60_fin"] = pct(co["pct_cuota_30_60_inicio"], 0), pct(co["pct_cuota_30_60_fin"], 0)
+    c["cuota_12_21_ini"], c["cuota_12_21_fin"] = pct(co["pct_cuota_12_21_inicio"], 0), pct(co["pct_cuota_12_21_fin"], 0)
+
     s = pd.read_csv(T / "tasa_por_sexo.csv")
     s = s[s.año == y].set_index("categoria").tasa
     c["tasa_mujer"], c["tasa_hombre"] = pct(s["Mujer"]), pct(s["Varón"])
