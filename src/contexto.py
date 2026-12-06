@@ -1,4 +1,4 @@
-"""Datos de contexto: EPA e IPC (INE) y afiliación sindical (OCDE).
+"""Datos de contexto: EPA, IPC, padrón y censo (INE) y afiliación sindical (OCDE).
 
 Salida: data/processed/contexto_*.csv (medias anuales, formato largo).
 Caché de las respuestas en data/raw/ine/ y data/raw/oecd/.
@@ -32,11 +32,18 @@ OECD = ("https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_TUD_CBC@{flow},
 def _get(url: str, path: Path, binary=False):
     if path.exists():
         return path.read_bytes() if binary else path.read_text(encoding="utf-8")
-    r = requests.get(url, timeout=120, headers={"User-Agent": "cuotas-sindicales-research"})
-    r.raise_for_status()
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(r.content)
-    return r.content if binary else r.text
+    try:
+        r = requests.get(url, timeout=120, headers={"User-Agent": "cuotas-sindicales-research"})
+        r.raise_for_status()
+        contenido = r.content
+    except requests.exceptions.SSLError:
+        # www.ine.es sirve una cadena de certificados incompleta: curl usa los del sistema
+        import subprocess
+        contenido = subprocess.run(["curl", "-sSfL", "--retry", "3", "-A", "cuotas-sindicales-research", url],
+                                   check=True, capture_output=True, timeout=600).stdout
+    path.write_bytes(contenido)
+    return contenido if binary else contenido.decode("utf-8")
 
 
 def ine_tabla(tid: int) -> pd.DataFrame:
@@ -92,9 +99,48 @@ def ocde() -> pd.DataFrame:
     return pd.concat(frames, ignore_index=True)
 
 
+CENSO_CSV = "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/{id}.csv"
+
+
+def poblacion_ccaa() -> pd.DataFrame:
+    """Población residente a 1 de enero por comunidad (INE, Estadística Continua de
+    Población, tabla 56940), ambos sexos, todas las edades."""
+    url = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/56940?nult=12"
+    data = json.loads(_get(url, RAW / "ine" / "tabla_56940.json"))
+    rows = []
+    for serie in data:
+        partes = [x.strip() for x in serie["Nombre"].split(".") if x.strip()]
+        if "Todas las edades" not in partes or "Total" not in partes:
+            continue
+        nombre = [x for x in partes if x not in {"Todas las edades", "Total", "Población", "Número"}][0]
+        for d in serie.get("Data", []):
+            if d.get("FK_Periodo") == 19 or str(d.get("Fecha", "")).startswith("1"):  # 1 de enero
+                rows.append({"nombre": nombre, "año": d["Anyo"], "poblacion": d["Valor"]})
+    return pd.DataFrame(rows).drop_duplicates(["nombre", "año"])
+
+
+def censo_municipios() -> pd.DataFrame:
+    """Censo anual de población (INE, tabla 69999): ocupados por municipio (≥500 hab.),
+    actividad económica y nacionalidad. Formato largo, último año."""
+    from io import StringIO
+    txt = _get(CENSO_CSV.format(id=69999), RAW / "ine" / "censo_69999.csv")
+    d = pd.read_csv(StringIO(txt.lstrip("\ufeff")), sep=";", dtype=str)
+    d.columns = ["municipio", "sexo", "actividad", "nacionalidad", "año", "valor"]
+    d = d[d.sexo == "Total"]
+    d["año"] = d["año"].astype(int)
+    d = d[d.año == d.año.max()]
+    d["codigo_ine"] = d.municipio.str[:5]
+    d["valor"] = pd.to_numeric(d.valor.str.replace(".", "", regex=False).str.replace(",", ".", regex=False),
+                               errors="coerce")
+    return d[["codigo_ine", "municipio", "actividad", "nacionalidad", "año", "valor"]]
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     e = epa(); e.to_csv(OUT / "contexto_epa.csv", index=False)
     i = ipc(); i.to_csv(OUT / "contexto_ipc.csv", index=False)
     o = ocde(); o.to_csv(OUT / "contexto_ocde.csv", index=False)
+    pob = poblacion_ccaa(); pob.to_csv(OUT / "contexto_poblacion_ccaa.csv", index=False)
+    c = censo_municipios(); c.to_parquet(OUT / "contexto_censo_municipios.parquet", index=False)
+    print(pob.tail(3), c.actividad.unique(), c.nacionalidad.unique(), sep="\n")
     print(e.groupby("tabla").size(), i.tail(3), o.groupby(["medida", "pais"]).size().head(20), sep="\n")

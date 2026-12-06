@@ -146,6 +146,31 @@ COLS = ["año", "nivel_territorial", "codigo", "nombre", "ccaa", "provincia", "h
         "casilla", "medida", "valor", "secreto", "fuente_url"]
 
 
+def marcar_entidades(df: pd.DataFrame) -> pd.DataFrame:
+    """Desde 2024 el anexo lista, con el código INE del municipio, algunas entidades menores
+    (p. ej. ALEAS, TORREBELEÑA y VEGUILLAS con el 19092 de Cogolludo). Se conserva una fila
+    por código como «municipio» y las demás pasan a nivel «entidad_menor».
+    Criterio: el nombre que ese código tiene otro año; si no, el que no está en mayúsculas;
+    si no, el de más declarantes con rentas del trabajo."""
+    from territorio import norm
+    m = df[df.nivel_territorial == "municipio"]
+    nombres = m.drop_duplicates(["año", "codigo", "nombre"])[["año", "codigo", "nombre"]]
+    dup = nombres.groupby(["año", "codigo"]).nombre.transform("nunique") > 1
+    if not dup.any():
+        return df
+    otros = nombres[~dup].assign(n=lambda d: d.nombre.map(norm)).groupby("codigo").n.apply(set)
+    tam = (m[(m.medida == "declarantes")].groupby(["año", "codigo", "nombre"]).valor.max())
+    df = df.copy()
+    for (y, cod), g in nombres[dup].groupby(["año", "codigo"]):
+        cand = list(g.nombre)
+        conocido = [n for n in cand if norm(n) in otros.get(cod, set())]
+        minus = [n for n in cand if not n.isupper()]
+        elegido = (conocido or minus or [max(cand, key=lambda n: tam.get((y, cod, n), 0))])[0]
+        resto = (df.año == y) & (df.codigo == cod) & (df.nivel_territorial == "municipio") & (df.nombre != elegido)
+        df.loc[resto, "nivel_territorial"] = "entidad_menor"
+    return df
+
+
 def main(y0=2023, y1=2024):
     allrows = []
     for y in range(y0, y1 + 1):
@@ -156,7 +181,7 @@ def main(y0=2023, y1=2024):
                 allrows += parse_fichero(u, y)
             except Exception as e:  # noqa: BLE001
                 print("  ERROR", u, e, flush=True)
-    df = pd.DataFrame(allrows, columns=COLS)
+    df = marcar_entidades(pd.DataFrame(allrows, columns=COLS))
     OUT.mkdir(parents=True, exist_ok=True)
     df.to_parquet(OUT / "xlsx_municipios_largo.parquet", index=False)
     print(df.groupby(["año", "nivel_territorial"]).codigo.nunique())

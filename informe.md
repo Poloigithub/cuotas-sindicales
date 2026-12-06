@@ -19,6 +19,10 @@ Fuentes: AEAT (Estadística de los declarantes del IRPF; estadística por munici
 10. **Norte alto, Mediterráneo y Madrid bajos (2024).** Por comunidades, la tasa va del 7,7 % de Cataluña y el 8,9 % de Madrid al 15,8 % de La Rioja (Ceuta, 20,9 %). Por provincias, de Girona (5,5 %) a Burgos (17,1 %). Donde la tasa es baja, la cuota media es más alta (156 € en Cataluña).
 11. **El mapa es estable desde 2013.** Solo Asturias (−1,7 puntos) y Aragón (−1,4) bajan más de un punto; Castilla y León es la única que sube claramente (+1,2).
 12. **Municipios: ciudades industriales arriba, coronas ricas abajo.** Entre los municipios con más de 20.000 declaraciones, Avilés (20,3 %), Algeciras (19,8 %) y Burgos (19,1 %) encabezan; Olot (3,5 %), Vic (3,9 %) y Pozuelo de Alarcón (4,1 %) cierran. Madrid capital, 7,8 %; Barcelona, 6,5 %.
+13. **Madrid y Cataluña no están abajo por declarar menos, ni por su renta.** Sobre personas asalariadas (modelo 190) quedan en el 9,5 % y el 8,0 % (régimen común, 11,0 %). Con la tasa nacional de cada tramo de renta tendrían un 11,4 % y un 11,2 %: por encima de la media. Tampoco por su población extranjera: entre las declaraciones españolas también están abajo (8,3 % en Cataluña, 9,5 % en Madrid, frente al 10,8 %).
+14. **Cataluña tiene representación, pero poca cuota deducida**: 15,7 delegados sindicales por 1.000 asalariados, más que Madrid (13,1) o Andalucía (12,4). El empleo público acompaña algo a la tasa (correlación de rangos 0,52), pero tampoco lo explica.
+15. **En los municipios, la tasa forma manchas** (I de Moran 0,58) y baja donde hay más ocupados extranjeros y más empleo agrario. Lo que el modelo no explica sigue agrupado en el mapa (I = 0,51).
+16. **La caída de 2020 es un efecto del denominador** (ERTE: más gente obligada a declarar). Con el denominador de 2019, la tasa de 2020 habría sido del 10,2 %. Las diferencias entre comunidades no se reducen desde 2013 (desviación típica de 2,5 puntos).
 
 ## 1. Marco: empleo, declaraciones y afiliación
 
@@ -269,6 +273,95 @@ Fuente: AEAT, Estadística de los declarantes del IRPF por código postal, 2024:
 *Fuente: AEAT, IRPF por código postal, 2024 (sindicatos y colegios sumados); contornos de CP de inigoflores (2017).*
 
 La AEAT solo publica datos por código postal de los municipios grandes: en la provincia, solo Castelló de la Plana. Los demás códigos postales quedan en gris.
+
+## 5. Por qué difieren los territorios, y qué dice la serie
+
+Esta sección pone a prueba explicaciones de las diferencias territoriales y de la serie. Todo son **asociaciones**: ninguna prueba causas. Código en `src/profundizar.py`; tablas en `outputs/tablas/`.
+
+### ¿Declaran menos en Madrid y Cataluña? (modelo 190)
+
+El modelo 190 (Mercado de trabajo y pensiones en las fuentes tributarias) cuenta **personas** que cobraron algún salario en el año, presenten declaración o no. Con ese denominador el orden no cambia: Madrid queda en el 9,5 % y Cataluña en el 8,0 %, frente al 11,0 % del régimen común, el 20,1 % de La Rioja y el 19,6 % de Asturias. Madrid es además la comunidad con más declaraciones con rentas del trabajo por perceptor (77 % frente al 74 %) y con menos asalariados que cobran en el año menos de un salario mínimo (30 % frente al 37 %). **Declarar menos no explica la tasa baja.**
+
+![Dos denominadores](outputs/figuras/f14_dos_denominadores.png)
+
+*Fuente: AEAT, IRPF y modelo 190, 2024. El modelo 190 cuenta a cualquiera que cobrara algún salario, aunque fuera unos días: por eso da más asalariados (20,6 millones) que la EPA.*
+
+### ¿Renta o nacionalidad? (descomposición)
+
+Tasa esperada = la que tendría cada comunidad con su propia composición (por tramo de rendimientos o por nacionalidad) y la tasa nacional de cada grupo.
+
+- **Por renta**: Madrid tendría un 11,4 % y Cataluña un 11,2 %, **por encima** de la media (10,2 %). Su mezcla de rentas les favorece; lo bajo es la tasa dentro de cada tramo (en 30.000–60.000 €, 13,0 % en Madrid y 13,3 % en Cataluña frente al 17,7 % nacional).
+- **Por nacionalidad**: las declaraciones extranjeras son el 10 % en Cataluña y el 8 % en Madrid (14 % en Baleares, 11 % en Murcia). Con la tasa nacional de españoles y extranjeros, Cataluña estaría en el 10,0 % y Madrid en el 10,2 %, en la media. Y entre las declaraciones de nacionalidad española la tasa sigue baja: 8,3 % en Cataluña y 9,5 % en Madrid, frente al 10,8 % del conjunto. **La población extranjera no explica la diferencia.**
+
+| Comunidad | Tasa real | Esperada por renta | Esperada por nacionalidad | % decl. extranjeras | Tasa decl. españolas |
+|---|---:|---:|---:|---:|---:|
+| La Rioja | 15,7 % | 10,2 % | 10,1 % | 9 % | 16,8 % |
+| Cantabria | 15,3 % | 10,5 % | 10,5 % | 4 % | 15,7 % |
+| Asturias | 15,0 % | 11,0 % | 10,6 % | 3 % | 15,4 % |
+| Castilla y León | 14,0 % | 10,2 % | 10,5 % | 4 % | 14,4 % |
+| Canarias | 12,2 % | 9,4 % | 10,1 % | 9 % | 13,1 % |
+| Castilla-La Mancha | 11,6 % | 9,5 % | 10,3 % | 7 % | 12,2 % |
+| Andalucía | 10,4 % | 8,9 % | 10,3 % | 7 % | 11,0 % |
+| Galicia | 11,3 % | 9,9 % | 10,6 % | 3 % | 11,5 % |
+| Extremadura | 9,8 % | 8,4 % | 10,7 % | 2 % | 10,0 % |
+| C. Valenciana | 9,8 % | 9,6 % | 10,0 % | 10 % | 10,7 % |
+| Murcia | 9,4 % | 9,2 % | 9,9 % | 11 % | 10,4 % |
+| Aragón | 10,5 % | 10,6 % | 10,1 % | 9 % | 11,3 % |
+| Baleares | 9,6 % | 10,5 % | 9,6 % | 14 % | 10,7 % |
+| Madrid | 8,9 % | 11,4 % | 10,2 % | 8 % | 9,5 % |
+| Cataluña | 7,7 % | 11,2 % | 10,0 % | 10 % | 8,3 % |
+
+*Fuente: AEAT, tablas por comunidad, 2024. Las tres últimas columnas usan como denominador los ingresos íntegros del trabajo (tablas por nacionalidad).*
+
+### Delegados sindicales
+
+No hay una tabla oficial abierta de delegados por comunidad. Se usan los datos del Ministerio de Trabajo (mandatos vigentes a 31/12/2024) obtenidos vía Portal de Transparencia y publicados por [The Objective (20/04/2025)](https://theobjective.com/economia/2025-04-20/espana-320882-delegados-sindicales-cataluna-andalucia/): recuento de 7 comunidades e índice delegados/población de otras 4 (recuento estimado con la población del INE). Faltan Asturias, Baleares, Castilla y León y Galicia.
+
+Cataluña tiene **15,7 delegados por 1.000 asalariados** (modelo 190), más que Madrid (13,1) y Andalucía (12,4); La Rioja, 19,2. Entre las 11 comunidades, la correlación con la tasa es de 0,56 (Pearson) y 0,32 (rangos): positiva pero poco robusta. **En Cataluña hay representación; lo que es bajo es la cuota deducida.**
+
+![Delegados](outputs/figuras/f15_delegados.png)
+
+### Empleo público
+
+Cataluña (14,3 %) y Madrid (16,7 %) son las comunidades con menos asalariados públicos (EPA, 2024). Entre las 15 comunidades la correlación con la tasa es de 0,29 (Pearson) y 0,52 (rangos). Extremadura, con el mayor peso público (31,3 %), queda por debajo de la media.
+
+**Balance.** Ni declarar menos, ni la renta, ni la nacionalidad, ni los delegados explican que Madrid y Cataluña estén abajo; el empleo público acompaña algo. Queda una diferencia territorial propia que estos datos no permiten atribuir (forma de pago de la cuota, asesorías y borrador, tipo de empresa, afiliación).
+
+### Modelo municipal y autocorrelación espacial
+
+3.783 municipios de más de 500 habitantes con dato de cuota (2024). Variables: ingreso medio del trabajo por declarante (casilla 0012, log), % de ocupados extranjeros, en la industria y en la agricultura (INE, Censo anual 2024, tabla 69999) y tamaño (log de declaraciones). Mínimos cuadrados ponderados por declaraciones con rentas del trabajo, variables estandarizadas, errores robustos (HC1).
+
+| Variable | Toda España | Dentro de cada comunidad |
+|---|---:|---:|
+| Ingreso medio del trabajo (log) | −0,9 [−1,4; −0,5] | 0,2 [−0,3; 0,8] |
+| % ocupados extranjeros | −1,7 [−1,9; −1,4] | −1,0 [−1,2; −0,7] |
+| % ocupados en la industria | −0,0 [−0,3; 0,3] | 0,2 [−0,1; 0,4] |
+| % ocupados en la agricultura | −2,3 [−2,9; −1,8] | −2,0 [−2,4; −1,6] |
+| Tamaño (log de declaraciones) | 0,4 [0,0; 0,8] | 0,3 [−0,0; 0,6] |
+| Efectos fijos de comunidad | no | sí |
+| R² | 0,34 | 0,54 |
+
+*Puntos de tasa por desviación típica, con IC 95 %.*
+
+- Dentro de cada comunidad, más **ocupados extranjeros** (−1,0 puntos por desviación típica) y más **empleo agrario** (−2,0) van con tasas más bajas. La renta va con tasas más bajas entre municipios de toda España (−0,9), pero no dentro de cada comunidad. La industria no se asocia una vez tenido en cuenta lo demás.
+- **Autocorrelación espacial.** I de Moran (vecindad reina, 5.229 municipios con vecinos): 0,52 con la tasa bruta y **0,58** con la tasa suavizada por Bayes empírico (p = 0,001). El residuo del modelo con efectos de comunidad también está agrupado (I = 0,51): hay un componente territorial que las variables no recogen.
+- **LISA** (p < 0,05, sin corregir por comparaciones múltiples): 686 municipios en agrupaciones altas (Cantabria, Burgos, La Rioja, León, Valencia, Valladolid, Asturias) y 726 en bajas (Girona, Lleida, Granada, Alicante, Barcelona, Badajoz, Almería, Málaga). Mapa en la web.
+
+### El bache de 2020 es del denominador
+
+La tasa bajó del 9,9 % (2019) al 9,7 % (2020), pero las declaraciones con cuota **subieron** un 3,5 %. Las declaraciones con rentas del trabajo subieron más (5,9 %: de 19.230.848 a 20.371.280). En 2020, 3,7 millones de personas cobraron prestación por ERTE, y quienes cobraron salario y desempleo en el mismo año pasaron de 3,3 a 6,5 millones (modelo 190): con dos pagadores, más gente quedó obligada a declarar. Con el denominador de 2019, la tasa de 2020 sería del **10,2 %**.
+
+![2020](outputs/figuras/f17_efecto_2020.png)
+
+### Convergencia entre comunidades
+
+La desviación típica de la tasa entre las 15 comunidades era de 2,5 puntos en 2013 y es de 2,5 en 2024 (coeficiente de variación de 0,21 a 0,22). No hay convergencia sigma, y tampoco beta (las comunidades que partían más abajo no suben más: pendiente −0,03).
+
+![Convergencia](outputs/figuras/f16_convergencia.png)
+
+### Peso del secreto estadístico
+
+En 2024, 2.284 municipios (30 %) no tienen dato de cuota sindical («S.E.»). Son pequeños (mediana de 47 declaraciones con rentas del trabajo, frente a 559 en los que tienen dato) y suman solo el **0,6 %** de las declaraciones con rentas del trabajo. Se tratan como ausentes: no afectan a los totales por comunidad ni a las conclusiones, pero el mapa municipal de zonas rurales está incompleto.
 
 ## Métodos
 

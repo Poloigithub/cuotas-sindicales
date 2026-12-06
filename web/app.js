@@ -1,6 +1,7 @@
 /* Monta los gráficos de la web a partir de window.DATOS (generado por src/analisis.py y src/web.py). */
 (function () {
   const D = window.DATOS, n = G.num;
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
   const V = (document.querySelector('script[src^="app.js"]').src.split("?")[1] || "");
   const scripts = {};
   const cargar = (src) => (scripts[src] ||= new Promise((ok, mal) => {
@@ -175,6 +176,63 @@
     b.value = "Castelló";
     pinta(b.value);
     b.addEventListener("input", (e) => pinta(e.target.value));
+  }
+
+
+  // 12-14. profundización: denominadores, composición, delegados, municipios, 2020, convergencia
+  const PR = D.profundizar;
+  if (PR) {
+    const den = PR.denominador.filas, rc = den.find((r) => r.codigo === "00");
+    const dd = den.filter((r) => r.codigo !== "00").sort((a, b) => b.tasa_sobre_asalariados - a.tasa_sobre_asalariados);
+    G.registrar(() => G.pares("g-dos-den", dd.map((r) => ({ etq: r.nombre, a: r.tasa * 100, b: r.tasa_sobre_asalariados * 100,
+      resalta: ["09", "13"].includes(r.codigo),
+      tip: `<b>${r.nombre}</b><br>Sobre declaraciones con rentas del trabajo: <b>${pct(r.tasa)}</b><br>Sobre personas asalariadas (modelo 190): <b>${pct(r.tasa_sobre_asalariados)}</b><br>Declaraciones con trabajo por cada perceptor: ${pct(r.declaraciones_trabajo_sobre_perceptores, 0)}<br>Asalariados que cobran menos de 1 SMI al año: ${pct(r.pct_asalariados_menos_1smi, 0)}` })),
+      { ref: rc.tasa_sobre_asalariados * 100, fmt: (v) => n(v, 1) + " %", ejeX: "%",
+        nombres: ["Sobre declaraciones con rentas del trabajo", "Sobre personas asalariadas (modelo 190)"] }));
+
+    const desc = PR.descomposicion, tr = desc.filter((r) => r.desagregacion === "tramo");
+    const nac = Object.fromEntries(desc.filter((r) => r.desagregacion === "nacionalidad").map((r) => [r.codigo, r]));
+    const tt = tr.slice().sort((a, b) => (b.tasa_real - b.tasa_esperada) - (a.tasa_real - a.tasa_esperada));
+    G.registrar(() => G.pares("g-desc", tt.map((r) => ({ etq: r.nombre, a: r.tasa_real * 100, b: r.tasa_esperada * 100,
+      resalta: ["09", "13"].includes(r.codigo) })),
+      { ref: tr[0].nacional * 100, fmt: (v) => n(v, 1) + " %", ejeX: "%",
+        nombres: ["Tasa real", "Tasa esperada por su distribución de rentas"] }));
+    document.querySelector("#t-desc tbody").innerHTML = tt.map((r) => { const q = nac[r.codigo] || {};
+      return `<tr><td>${r.nombre}</td><td>${pct(r.tasa_real)}</td><td>${pct(r.tasa_esperada)}</td><td>${pct(q.tasa_esperada)}</td><td>${pct(q.pct_extranjeros, 0)}</td><td>${pct(q.tasa_nacional)}</td></tr>`; }).join("");
+
+    const dl = PR.delegados.filas.filter((r) => r.delegados_por_mil_asalariados != null);
+    G.registrar(() => G.dispersion("g-delegados", dl.map((r) => ({ x: r.delegados_por_mil_asalariados, y: r.tasa_2024 * 100,
+      etq: r.nombre, grupo: r.tipo === "publicado" ? 0 : 1,
+      tip: `<b>${r.nombre}</b><br>${n(r.delegados_por_mil_asalariados, 1)} delegados por 1.000 asalariados${r.tipo === "publicado" ? "" : " (estimado)"}<br>${pct(r.tasa_2024)} de declaraciones con cuota` })),
+      { ejeX: "Delegados sindicales por 1.000 personas asalariadas", ejeY: "% con cuota", ymin: 7, ymax: 16.5,
+        grupos: ["Recuento publicado", "Estimado con el índice publicado"] }));
+
+    const co = PR.modelo.coef, NOMV = { log_ingreso: "Ingreso medio del trabajo (log)", pct_extranjeros: "% de ocupados extranjeros",
+      pct_industria: "% de ocupados en la industria", pct_agricultura: "% de ocupados en la agricultura", log_tamaño: "Tamaño (log de declaraciones)" };
+    document.querySelector("#t-modelo tbody").innerHTML = Object.keys(NOMV).map((v) => {
+      const a = co.find((r) => r.variable === v && r.modelo === "sin_efectos_ccaa"), b = co.find((r) => r.variable === v && r.modelo === "con_efectos_ccaa");
+      const c = (r) => `${n(r.coef_pp_por_1de, 1)} <span class="nota">[${n(r.ic95_inf, 1)}; ${n(r.ic95_sup, 1)}]</span>`;
+      return `<tr><td>${NOMV[v]}</td><td>${c(a)}</td><td>${c(b)}</td></tr>`; }).join("") +
+      `<tr><td>R²</td><td>${n(PR.modelo.info.sin_efectos_ccaa.r2, 2)}</td><td>${n(PR.modelo.info.con_efectos_ccaa.r2, 2)}</td></tr>`;
+    const nomMun = Object.fromEntries((D.municipios_ultimo || []).map((r) => [r.codigo, r]));
+    const CAT = { AA: { color: css("--seq-6"), etq: "Alto rodeado de alto" }, AB: { color: css("--seq-2"), etq: "Alto rodeado de bajo" },
+      BB: { color: "#eb6834", etq: "Bajo rodeado de bajo" }, BA: { color: "#f6b896", etq: "Bajo rodeado de alto" },
+      ns: { color: "#f5f4f0", etq: "Sin agrupación significativa" } };
+    alVer("municipal", () => cargar("geo_municipios.js").then(() => {
+      const vals = {};
+      for (const [k, v] of Object.entries(PR.lisa)) vals[k] = { v, nombre: nomMun[k]?.nombre || k,
+        extra: `${CAT[v].etq}<br>Tasa: ${pct(nomMun[k]?.tasa)}` };
+      G.registrar(() => G.mapa("g-lisa", window.GEO_MUN, vals, { borde: 0.15, categorias: CAT, etqSinDato: "sin dato / foral" }));
+    }));
+
+    const e = PR.efecto_2020;
+    G.registrar(() => G.columnas("g-2020", [
+      { etq: "2019", v: e.tasa_2019 * 100 },
+      { etq: "2020 (denom. 2019)", v: e.tasa_2020_con_denominador_2019 * 100 },
+      { etq: "2020 publicado", v: e.tasa_2020 * 100 }], { fmt: (v) => n(v, 1) + " %", alto: 230, max: 12 }));
+    G.registrar(() => G.lineas("g-conv", [{ nombre: "Desviación típica entre comunidades (puntos)",
+      puntos: PR.convergencia.serie.map((r) => [r["año"], r.sd * 100]) }],
+      { ymin: 0, ymax: 4, fmt: (v) => n(v, 1), fmtTip: (v) => n(v, 2) + " puntos" }));
   }
 
   function botones(id, valores, f) {

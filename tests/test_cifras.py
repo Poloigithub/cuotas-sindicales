@@ -1,0 +1,81 @@
+"""Las cifras del texto (web e informe) salen de los datos, y los datos nuevos son coherentes."""
+import json
+import re
+import sys
+from pathlib import Path
+
+import pandas as pd
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+from cifras import calcular  # noqa: E402
+
+T = ROOT / "outputs" / "tablas"
+P = ROOT / "data" / "processed"
+
+# cifras que el informe escribe literalmente (se comprueba que estén y con el valor actual)
+EN_INFORME = ["tasa_rc", "tasa_madrid", "tasa_cataluña", "tasa_rioja", "tasa_burgos", "tasa_girona",
+              "tasa_30_60", "tasa_mujer", "tasa_hombre", "tasa_extranjero", "tasa_nacional",
+              "asal_tasa_madrid", "asal_tasa_cataluña", "esp_tramo_madrid", "esp_tramo_cataluña",
+              "e20_t20_den19", "del_cataluña", "moran_eb", "se_pct_decl"]
+
+
+@pytest.fixture(scope="module")
+def cifras():
+    return calcular()
+
+
+def test_web_usa_solo_cifras_conocidas(cifras):
+    html = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+    claves = re.findall(r'<span data-c="([^"]+)">([^<]*)</span>', html)
+    assert len(claves) > 40
+    for k, v in claves:
+        assert k in cifras, f"clave desconocida en index.html: {k}"
+        assert v.replace("\u00a0", " ") == cifras[k], f"{k}: la web dice {v!r} y los datos {cifras[k]!r} (ejecuta src/web.py)"
+
+
+@pytest.mark.parametrize("clave", EN_INFORME)
+def test_informe_al_dia(cifras, clave):
+    texto = (ROOT / "informe.md").read_text(encoding="utf-8")
+    assert cifras[clave] in texto, f"informe.md no contiene {clave} = {cifras[clave]!r}"
+
+
+def test_modelo190_personas_2024():
+    """Asalariados del modelo 190 en 2024 (cifra publicada por la AEAT: 20.637.992)."""
+    m = pd.read_parquet(P / "mercado_largo.parquet")
+    q = m[(m.tabla != "grupos_poblacion") & (m.año == 2024) & (m.codigo == "00")
+          & (m.categoria == "Total") & (m.concepto == "Asalariados") & (m.sexo == "Total")]
+    assert q.valor.iloc[0] == 20_637_992
+
+
+def test_denominador_ccaa_suma():
+    d = pd.read_csv(T / "denominador_190_ccaa.csv", dtype={"codigo": str})
+    u = d[d.año == 2024]
+    tot = u[u.codigo == "00"].perceptores_salario.iloc[0]
+    suma = u[u.codigo != "00"].perceptores_salario.sum()
+    # Ceuta y Melilla no tienen tablas de IRPF por comunidad: la suma queda un poco por debajo
+    assert 0.98 < suma / tot <= 1.0
+
+
+def test_sin_codigos_municipales_duplicados():
+    x = pd.read_parquet(P / "xlsx_municipios_largo.parquet")
+    m = x[x.nivel_territorial == "municipio"].drop_duplicates(["año", "codigo", "nombre"])
+    assert m.groupby(["año", "codigo"]).size().max() == 1
+
+
+def test_tasas_municipales_plausibles():
+    t = pd.read_csv(T / "tasa_territorial.csv", dtype={"codigo": str})
+    assert t.tasa.dropna().between(0, 0.6).all()
+
+
+def test_descomposicion_suma_nacional():
+    """Con la tasa nacional de cada tramo, la suma ponderada de las comunidades se acerca a la nacional."""
+    d = pd.read_csv(T / "descomposicion_ccaa.csv", dtype={"codigo": str})
+    q = d[(d.desagregacion == "tramo") & (d.año == 2024)]
+    assert abs(q.tasa_esperada.mean() - q.nacional.iloc[0]) < 0.02
+
+
+def test_secreto_como_ausente():
+    r = json.loads((T / "profundizar_resumen.json").read_text())["secreto"]
+    assert 0 < r["pct_declaraciones_trabajo_en_se"] < 2

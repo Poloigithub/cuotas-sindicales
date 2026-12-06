@@ -10,11 +10,17 @@ corregida a 40° N) y Canarias se traslada junto a la península, en un recuadro
 from __future__ import annotations
 
 import json
+import re
+import sys
+import time
 from pathlib import Path
 
 import geopandas as gpd
 import numpy as np
 from shapely.affinity import translate
+
+sys.path.insert(0, str(Path(__file__).parent))
+from cifras import calcular  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 GEO = ROOT / "data" / "raw" / "geo"
@@ -52,7 +58,19 @@ def _proyectar(g: gpd.GeoDataFrame, tol: float):
     return {k: v for k, v in out.items() if v}, alto, caja
 
 
+def rellenar_cifras(html: str, c: dict[str, str]) -> str:
+    """Sustituye el texto de cada <span data-c="clave">…</span> por la cifra calculada."""
+    def rep(m):
+        if m.group(2) not in c:
+            raise KeyError(f"index.html usa data-c={m.group(2)!r}, que no está en src/cifras.py")
+        return m.group(1) + c[m.group(2)].replace(" %", "\u00a0%") + m.group(3)  # «10,2 %» sin partir
+    html = re.sub(r'(<span data-c="([^"]+)">)[^<]*(</span>)', rep, html)
+    return re.sub(r"\?v=\d+", f"?v={int(time.time())}", html)  # evita la caché del navegador
+
+
 def main():
+    idx = W / "index.html"
+    idx.write_text(rellenar_cifras(idx.read_text(encoding="utf-8"), calcular()), encoding="utf-8")
     d = json.loads((W / "datos.json").read_text())
     prov = gpd.read_file(GEO / "es_provincias.topojson", layer="provinces")
     gp, alto, caja = _proyectar(prov, 0.01)

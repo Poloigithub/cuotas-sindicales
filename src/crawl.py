@@ -263,6 +263,9 @@ if __name__ == "__main__":
     elif cmd == "irpf_ccaa":  # serie por comunidad: solo cuota sindical y denominador
         crawl_irpf(int(sys.argv[2]), int(sys.argv[3]),
                    tags={"tramos_sindicatos", "tramos_ingresos_computables"}, variantes=1)
+    elif cmd == "irpf_ccaa_perfil":  # sexo (página inicial) y nacionalidad (Total, Nacional, Extranjero)
+        crawl_irpf(int(sys.argv[2]), int(sys.argv[3]), tags={"genero"}, variantes=1)
+        crawl_irpf(int(sys.argv[2]), int(sys.argv[3]), tags={"nacionalidad"}, variantes=4)
     elif cmd == "codpostal_total":  # último año, sin tramos, solo la tabla principal
         crawl_codpostal(int(sys.argv[2]), tramos=False, tablas=["Datos económicos y tributarios"])
     elif cmd == "castello2023":

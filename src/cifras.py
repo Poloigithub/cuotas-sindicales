@@ -1,0 +1,145 @@
+"""Cifras clave del texto de la web, calculadas desde las tablas de outputs/tablas/.
+
+src/web.py sustituye el contenido de cada `<span data-c="clave">…</span>` de web/index.html
+por el valor de aquí, así el texto no se queda atrás cuando cambian los datos (p. ej. al
+añadir 2025). tests/test_cifras.py comprueba que todas las claves existen y que las del
+informe coinciden.
+
+    python src/cifras.py     # imprime las cifras y escribe outputs/tablas/cifras_clave.json
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+T = ROOT / "outputs" / "tablas"
+
+
+def num(v: float, d: int = 1) -> str:
+    s = f"{v:,.{d}f}"
+    return s.replace(",", "X").replace(".", ",").replace("X", ".").replace("-", "−")  # signo menos tipográfico
+
+
+def pct(v: float, d: int = 1) -> str:
+    return num(v * 100, d) + " %"
+
+
+def ent(v: float) -> str:
+    return num(round(v), 0)
+
+
+def calcular() -> dict[str, str]:
+    c: dict[str, str] = {}
+    e = pd.read_csv(T / "evolucion_nacional.csv", index_col=0)
+    y = int(e.index.max())
+    u = e.loc[y]
+    c["año"] = str(y)
+    c["decl_cuota_mill"] = num(u.declaraciones_cuota_sindical / 1e6, 2)
+    c["importe_mill"] = num(u.importe_cuota_sindical / 1e6, 0)
+    c["tasa_rc"] = pct(u.tasa_desgravacion_sobre_trabajo)
+    c["cuota_media"] = num(u.media_cuota, 0)
+
+    t = pd.read_csv(T / "tasa_por_tramo.csv")
+    t = t[t.año == y].set_index("categoria").tasa
+    c["tasa_30_60"] = pct(t["(30 - 60]"])
+
+    s = pd.read_csv(T / "tasa_por_sexo.csv")
+    s = s[s.año == y].set_index("categoria").tasa
+    c["tasa_mujer"], c["tasa_hombre"] = pct(s["Mujer"]), pct(s["Varón"])
+    n = pd.read_csv(T / "tasa_por_nacionalidad.csv")
+    n = n[n.año == y].set_index("categoria").tasa
+    c["tasa_extranjero"], c["tasa_nacional"] = pct(n["Extranjero"]), pct(n["Nacional"])
+
+    tt = pd.read_csv(T / "tasa_territorial.csv", dtype={"codigo": str})
+    tt = tt[tt.año == tt.año.max()]
+    cc = tt[tt.nivel_territorial == "ccaa"].drop_duplicates("codigo").set_index("codigo").tasa
+    for k, cod in {"madrid": "13", "cataluña": "09", "rioja": "17", "ceuta": "18", "asturias": "03",
+                   "cantabria": "06", "cyl": "07"}.items():
+        c[f"tasa_{k}"] = pct(cc[cod])
+    pv = tt[tt.nivel_territorial == "provincia"].drop_duplicates("codigo").set_index("codigo")
+    c["tasa_burgos"], c["tasa_girona"] = pct(pv.tasa["09"]), pct(pv.tasa["17"])
+    c["tasa_prov_castellon"] = pct(pv.tasa["12"])
+    c["decl_prov_castellon"] = ent(pv.declaraciones_cuota["12"])
+    mu = tt[tt.nivel_territorial == "municipio"]
+    c["mun_con_dato"] = ent(mu.tasa.notna().sum())
+
+    p = json.loads((T / "profundizar_resumen.json").read_text())
+    den = {r["codigo"]: r for r in p["denominador"]["filas"]}
+    c["asal_tasa_rc"] = pct(den["00"]["tasa_sobre_asalariados"])
+    c["asal_tasa_madrid"] = pct(den["13"]["tasa_sobre_asalariados"])
+    c["asal_tasa_cataluña"] = pct(den["09"]["tasa_sobre_asalariados"])
+    c["asal_tasa_rioja"] = pct(den["17"]["tasa_sobre_asalariados"])
+    c["asal_tasa_asturias"] = pct(den["03"]["tasa_sobre_asalariados"])
+    c["cobertura_madrid"] = pct(den["13"]["declaraciones_trabajo_sobre_perceptores"], 0)
+    c["cobertura_rc"] = pct(den["00"]["declaraciones_trabajo_sobre_perceptores"], 0)
+    c["smi_madrid"] = pct(den["13"]["pct_asalariados_menos_1smi"], 0)
+    c["smi_cataluña"] = pct(den["09"]["pct_asalariados_menos_1smi"], 0)
+    c["smi_rc"] = pct(den["00"]["pct_asalariados_menos_1smi"], 0)
+
+    dl = {r["codigo"]: r for r in p["delegados"]["filas"]}
+    c["del_cataluña"] = num(dl["09"]["delegados_por_mil_asalariados"], 1)
+    c["del_madrid"] = num(dl["13"]["delegados_por_mil_asalariados"], 1)
+    c["del_andalucia"] = num(dl["01"]["delegados_por_mil_asalariados"], 1)
+    c["del_rioja"] = num(dl["17"]["delegados_por_mil_asalariados"], 1)
+    k = p["delegados"]["correlacion"]["tasa_2024"]
+    c["del_n"], c["del_r"], c["del_rho"] = str(k["n"]), num(k["pearson"], 2), num(k["spearman"], 2)
+    sp = p["sector_publico"]["correlacion"]
+    c["pub_r"], c["pub_rho"] = num(sp["pearson"], 2), num(sp["spearman"], 2)
+
+    desc = pd.DataFrame(p["descomposicion"])
+    for cod, k in [("13", "madrid"), ("09", "cataluña")]:
+        r = desc[(desc.codigo == cod) & (desc.desagregacion == "tramo")].iloc[0]
+        c[f"esp_tramo_{k}"] = pct(r.tasa_esperada)
+        q = desc[(desc.codigo == cod) & (desc.desagregacion == "nacionalidad")]
+        if len(q):
+            q = q.iloc[0]
+            c[f"esp_nac_{k}"] = pct(q.tasa_esperada)
+            c[f"pct_extr_{k}"] = pct(q.pct_extranjeros, 0)
+            c[f"tasa_espanoles_{k}"] = pct(q.tasa_nacional)
+    q = desc[(desc.codigo == "13") & (desc.desagregacion == "nacionalidad")]
+    if len(q):
+        c["tasa_espanoles_rc"] = pct(q.iloc[0].tasa_nacional_nacional)
+        c["tasa_extranjeros_rc"] = pct(q.iloc[0].tasa_extranjero_nacional)
+
+    e20 = p["efecto_2020"]
+    c["e20_t19"], c["e20_t20"] = pct(e20["tasa_2019"]), pct(e20["tasa_2020"])
+    c["e20_t20_den19"] = pct(e20["tasa_2020_con_denominador_2019"])
+    c["e20_var_cuota"] = num(e20["var_cuota_pct"], 1) + " %"
+    c["e20_var_trabajo"] = num(e20["var_trabajo_pct"], 1) + " %"
+    c["e20_erte"] = num(e20["perceptores_erte_190"].get("2020", 0) / 1e6, 1)
+    ad = e20["asalariados_y_desempleados_190"]
+    c["e20_ad_2019"], c["e20_ad_2020"] = num(ad["2019"] / 1e6, 1), num(ad["2020"] / 1e6, 1)
+
+    cv = p["convergencia"]["resumen"]
+    c["conv_sd0"], c["conv_sd1"] = num(cv["sd_inicio_pp"], 1), num(cv["sd_fin_pp"], 1)
+    c["conv_desde"], c["conv_hasta"] = str(cv["desde"]), str(cv["hasta"])
+
+    m = p["modelo"]
+    c["mod_n"] = ent(m["info"]["n"])
+    c["mod_r2_a"] = num(m["info"]["sin_efectos_ccaa"]["r2"], 2)
+    c["mod_r2_b"] = num(m["info"]["con_efectos_ccaa"]["r2"], 2)
+    co = {(r["modelo"], r["variable"]): r for r in m["coef"]}
+    c["mod_extr"] = num(co[("con_efectos_ccaa", "pct_extranjeros")]["coef_pp_por_1de"], 1)
+    c["mod_agri"] = num(co[("con_efectos_ccaa", "pct_agricultura")]["coef_pp_por_1de"], 1)
+    c["mod_ingreso_a"] = num(co[("sin_efectos_ccaa", "log_ingreso")]["coef_pp_por_1de"], 1)
+    es = p["espacial"]
+    c["moran_eb"], c["moran_res"] = num(es["moran_i_tasa_eb"], 2), num(es["moran_i_residuo"], 2)
+    c["lisa_aa"], c["lisa_bb"] = ent(es["lisa"].get("AA", 0)), ent(es["lisa"].get("BB", 0))
+
+    se = p["secreto"]
+    c["mun_total"] = ent(se["municipios"])
+    c["se_pct_mun"] = num(se["pct_municipios_se"], 0) + " %"
+    c["se_pct_decl"] = num(se["pct_declaraciones_trabajo_en_se"], 1) + " %"
+    c["se_mun"] = ent(se["municipios_se"])
+    c["se_mediana"] = ent(se["mediana_declaraciones_se"])
+    return c
+
+
+if __name__ == "__main__":
+    c = calcular()
+    (T / "cifras_clave.json").write_text(json.dumps(c, ensure_ascii=False, indent=1))
+    for k, v in c.items():
+        print(f"{k:24s} {v}")

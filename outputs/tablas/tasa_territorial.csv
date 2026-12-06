@@ -5357,6 +5357,34 @@ ccaa,13,"Madrid, Comunidad de","Madrid, Comunidad de",,329354.0,50648895.67,3682
 ccaa,19,Melilla,Melilla,,5167.0,750001.99,33688.0,2024,0.15337805746853478,145.15231081865687
 ccaa,14,"Murcia, Región de","Murcia, Región de",,66718.0,10280464.41,712843.0,2024,0.09359424164928322,154.08831814502832
 ccaa,17,"Rioja, La","Rioja, La",,27891.0,4064798.39,177027.0,2024,0.15755223779423477,145.73871105374494
+entidad_menor,12093,FREDES,Comunitat Valenciana,,0.0,0.0,,2024,,
+entidad_menor,19011,TORTONDA.,Castilla-La Mancha,,0.0,0.0,8.0,2024,0.0,
+entidad_menor,19053,BALCONETE,Castilla-La Mancha,,0.0,0.0,10.0,2024,0.0,
+entidad_menor,19053,TOMELLOSA,Castilla-La Mancha,,0.0,0.0,,2024,,
+entidad_menor,19071,MESONES,Castilla-La Mancha,,7.0,877.6,73.0,2024,0.0958904109589041,125.37142857142858
+entidad_menor,19121,CUBILLEJ SIT,Castilla-La Mancha,,0.0,0.0,,2024,,
+entidad_menor,19130,IRIEPAL,Castilla-La Mancha,,66.0,10356.08,388.0,2024,0.17010309278350516,156.91030303030303
+entidad_menor,19130,USANOS,Castilla-La Mancha,,8.0,1340.0,72.0,2024,0.1111111111111111,167.5
+entidad_menor,19130,VALDENOCHES,Castilla-La Mancha,,10.0,1892.8,71.0,2024,0.14084507042253522,189.28
+entidad_menor,19151,CEREZO MOHER,Castilla-La Mancha,,0.0,0.0,9.0,2024,0.0,
+entidad_menor,19245,CORCOLES,Castilla-La Mancha,,0.0,0.0,14.0,2024,0.0,
+entidad_menor,19257,ALCUNEZA,Castilla-La Mancha,,0.0,0.0,7.0,2024,0.0,
+entidad_menor,19257,PALAZUELOS,Castilla-La Mancha,,0.0,0.0,9.0,2024,0.0,
+entidad_menor,19257,PELEGRINA,Castilla-La Mancha,,0.0,0.0,8.0,2024,0.0,
+entidad_menor,19257,POZANCOS,Castilla-La Mancha,,0.0,0.0,,2024,,
+entidad_menor,19265,HINOJOSA,Castilla-La Mancha,,0.0,0.0,,2024,,
+entidad_menor,19282,RENALES,Castilla-La Mancha,,0.0,0.0,9.0,2024,0.0,
+entidad_menor,28120,OTERUELO VAL,"Madrid, Comunidad de",,0.0,0.0,,2024,,
+municipio,19011,Alcolea del Pinar,Castilla-La Mancha,Guadalajara,8.0,1356.45,94.0,2024,0.0851063829787234,169.55625
+municipio,19053,Brihuega,Castilla-La Mancha,Guadalajara,115.0,15999.68,1099.0,2024,0.10464058234758872,139.12765217391305
+municipio,19071,"Casar, El",Castilla-La Mancha,Guadalajara,673.0,108286.45,6789.0,2024,0.09913094712034173,160.9011144130758
+municipio,19121,Fuentelencina,Castilla-La Mancha,Guadalajara,7.0,1173.4,119.0,2024,0.058823529411764705,167.62857142857143
+municipio,19130,Guadalajara,Castilla-La Mancha,Guadalajara,7466.0,1100546.97,48617.0,2024,0.15356768208651295,147.40784489686578
+municipio,19151,Humanes,Castilla-La Mancha,Guadalajara,110.0,16815.52,842.0,2024,0.13064133016627077,152.86836363636365
+municipio,19245,Sacedón,Castilla-La Mancha,Guadalajara,54.0,7331.23,737.0,2024,0.07327001356852103,135.7635185185185
+municipio,19257,Sigüenza,Castilla-La Mancha,Guadalajara,209.0,29568.71,2218.0,2024,0.09422903516681695,141.47708133971292
+municipio,19265,Tartanedo,Castilla-La Mancha,Guadalajara,0.0,0.0,35.0,2024,0.0,
+municipio,28120,Rascafría,"Madrid, Comunidad de",Madrid,55.0,9740.14,768.0,2024,0.07161458333333333,177.09345454545453
 municipio,02001,Abengibre,Castilla-La Mancha,Albacete,24.0,3193.19,331.0,2024,0.07250755287009064,133.04958333333335
 municipio,02002,Alatoz,Castilla-La Mancha,Albacete,23.0,3136.88,232.0,2024,0.09913793103448276,136.38608695652175
 municipio,02003,Albacete,Castilla-La Mancha,Albacete,17398.0,2392834.58,91530.0,2024,0.19007975527149568,137.53503736061617
@@ -6699,7 +6727,6 @@ municipio,12083,Olocau del Rey,Comunitat Valenciana,Castellón/Castelló,0.0,0.0
 municipio,12084,Onda,Comunitat Valenciana,Castellón/Castelló,1188.0,171432.85,13412.0,2024,0.08857739337906352,144.3037457912458
 municipio,12085,Oropesa del Mar/Orpesa,Comunitat Valenciana,Castellón/Castelló,258.0,40324.91,4823.0,2024,0.05349367613518557,156.2981007751938
 municipio,12089,Peníscola/Peñíscola,Comunitat Valenciana,Castellón/Castelló,190.0,29489.34,3789.0,2024,0.05014515703351808,155.20705263157896
-municipio,12093,FREDES,Comunitat Valenciana,Castellón/Castelló,0.0,0.0,,2024,,
 municipio,12094,"Pobla Tornesa, la",Comunitat Valenciana,Castellón/Castelló,100.0,14000.96,702.0,2024,0.14245014245014245,140.00959999999998
 municipio,12095,Ribesalbes,Comunitat Valenciana,Castellón/Castelló,45.0,6073.65,595.0,2024,0.07563025210084033,134.97
 municipio,12096,Rossell,Comunitat Valenciana,Castellón/Castelló,31.0,4650.46,478.0,2024,0.06485355648535565,150.01483870967743
@@ -7435,8 +7462,6 @@ municipio,18916,Torrenueva Costa,Andalucía,Granada,77.0,71159.22,1292.0,2024,0.
 municipio,19002,Ablanque,Castilla-La Mancha,Guadalajara,0.0,0.0,22.0,2024,0.0,
 municipio,19006,Albalate de Zorita,Castilla-La Mancha,Guadalajara,42.0,6680.31,481.0,2024,0.08731808731808732,159.055
 municipio,19007,Albares,Castilla-La Mancha,Guadalajara,10.0,1192.65,226.0,2024,0.04424778761061947,119.26500000000001
-municipio,19011,Alcolea del Pinar,Castilla-La Mancha,Guadalajara,8.0,1356.45,94.0,2024,0.0851063829787234,169.55625
-municipio,19011,TORTONDA.,Castilla-La Mancha,Guadalajara,0.0,0.0,8.0,2024,0.0,
 municipio,19013,Alcoroches,Castilla-La Mancha,Guadalajara,8.0,1107.39,76.0,2024,0.10526315789473684,138.42375
 municipio,19016,Algar de Mesa,Castilla-La Mancha,Guadalajara,0.0,0.0,13.0,2024,0.0,
 municipio,19021,Almoguera,Castilla-La Mancha,Guadalajara,31.0,4402.02,562.0,2024,0.05516014234875445,142.00064516129035
@@ -7451,15 +7476,10 @@ municipio,19041,Armuña de Tajuña,Castilla-La Mancha,Guadalajara,22.0,3768.74,1
 municipio,19044,Atienza,Castilla-La Mancha,Guadalajara,15.0,2458.9,211.0,2024,0.07109004739336493,163.92666666666668
 municipio,19046,Azuqueca de Henares,Castilla-La Mancha,Guadalajara,2547.0,403447.73,17574.0,2024,0.14493001024240354,158.40115037298781
 municipio,19052,"Bodera, La",Castilla-La Mancha,Guadalajara,0.0,0.0,7.0,2024,0.0,
-municipio,19053,BALCONETE,Castilla-La Mancha,Guadalajara,0.0,0.0,10.0,2024,0.0,
-municipio,19053,Brihuega,Castilla-La Mancha,Guadalajara,115.0,15999.68,1099.0,2024,0.10464058234758872,139.12765217391305
-municipio,19053,TOMELLOSA,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
 municipio,19055,Bujalaro,Castilla-La Mancha,Guadalajara,0.0,0.0,25.0,2024,0.0,
 municipio,19058,Cabanillas del Campo,Castilla-La Mancha,Guadalajara,1024.0,152421.68,6167.0,2024,0.1660450786443976,148.849296875
 municipio,19059,Campillo de Dueñas,Castilla-La Mancha,Guadalajara,0.0,0.0,19.0,2024,0.0,
 municipio,19060,Campillo de Ranas,Castilla-La Mancha,Guadalajara,7.0,901.5,61.0,2024,0.11475409836065574,128.78571428571428
-municipio,19071,"Casar, El",Castilla-La Mancha,Guadalajara,673.0,108286.45,6789.0,2024,0.09913094712034173,160.9011144130758
-municipio,19071,MESONES,Castilla-La Mancha,Guadalajara,7.0,877.6,73.0,2024,0.0958904109589041,125.37142857142858
 municipio,19073,Casas de San Galindo,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
 municipio,19082,Centenera,Castilla-La Mancha,Guadalajara,14.0,2137.2,67.0,2024,0.208955223880597,152.65714285714284
 municipio,19086,Cifuentes,Castilla-La Mancha,Guadalajara,168.0,26471.26,882.0,2024,0.19047619047619047,157.5670238095238
@@ -7476,22 +7496,14 @@ municipio,19113,Espinosa de Henares,Castilla-La Mancha,Guadalajara,35.0,5472.74,
 municipio,19114,Esplegares,Castilla-La Mancha,Guadalajara,0.0,0.0,9.0,2024,0.0,
 municipio,19117,Fontanar,Castilla-La Mancha,Guadalajara,202.0,31702.76,1405.0,2024,0.14377224199288255,156.94435643564356
 municipio,19119,Fuencemillán,Castilla-La Mancha,Guadalajara,11.0,1932.31,44.0,2024,0.25,175.66454545454545
-municipio,19121,CUBILLEJ SIT,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
-municipio,19121,Fuentelencina,Castilla-La Mancha,Guadalajara,7.0,1173.4,119.0,2024,0.058823529411764705,167.62857142857143
 municipio,19123,Fuentelviejo,Castilla-La Mancha,Guadalajara,0.0,0.0,14.0,2024,0.0,
 municipio,19124,Fuentenovilla,Castilla-La Mancha,Guadalajara,22.0,3137.02,307.0,2024,0.07166123778501629,142.59181818181818
 municipio,19126,Galápagos,Castilla-La Mancha,Guadalajara,157.0,23514.18,1415.0,2024,0.11095406360424029,149.77184713375797
-municipio,19130,Guadalajara,Castilla-La Mancha,Guadalajara,7466.0,1100546.97,48617.0,2024,0.15356768208651295,147.40784489686578
-municipio,19130,IRIEPAL,Castilla-La Mancha,Guadalajara,66.0,10356.08,388.0,2024,0.17010309278350516,156.91030303030303
-municipio,19130,USANOS,Castilla-La Mancha,Guadalajara,8.0,1340.0,72.0,2024,0.1111111111111111,167.5
-municipio,19130,VALDENOCHES,Castilla-La Mancha,Guadalajara,10.0,1892.8,71.0,2024,0.14084507042253522,189.28
 municipio,19136,Hijes,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
 municipio,19138,Hita,Castilla-La Mancha,Guadalajara,23.0,3817.6,154.0,2024,0.14935064935064934,165.98260869565217
 municipio,19142,Hontoba,Castilla-La Mancha,Guadalajara,22.0,3296.0,227.0,2024,0.09691629955947137,149.8181818181818
 municipio,19143,Horche,Castilla-La Mancha,Guadalajara,169.0,25006.76,1463.0,2024,0.11551606288448393,147.96899408284023
 municipio,19148,Huertahernando,Castilla-La Mancha,Guadalajara,0.0,0.0,16.0,2024,0.0,
-municipio,19151,CEREZO MOHER,Castilla-La Mancha,Guadalajara,0.0,0.0,9.0,2024,0.0,
-municipio,19151,Humanes,Castilla-La Mancha,Guadalajara,110.0,16815.52,842.0,2024,0.13064133016627077,152.86836363636365
 municipio,19152,Illana,Castilla-La Mancha,Guadalajara,24.0,3624.44,363.0,2024,0.06611570247933884,151.01833333333335
 municipio,19154,"Inviernas, Las",Castilla-La Mancha,Guadalajara,0.0,0.0,17.0,2024,0.0,
 municipio,19156,Jadraque,Castilla-La Mancha,Guadalajara,44.0,6342.43,724.0,2024,0.06077348066298342,144.14613636363637
@@ -7530,21 +7542,12 @@ municipio,19233,Renera,Castilla-La Mancha,Guadalajara,8.0,1072.3,48.0,2024,0.166
 municipio,19234,Retiendas,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
 municipio,19238,Riofrío del Llano,Castilla-La Mancha,Guadalajara,0.0,0.0,21.0,2024,0.0,
 municipio,19241,Romanillos de Atienza,Castilla-La Mancha,Guadalajara,0.0,0.0,11.0,2024,0.0,
-municipio,19245,CORCOLES,Castilla-La Mancha,Guadalajara,0.0,0.0,14.0,2024,0.0,
-municipio,19245,Sacedón,Castilla-La Mancha,Guadalajara,54.0,7331.23,737.0,2024,0.07327001356852103,135.7635185185185
 municipio,19246,Saelices de la Sal,Castilla-La Mancha,Guadalajara,0.0,0.0,20.0,2024,0.0,
 municipio,19249,San Andrés del Rey,Castilla-La Mancha,Guadalajara,0.0,0.0,7.0,2024,0.0,
 municipio,19256,Sienes,Castilla-La Mancha,Guadalajara,0.0,0.0,8.0,2024,0.0,
-municipio,19257,ALCUNEZA,Castilla-La Mancha,Guadalajara,0.0,0.0,7.0,2024,0.0,
-municipio,19257,PALAZUELOS,Castilla-La Mancha,Guadalajara,0.0,0.0,9.0,2024,0.0,
-municipio,19257,PELEGRINA,Castilla-La Mancha,Guadalajara,0.0,0.0,8.0,2024,0.0,
-municipio,19257,POZANCOS,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
-municipio,19257,Sigüenza,Castilla-La Mancha,Guadalajara,209.0,29568.71,2218.0,2024,0.09422903516681695,141.47708133971292
 municipio,19260,"Sotillo, El",Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
 municipio,19261,Sotodosos,Castilla-La Mancha,Guadalajara,0.0,0.0,13.0,2024,0.0,
 municipio,19264,Taravilla,Castilla-La Mancha,Guadalajara,0.0,0.0,8.0,2024,0.0,
-municipio,19265,HINOJOSA,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
-municipio,19265,Tartanedo,Castilla-La Mancha,Guadalajara,0.0,0.0,35.0,2024,0.0,
 municipio,19266,Tendilla,Castilla-La Mancha,Guadalajara,9.0,1336.65,176.0,2024,0.05113636363636364,148.51666666666668
 municipio,19267,Terzaga,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
 municipio,19268,Tierzo,Castilla-La Mancha,Guadalajara,0.0,0.0,9.0,2024,0.0,
@@ -7554,7 +7557,6 @@ municipio,19277,Torrecuadrada de Molina,Castilla-La Mancha,Guadalajara,0.0,0.0,8
 municipio,19278,Torrecuadradilla,Castilla-La Mancha,Guadalajara,0.0,0.0,8.0,2024,0.0,
 municipio,19280,Torrejón del Rey,Castilla-La Mancha,Guadalajara,361.0,57316.93,3185.0,2024,0.11334379905808477,158.7726592797784
 municipio,19281,Torremocha de Jadraque,Castilla-La Mancha,Guadalajara,0.0,0.0,,2024,,
-municipio,19282,RENALES,Castilla-La Mancha,Guadalajara,0.0,0.0,9.0,2024,0.0,
 municipio,19285,Torrubia,Castilla-La Mancha,Guadalajara,0.0,0.0,8.0,2024,0.0,
 municipio,19286,Tórtola de Henares,Castilla-La Mancha,Guadalajara,133.0,20762.82,786.0,2024,0.1692111959287532,156.11142857142858
 municipio,19287,Tortuera,Castilla-La Mancha,Guadalajara,0.0,0.0,57.0,2024,0.0,
@@ -8436,8 +8438,6 @@ municipio,28114,Piñuécar-Gandullas,"Madrid, Comunidad de",Madrid,9.0,1226.35,8
 municipio,28115,Pozuelo de Alarcón,"Madrid, Comunidad de",Madrid,1829.0,291434.66,44510.0,2024,0.041091889463042014,159.34098414434115
 municipio,28116,Pozuelo del Rey,"Madrid, Comunidad de",Madrid,83.0,12883.24,692.0,2024,0.1199421965317919,155.21975903614458
 municipio,28119,Quijorna,"Madrid, Comunidad de",Madrid,178.0,26015.15,1930.0,2024,0.0922279792746114,146.15252808988765
-municipio,28120,OTERUELO VAL,"Madrid, Comunidad de",Madrid,0.0,0.0,,2024,,
-municipio,28120,Rascafría,"Madrid, Comunidad de",Madrid,55.0,9740.14,768.0,2024,0.07161458333333333,177.09345454545453
 municipio,28121,Redueña,"Madrid, Comunidad de",Madrid,17.0,2594.35,154.0,2024,0.11038961038961038,152.60882352941175
 municipio,28122,Ribatejada,"Madrid, Comunidad de",Madrid,43.0,7101.86,463.0,2024,0.09287257019438445,165.1595348837209
 municipio,28123,Rivas-Vaciamadrid,"Madrid, Comunidad de",Madrid,7321.0,1114934.08,55908.0,2024,0.13094727051584745,152.2925939079361

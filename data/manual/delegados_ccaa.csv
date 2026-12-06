@@ -1,0 +1,13 @@
+codigo,nombre,delegados,indice_delegados_poblacion,tipo,fuente
+01,Andalucía,46368,0.80,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia, mandatos vigentes 2021-2024)"
+02,Aragón,,1.25,indice,"The Objective 20/04/2025 (índice delegados/población publicado; recuento estimado)"
+05,Canarias,,0.89,indice,"The Objective 20/04/2025 (índice delegados/población publicado; recuento estimado)"
+06,Cantabria,4171,,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia)"
+08,Castilla - La Mancha,,0.86,indice,"The Objective 20/04/2025 (índice delegados/población publicado; recuento estimado)"
+09,Cataluña,59641,,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia)"
+10,Comunitat Valenciana,33347,,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia)"
+11,Extremadura,5730,0.82,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia)"
+13,"Madrid, Comunidad de",45619,,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia)"
+14,"Murcia, Región de",,0.88,indice,"The Objective 20/04/2025 (índice delegados/población publicado; recuento estimado)"
+17,"Rioja, La",2666,,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia)"
+00,Total España,320882,1.00,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia)"

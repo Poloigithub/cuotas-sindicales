@@ -3,6 +3,9 @@
  * G.barras(id, items, opts)     items:  [{etq, v, tip, resalta}]  horizontales
  * G.columnas(id, items, opts)   items:  [{etq, v, tip}]           verticales
  * G.mapa(id, geo, valores, opts) coropleta: valores {codigo: v}, rampa secuencial
+ *                                 (o categórica con opts.categorias = {valor: {color, etq}})
+ * G.pares(id, items, opts)      items:  [{etq, a, b, tip}]  dos valores por fila (punto y punto)
+ * G.dispersion(id, puntos, opts) puntos: [{x, y, etq, tip, grupo}]
  */
 (function () {
   const NS = "http://www.w3.org/2000/svg";
@@ -182,7 +185,8 @@
     c.style.position = "relative";
     const svg = el("svg", { viewBox: vb0.join(" "), role: "img", style: "touch-action:none;cursor:grab;background:var(--fondo)" }, c);
     const g = el("g", {}, svg);
-    const vs = (o.escala || Object.values(valores).map((d) => d.v)).filter((v) => v != null).sort((a, b) => a - b);
+    const vs = o.categorias ? [0, 1] :
+      (o.escala || Object.values(valores).map((d) => d.v)).filter((v) => v != null).sort((a, b) => a - b);
     // cortes por cuantiles (7 clases): más oscuro = tasa más alta
     const cortes = [1, 2, 3, 4, 5, 6].map((k) => vs[Math.floor((k / 7) * (vs.length - 1))]);
     const clase = (v) => cortes.filter((q) => v > q).length + 1;
@@ -192,7 +196,8 @@
       if (o.filtro && !o.filtro(cod)) continue;
       const d = valores[cod];
       const fuera = foral && M.fuera.includes(cod.slice(0, 2));
-      const fill = fuera || !d || d.v == null ? css("--sin-dato") : css(`--seq-${clase(d.v)}`);
+      const fill = fuera || !d || d.v == null ? css("--sin-dato") :
+        o.categorias ? (o.categorias[d.v]?.color || css("--sin-dato")) : css(`--seq-${clase(d.v)}`);
       const p = el("path", { d: geo[cod], fill, stroke: "#ffffff", "stroke-width": o.borde ?? 0.6,
         "vector-effect": "non-scaling-stroke" }, g);
       const h = (ev) => { if (!arrastrando) mostrar(ev, fuera ? `<b>${d?.nombre || cod}</b><br>Régimen foral: sin datos` :
@@ -266,10 +271,76 @@
     const lg = document.createElement("div");
     lg.className = "leyenda";
     const lims = [vs[0], ...cortes, vs[vs.length - 1]];
+    if (o.categorias) {
+      lg.innerHTML = Object.values(o.categorias).map((k) => `<span><i style="background:${k.color}"></i>${k.etq}</span>`).join("") +
+        `<span><i style="background:${css("--sin-dato")}"></i>${o.etqSinDato || "sin dato"}</span>`;
+      c.append(lg);
+      return;
+    }
     lg.innerHTML = lims.slice(0, 7).map((a, i) =>
       `<span><i style="background:${css(`--seq-${i + 1}`)}"></i>${num(a, 1)}–${num(lims[i + 1], 1)}</span>`).join("") +
       `<span><i style="background:${css("--sin-dato")}"></i>${o.etqSinDato || "sin dato / foral"}</span>`;
     c.append(lg);
+  }
+
+  /* ------------------------------------------------------ pares (punto y punto) */
+  function pares(id, items, o = {}) {
+    const W = ancho(id), fila = 26, m = { t: 8, r: 20, b: 26, l: Math.min(o.margen || 150, W * 0.4) };
+    const H = m.t + m.b + items.length * fila;
+    const svg = lienzo(id, W, H);
+    const vals = items.flatMap((d) => [d.a, d.b]).filter((v) => v != null);
+    const min = o.min ?? Math.min(0, ...vals), max = o.max ?? Math.max(...vals) * 1.08;
+    const X = (v) => m.l + ((v - min) / (max - min)) * (W - m.l - m.r);
+    const f = o.fmt || ((v) => num(v, 1));
+    for (const t of ticks(min, max)) {
+      el("line", { x1: X(t), x2: X(t), y1: m.t, y2: H - m.b, class: "rejilla" }, svg);
+      texto(svg, X(t), H - m.b + 16, num(t, 0), { "text-anchor": "middle" });
+    }
+    if (o.ref != null) el("line", { x1: X(o.ref), x2: X(o.ref), y1: m.t, y2: H - m.b, class: "eje", "stroke-dasharray": "4 3" }, svg);
+    items.forEach((d, i) => {
+      const y = m.t + i * fila + fila / 2;
+      texto(svg, m.l - 8, y + 4, d.etq, { "text-anchor": "end", style: d.resalta ? "font-weight:600;fill:var(--texto)" : "" });
+      if (d.a != null && d.b != null) el("line", { x1: X(d.a), x2: X(d.b), y1: y, y2: y, stroke: css("--linea"), "stroke-width": 3 }, svg);
+      if (d.a != null) el("circle", { cx: X(d.a), cy: y, r: 5.5, fill: color(0), stroke: css("--fondo"), "stroke-width": 2 }, svg);
+      if (d.b != null) el("circle", { cx: X(d.b), cy: y, r: 5.5, fill: color(1), stroke: css("--fondo"), "stroke-width": 2 }, svg);
+      const hit = el("rect", { x: 0, y: y - fila / 2, width: W, height: fila, fill: "transparent" }, svg);
+      const h = (ev) => mostrar(ev, d.tip || `<b>${d.etq}</b><br>${o.nombres?.[0] || "A"}: <b>${f(d.a)}</b><br>${o.nombres?.[1] || "B"}: <b>${f(d.b)}</b>`);
+      hit.addEventListener("mousemove", h);
+      hit.addEventListener("touchstart", h, { passive: true });
+      hit.addEventListener("mouseleave", ocultar);
+    });
+    if (o.ejeX) texto(svg, (W + m.l) / 2, H - 2, o.ejeX, { "text-anchor": "middle" });
+    if (o.nombres) leyenda(id, o.nombres, [0, 1]);
+  }
+
+  /* --------------------------------------------------------------- dispersión */
+  function dispersion(id, puntos, o = {}) {
+    const W = ancho(id), H = o.alto || Math.round(Math.min(380, W * 0.7)), m = { t: 14, r: 78, b: 42, l: 52 };
+    const svg = lienzo(id, W, H);
+    const xs = puntos.map((d) => d.x), ys = puntos.map((d) => d.y);
+    const pad = (a, b) => (b - a) * 0.08;
+    const x0 = o.xmin ?? Math.min(...xs) - pad(Math.min(...xs), Math.max(...xs)), x1 = o.xmax ?? Math.max(...xs) + pad(Math.min(...xs), Math.max(...xs));
+    const y0 = o.ymin ?? Math.min(...ys) - pad(Math.min(...ys), Math.max(...ys)), y1 = o.ymax ?? Math.max(...ys) + pad(Math.min(...ys), Math.max(...ys));
+    const X = (v) => m.l + ((v - x0) / (x1 - x0)) * (W - m.l - m.r);
+    const Y = (v) => H - m.b - ((v - y0) / (y1 - y0)) * (H - m.t - m.b);
+    for (const t of ticks(y0, y1)) {
+      el("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: "rejilla" }, svg);
+      texto(svg, m.l - 6, Y(t) + 4, num(t, 0), { "text-anchor": "end" });
+    }
+    for (const t of ticks(x0, x1)) texto(svg, X(t), H - m.b + 16, num(t, 0), { "text-anchor": "middle" });
+    el("line", { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, class: "eje" }, svg);
+    if (o.ejeX) texto(svg, (W + m.l) / 2, H - 6, o.ejeX, { "text-anchor": "middle" });
+    if (o.ejeY) texto(svg, 12, m.t + (H - m.t - m.b) / 2, o.ejeY, { "text-anchor": "middle", transform: `rotate(-90 12 ${m.t + (H - m.t - m.b) / 2})` });
+    puntos.forEach((d) => {
+      const c = el("circle", { cx: X(d.x), cy: Y(d.y), r: 6, fill: color(d.grupo || 0), stroke: css("--fondo"), "stroke-width": 2 }, svg);
+      if (d.etq) texto(svg, X(d.x) + 9, Y(d.y) + 4, d.etq, { style: "font-size:11px" });
+      const hit = el("circle", { cx: X(d.x), cy: Y(d.y), r: 14, fill: "transparent" }, svg);
+      const h = (ev) => mostrar(ev, d.tip || `<b>${d.etq}</b>`);
+      hit.addEventListener("mousemove", h);
+      hit.addEventListener("touchstart", h, { passive: true });
+      hit.addEventListener("mouseleave", ocultar);
+    });
+    if (o.grupos) leyenda(id, o.grupos, o.grupos.map((_, i) => i));
   }
 
   // redibuja todo si cambia el ancho de la ventana
@@ -283,5 +354,5 @@
     t = setTimeout(() => pintores.forEach((f) => f()), 150);
   });
 
-  window.G = { lineas, barras, columnas, mapa, num, registrar };
+  window.G = { lineas, barras, columnas, mapa, pares, dispersion, num, registrar };
 })();

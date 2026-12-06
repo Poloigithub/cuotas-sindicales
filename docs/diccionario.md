@@ -55,9 +55,16 @@ Todos los ficheros están en `data/processed/`, en Parquet y CSV con el mismo co
 | `contexto_epa` | INE, EPA (tablas 65965, 66039, 65966, 65354) | 2006–2025 | Ocupados y asalariados (miles), medias anuales |
 | `contexto_ipc` | INE, IPC (tabla 24077) | anual | Índice medio anual (deflactor) |
 | `contexto_ocde` | OCDE, afiliación sindical (`DF_TUD`) y cobertura de la negociación (`DF_CBC`) | 2000–2023 | España y países de comparación |
+| `mercado_largo` | Mercado de trabajo y pensiones en las fuentes tributarias (modelo 190, `sites/mercado`) | 2013–2024 (por comunidad desde 2019) | **Personas** (no declaraciones) que cobraron salarios, pensiones o desempleo, declaren o no. `tabla` = `grupos_poblacion` (por grupo de perceptores; desde 2020 separa el desempleo por ERTE) o `asalariados_ccaa_tramos_salario` (asalariados por comunidad y tramo de salario en múltiplos del SMI; falta 2020–2021) |
+| `contexto_poblacion_ccaa` | INE, Estadística Continua de Población (tabla 56940) | 2023–2026 | Población residente a 1 de enero por comunidad |
+| `contexto_censo_municipios` | INE, Censo anual de población (tabla 69999) | último año (2024) | Ocupados por municipio (≥500 habitantes), actividad (agricultura, industria, construcción, servicios) y nacionalidad |
+| `data/manual/delegados_ccaa.csv` | Ministerio de Trabajo vía Portal de Transparencia, publicado por The Objective (20/04/2025) | mandatos 2021–2024 | Delegados sindicales por comunidad: recuento (7 comunidades) o índice delegados/población (4 más). Incompleto: faltan Asturias, Baleares, Castilla y León y Galicia |
+
+Tablas de resultados nuevas en `outputs/tablas/`: `denominador_190_ccaa`, `delegados_ccaa`, `descomposicion_ccaa` (tasa real y esperada por tramo y por nacionalidad), `municipios_explicativo`, `modelo_municipal`, `lisa_municipios`, `convergencia_ccaa`, `profundizar_resumen.json` y `cifras_clave.json` (las cifras que se insertan en la web).
 
 ## Avisos
 - **Régimen fiscal común**: no incluye el País Vasco ni Navarra.
 - La unidad es la **declaración**, no la persona. Una declaración conjunta puede incluir a dos personas.
 - Es un **mínimo**: no cuenta a quien no declara ni a quien no anota la cuota (el borrador no la incluye; ver `marco_normativo.md`).
 - «S.E.» = secreto estadístico: ausente, nunca 0.
+- En `xlsx_municipios_largo`, `nivel_territorial = entidad_menor`: entidades que el anexo de 2024 publica con el código INE de su municipio (p. ej. ALEAS con el 19092 de Cogolludo). No son municipios y se excluyen de los análisis municipales.

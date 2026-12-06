@@ -1,0 +1,12 @@
+codigo,nombre,delegados,indice_delegados_poblacion,tipo,fuente,delegados_usados,perceptores_salario_2024,tasa_2024,tasa_sobre_asalariados_2024,delegados_por_mil_asalariados
+01,Andalucía,46368.0,0.8,publicado,"The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia, mandatos vigentes 2021-2024)",46368.0,3751154.0,0.10401244835759559,0.10951936390774679,12.360996109463914
+02,Aragón,,1.25,indice,The Objective 20/04/2025 (índice delegados/población publicado; recuento estimado),11170.0,639034.0,0.10500012824649246,0.12171496352306763,17.479508132587625
+05,Canarias,,0.89,indice,The Objective 20/04/2025 (índice delegados/población publicado; recuento estimado),13120.0,1001690.0,0.12223263465046082,0.12135990176601544,13.09786460881111
+06,Cantabria,4171.0,,publicado,The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia),4171.0,244688.0,0.15357391370935253,0.18851353560452494,17.046197606748187
+08,Castilla-La Mancha,,0.86,indice,The Objective 20/04/2025 (índice delegados/población publicado; recuento estimado),11987.0,937861.0,0.11604958024790124,0.12373795263903713,12.781211714742376
+09,Cataluña,59641.0,,publicado,The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia),59641.0,3806538.0,0.07655493033051439,0.08019517997718661,15.66804272018301
+10,C. Valenciana,33347.0,,publicado,The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia),33347.0,2287883.0,0.09825770928422355,0.10852783992887748,14.57548309944171
+11,Extremadura,5730.0,0.82,publicado,The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia),5730.0,450509.0,0.09823816808962148,0.11046394189683224,12.718946791296068
+13,Madrid,45619.0,,publicado,The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia),45619.0,3476015.0,0.0894303490361543,0.09475045418388586,13.123936461724128
+14,Murcia,,0.88,indice,The Objective 20/04/2025 (índice delegados/población publicado; recuento estimado),9140.0,705762.0,0.09359424164928322,0.09453328459168955,12.950541400642143
+17,La Rioja,2666.0,,publicado,The Objective 20/04/2025 (datos del Ministerio de Trabajo vía Portal de Transparencia),2666.0,138691.0,0.15755223779423477,0.20110172974454002,19.22258834387235
