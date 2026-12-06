@@ -72,3 +72,13 @@ Hallazgo clave: el campo «gastos deducibles» del modelo 190 solo recoge las le
 - **EPA en régimen común**: España menos el País Vasco y Navarra (tabla 66039), para que sea comparable con el IRPF.
 - **Código postal 2024**: «Datos económicos» tiene municipio × CP × 7 tramos (unas 6.600 páginas). La renta inframunicipal y la composición de la renta vienen en una sola tabla con todos los CP, una por tramo.
 - **EDM 2024**: se quitaron las tablas agregadas de renta y situación familiar, porque esos datos ya vienen en la ficha de cada municipio.
+
+## Análisis, web y publicación (6 de diciembre de 2026)
+
+- **Marco nacional** (`src/marco.py`): IRPF + EPA en régimen común + OCDE + modelo 190 → `outputs/tablas/marco_nacional.csv`.
+- **Análisis** (`src/analisis.py`): evolución (euros constantes con el IPC), tasa por tramo de renta, sexo y nacionalidad, tasas territoriales y mapas. Figuras `f01`–`f09` en `outputs/figuras` (PNG+SVG) y mapa municipal interactivo en `outputs/mapas/municipios_2024.html`.
+- **Excel municipales**: la AEAT solo publica los anexos en Excel desde el ejercicio **2023**; para 2013–2022 solo hay tablas web. Se descargan 2023 y 2024 (34 ficheros). El formato de 2024 cambia: el código INE va en una columna aparte (en 2023 iba pegado al nombre, «Agost-03002») y las cabeceras pasan de «Declarantes 14» a «Declarantes partida 14». El parser acepta los dos. El bloque resumen repite comunidades y provincias: se eliminan duplicados.
+- **Control territorial**: la suma de comunidades 2024 da 2.277.763 declaraciones con cuota frente a 2.277.868 del total nacional; la Comunitat Valenciana 2023 reproduce el dato de control (242.531).
+- **Web** (`web/`, `src/web.py`): HTML + SVG sin dependencias, con tooltips. Geometrías es-atlas proyectadas en Python; Canarias trasladada. Se publica con GitHub Actions (`.github/workflows/pages.yml`) en https://poloigithub.github.io/cuotas-sindicales/.
+- **Obsidian** (`src/obsidian.py`): copia el informe y los documentos a `V2027/20 - CGT/29 - PROYECTOS/CUOTAS SINDICALES/` con propiedades del vault (`proyecto` y `referencia`); no sobrescribe notas ajenas.
+- **Pendiente**: serie territorial 2013–2022 (tablas web por comunidad), códigos postales 2024, EDM 2024 y el resto de controles de Castelló (dependen de esas descargas).

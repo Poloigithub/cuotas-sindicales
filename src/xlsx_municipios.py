@@ -35,10 +35,13 @@ OUT = ROOT / "data" / "processed"
 def lista_ficheros(year: int) -> list[str]:
     base = BASE + f"irpfmunicipios_ccaa/{year}/"
     home = BeautifulSoup(fetch(base + "home.html"), "lxml")
-    anexo = next(a["href"] for a in home.find_all("a", href=True)
-                 if "Excel" in a.get_text() and a["href"].startswith("docs_mapa"))
+    anexo = next((a["href"] for a in home.find_all("a", href=True)
+                  if "Excel" in a.get_text() and a["href"].startswith("docs_mapa")), None)
+    if anexo is None:  # los anexos Excel solo existen desde el ejercicio 2023
+        return []
     s = BeautifulSoup(fetch(base + anexo), "lxml")
-    doc = next(a["href"] for a in s.find_all("a", href=True) if a["href"].startswith("doc"))
+    doc = next(a["href"] for a in s.find_all("a", href=True)
+               if re.match(r"doc[0-9a-f]{20,}\.html$", a["href"]))
     s2 = BeautifulSoup(fetch(base + doc), "lxml")
     return [base + a["href"] for a in s2.find_all("a", href=True)
             if a["href"].lower().endswith((".xlsx", ".xls"))]
@@ -65,7 +68,7 @@ def _clean(v) -> str:
 def _casilla(header: str):
     """'Declarantes\\n14' → ('declarantes', '14'); 'Importe\\nPartida  14' → ('importe', '14')."""
     h = _clean(header)
-    m = re.match(r"Declarantes\s+(\d+)$", h)
+    m = re.match(r"Declarantes\s+(?:[Pp]artida\s+)?(\d+)$", h)
     if m:
         return "declarantes", m.group(1)
     m = re.match(r"Importe Partida\s+(\d+)$", h)
@@ -82,6 +85,7 @@ def parse_hoja(d: pd.DataFrame, year: int, url: str, hoja: str):
     for k, h in enumerate(hdr_rows):
         end = hdr_rows[k + 1] if k + 1 < len(hdr_rows) else len(d)
         header = {j: _clean(v) for j, v in enumerate(d.iloc[h]) if pd.notna(v)}
+        codcol = next((j for j, lab in header.items() if lab.startswith("Código")), None)
         valcols = [j for j, lab in header.items()
                    if lab not in ("Distribución Geográfica", "Código Municipio", "Código\nMunicipio")
                    and not lab.startswith("Código")]
@@ -93,8 +97,13 @@ def parse_hoja(d: pd.DataFrame, year: int, url: str, hoja: str):
                     break
                 continue
             m = re.match(r"^(.*)-(\d{5})$", c6)
+            cc = _clean(r.get(codcol)) if codcol is not None else ""
+            if cc.endswith(".0"):
+                cc = cc[:-2]
             if m:
                 nivel, nombre, codigo = "municipio", m.group(1), m.group(2)
+            elif c6 and re.fullmatch(r"\d{4,5}", cc):  # formato 2024: código en columna aparte
+                nivel, nombre, codigo = "municipio", c6, cc.zfill(5)
             elif c5:
                 nivel, nombre, codigo = "provincia", c5, ""
                 prov = c5
@@ -137,7 +146,7 @@ COLS = ["año", "nivel_territorial", "codigo", "nombre", "ccaa", "provincia", "h
         "casilla", "medida", "valor", "secreto", "fuente_url"]
 
 
-def main(y0=2013, y1=2024):
+def main(y0=2023, y1=2024):
     allrows = []
     for y in range(y0, y1 + 1):
         files = lista_ficheros(y)
@@ -155,5 +164,5 @@ def main(y0=2013, y1=2024):
 
 
 if __name__ == "__main__":
-    a = [int(x) for x in sys.argv[1:]] or [2013, 2024]
+    a = [int(x) for x in sys.argv[1:]] or [2023, 2024]
     main(a[0], a[-1])

@@ -85,7 +85,7 @@
     const sec = document.getElementById("municipios");
     const cargar = () => {
       const s = document.createElement("script");
-      s.src = "geo_municipios.js";
+      s.src = "geo_municipios.js?v=1796576969";
       s.onload = () => {
         const vals = {};
         mun.forEach((r) => { vals[r.codigo] = { v: r.tasa == null ? null : r.tasa * 100, nombre: r.nombre,

@@ -20,7 +20,7 @@ DESCARGA = [
     ["src/crawl.py", "mercado", "2013", "2024"],
 ]
 PROCESADO = [
-    ["src/xlsx_municipios.py", "2013", "2024"],
+    ["src/xlsx_municipios.py", "2023", "2024"],
     ["src/procesar_irpf.py"],
     ["src/procesar_locales.py"],
     ["src/procesar_mercado.py"],

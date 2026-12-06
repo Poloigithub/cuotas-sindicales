@@ -197,6 +197,9 @@ def tasas_territoriales(x: pd.DataFrame) -> pd.DataFrame:
     from xlsx_municipios import casilla_sindicatos, casilla_trabajo  # noqa: PLC0415
     out = []
     x = x.assign(casilla=pd.to_numeric(x.casilla, errors="coerce"))
+    # el bloque resumen y los bloques provinciales repiten CCAA y provincias
+    x = x.drop_duplicates(["año", "nivel_territorial", "codigo", "nombre", "ccaa", "casilla", "medida"])
+    x.loc[x.nivel_territorial != "municipio", "provincia"] = ""
     for y, g in x[x.medida.isin(["declarantes", "importe"])].groupby("año"):
         cs, ct = casilla_sindicatos(y), casilla_trabajo(y)
         k = ["nivel_territorial", "codigo", "nombre", "ccaa", "provincia"]
@@ -282,8 +285,65 @@ def main():
     if x is not None:
         terr = tasas_territoriales(x)
         fig_ccaa(terr)
+        mapas(terr)
     exportar_web(e, t, sexo, nac, terr)
     print(e.round(3).to_string())
+
+
+# ---------------------------------------------------------------------- mapas
+def mapas(t: pd.DataFrame):
+    """Mapa estático de provincias (PNG+SVG) y mapa interactivo de municipios (HTML, folium)."""
+    import folium  # noqa: PLC0415
+    import geopandas as gpd  # noqa: PLC0415
+    from matplotlib.colors import BoundaryNorm, ListedColormap  # noqa: PLC0415
+    from shapely.affinity import translate  # noqa: PLC0415
+
+    geo = ROOT / "data" / "raw" / "geo"
+    y = int(t.año.max())
+    prov = gpd.read_file(geo / "es_provincias.topojson", layer="provinces")
+    q = t[(t.año == y) & (t.nivel_territorial == "provincia")].set_index("codigo")
+    prov["tasa"] = prov.id.map(q.tasa) * 100
+    can = prov.id.isin(["35", "38"])
+    prov.loc[can, "geometry"] = prov.loc[can, "geometry"].apply(lambda s: translate(s, 6.5, 7.6))
+    cortes = np.nanquantile(prov.tasa, np.linspace(0, 1, 8))
+    cmap, norm = ListedColormap(estilo.SEQ), BoundaryNorm(cortes, len(estilo.SEQ))
+    fig, ax = plt.subplots(figsize=(8, 6.2))
+    prov[prov.tasa.isna()].plot(ax=ax, color="#d9d7d0", edgecolor="white", linewidth=0.5)
+    prov[prov.tasa.notna()].plot(ax=ax, column="tasa", cmap=cmap, norm=norm, edgecolor="white", linewidth=0.5,
+                                 legend=True, legend_kwds={"shrink": 0.5, "orientation": "horizontal", "pad": 0.01,
+                                                              "label": "% de declaraciones con rentas del trabajo", "format": "%.1f"})
+    ax.set_axis_off()
+    ax.set_aspect(1 / np.cos(np.radians(40)))
+    ax.set_title(f"% que deduce cuota sindical, por provincia, {y}")
+    estilo.pie(fig, f"Fuente: AEAT, Estadística de los declarantes del IRPF por municipios, {y}. "
+               f"{estilo.NOTA_RC} En gris, régimen foral. Canarias desplazada.")
+    estilo.guardar(fig, F / "f09_mapa_provincias")
+
+    mun = gpd.read_file(geo / "es_municipios.topojson", layer="municipalities")
+    q = t[(t.año == y) & (t.nivel_territorial == "municipio")].drop_duplicates("codigo").set_index("codigo")
+    mun["tasa"] = (mun.id.map(q.tasa) * 100).round(1)
+    mun["declaraciones_cuota"] = mun.id.map(q.declaraciones_cuota)
+    mun["declaraciones_trabajo"] = mun.id.map(q.declaraciones_trabajo)
+    mun["geometry"] = mun.geometry.simplify(0.008, preserve_topology=True)
+    mun = mun[["id", "name", "tasa", "declaraciones_cuota", "declaraciones_trabajo", "geometry"]]
+    m = folium.Map(location=[40.2, -3.7], zoom_start=6, tiles="cartodbpositron")
+    import branca.colormap as bcm  # noqa: PLC0415
+    cortes = list(np.nanquantile(mun.tasa, np.linspace(0, 1, 8)))
+    cm = bcm.StepColormap(estilo.SEQ, index=cortes, vmin=cortes[0], vmax=cortes[-1],
+                          caption=f"% de declaraciones con rentas del trabajo que deducen cuota sindical, {y}")
+    gj = mun.to_json(drop_id=True)
+    folium.GeoJson(gj, style_function=lambda f: {
+        "fillColor": "#d9d7d0" if f["properties"]["tasa"] is None else cm(f["properties"]["tasa"]),
+        "fillOpacity": 0.85, "color": "white", "weight": 0.2},
+        tooltip=folium.GeoJsonTooltip(["name", "tasa", "declaraciones_cuota", "declaraciones_trabajo"],
+                                      aliases=["Municipio", "% con cuota", "Con cuota", "Con rentas del trabajo"])).add_to(m)
+    cm.add_to(m)
+    nota = (f"<div style='position:fixed;bottom:8px;left:8px;z-index:999;background:white;padding:4px 8px;font:12px sans-serif'>"
+            f"Fuente: AEAT, IRPF por municipios, {y}. Régimen común (sin País Vasco ni Navarra). "
+            "Gris: secreto estadístico o régimen foral.</div>")
+    m.get_root().html.add_child(folium.Element(nota))
+    (ROOT / "outputs" / "mapas").mkdir(parents=True, exist_ok=True)
+    m.save(str(ROOT / "outputs" / "mapas" / f"municipios_{y}.html"))
 
 
 if __name__ == "__main__":

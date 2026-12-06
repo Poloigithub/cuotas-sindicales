@@ -6,7 +6,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css?v=1796576969">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -33,6 +33,7 @@
   <li><b>Deducen cuota sobre todo las rentas medias.</b> El 17,7 % de las declaraciones de entre 30.000 y 60.000 € la deducen; por debajo de 12.000 €, menos del 6 %.</li>
   <li><b>Las mujeres la deducen tanto o más que los hombres.</b> En 2013 los hombres iban dos puntos por delante; en 2021 se igualan y desde 2022 las mujeres están por encima (10,7 % frente a 10,3 % en 2024), aunque pagan una cuota media más baja.</li>
   <li><b>Las personas extranjeras casi no aparecen:</b> el 2,5 % de sus declaraciones deduce cuota, frente al 10,8 % de las de nacionalidad española.</li>
+  <li><b>Norte alto, Mediterráneo y Madrid bajos.</b> Cantabria, La Rioja, Asturias y Castilla y León están en el 14 % o más; Cataluña (7,7 %) y Madrid (8,9 %) son las comunidades más bajas. Burgos (17,1 %) y Palencia (16,5 %) encabezan las provincias; Girona (5,5 %) es la última.</li>
   <li><b>La cuota media es de 148 € al año</b>, y en euros constantes es más baja que hace diez años (156 € en 2013, a precios de 2024).</li>
 </ul>
 <div class="nota-metodo"><b>Cómo leer los datos.</b> La unidad es la <b>declaración</b>, no la persona: una declaración conjunta puede incluir dos cuotas. Solo cubre el <b>régimen fiscal común</b>: no incluye el País Vasco ni Navarra, que tienen Hacienda propia. Es un <b>mínimo</b>: no cuenta a quien no declara ni a quien no anota la cuota. «Tasa» = declaraciones con cuota sindical / declaraciones con rentas del trabajo, salvo que se diga otra cosa.</div>
@@ -130,8 +131,8 @@
 </section>
 
 <section id="territorio">
-<h2><span class="num">8.</span>Comunidades y provincias</h2>
-<p class="entradilla" id="txt-territorio">La tasa varía mucho entre territorios.</p>
+<h2><span class="num">8.</span>El norte deduce el doble que Cataluña</h2>
+<p class="entradilla" id="txt-territorio">La tasa va del 7,7 % de Cataluña al 15,8 % de La Rioja (sin contar Ceuta, 20,9 %). El mapa dibuja un eje norte-interior alto y una franja mediterránea, Madrid y el suroeste bajos.</p>
 <p class="titulo-graf">% de declaraciones con rentas del trabajo que deducen cuota sindical</p>
 <div class="botones" id="b-terr" aria-label="Año"></div>
 <div class="grafico" id="g-ccaa"></div>
@@ -139,14 +140,17 @@
 <p class="titulo-graf">Por provincias</p>
 <div class="grafico" id="g-mapa-prov"></div>
 <p class="nota">Rampa por cuantiles. En gris, País Vasco y Navarra (régimen foral, sin datos).</p>
-<div id="txt-territorio-2"></div>
+<p>Las provincias más altas son <b>Burgos (17,1 %), Palencia (16,5 %), La Rioja, Cantabria, Asturias y Valladolid</b>. Coinciden con territorios donde pesan la industria y el empleo público, aunque estos datos no permiten comprobar que esa sea la causa. Las más bajas son las <b>cuatro provincias catalanas</b> (Girona, 5,5 %; Barcelona, 8,0 %), Almería, Huesca, Alicante, Huelva y Madrid.</p>
+<p>La cuota media es más alta donde la tasa es más baja: 156 € en Cataluña y 154 € en Madrid y Murcia, frente a 142-146 € en Asturias, Cantabria, La Rioja y Castilla y León.</p>
+<div class="nota-metodo"><b>Cuidado con Cataluña.</b> Una tasa baja no implica por sí sola menos afiliación: puede influir también cómo se declara (asesorías, borrador) o el tipo de empleo. Las diferencias territoriales son asociaciones, no causas.</div>
 </section>
 
 <section id="municipios">
-<h2><span class="num">9.</span>Municipios</h2>
-<p class="entradilla" id="txt-municipios">Foto fija del último año disponible.</p>
+<h2><span class="num">9.</span>Municipios: de Avilés a Pozuelo</h2>
+<p class="entradilla" id="txt-municipios">Foto fija de 2024. Entre los municipios con más de 20.000 declaraciones, la tasa va del 3,5 % de Olot al 20,3 % de Avilés.</p>
+<p>Encabezan la lista ciudades industriales, portuarias o administrativas: <b>Avilés (20,3 %), Algeciras (19,8 %), Burgos (19,1 %), Albacete (19,0 %), Palencia, Ávila, Logroño, Jaén y Sagunto</b>. Al final están las coronas de rentas altas de Madrid y Barcelona (<b>Pozuelo de Alarcón, 4,1 %; Sant Cugat, 4,6 %; Majadahonda, 5,1 %</b>), la Cataluña interior (Olot, Vic) y municipios de agricultura intensiva o turismo (El Ejido, Torrevieja). Entre las grandes ciudades, Valladolid (14,5 %) y Málaga (12,9 %) quedan por encima de la media; Madrid (7,8 %) y Barcelona (6,5 %), por debajo.</p>
 <div class="grafico" id="g-mapa-mun"></div>
-<p class="nota">AEAT. En gris, municipios sin dato (secreto estadístico, la AEAT no publica valores pequeños) y régimen foral.</p>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF por municipios, 2024 (datos base en Excel, sindicatos separados de colegios). Hay dato para 5.296 de 7.603 municipios. En gris, municipios sin dato (secreto estadístico, la AEAT no publica valores pequeños) y régimen foral.</p>
 <p><input class="buscador" id="buscar-mun" type="search" placeholder="Buscar municipio…" aria-label="Buscar municipio"></p>
 <table class="datos" id="t-mun">
 <thead><tr><th>Municipio (más de 5.000 declaraciones)</th><th>Tasa</th><th>Declaraciones con cuota</th><th>Cuota media</th></tr></thead>
@@ -178,9 +182,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js"></script>
-<script src="geo_provincias.js"></script>
-<script src="graficos.js"></script>
-<script src="app.js"></script>
+<script src="datos.js?v=1796576969"></script>
+<script src="geo_provincias.js?v=1796576969"></script>
+<script src="graficos.js?v=1796576969"></script>
+<script src="app.js?v=1796576969"></script>
 </body>
 </html>

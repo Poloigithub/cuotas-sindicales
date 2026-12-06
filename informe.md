@@ -16,7 +16,8 @@ Fuentes: AEAT (Estadística de los declarantes del IRPF; estadística por munici
 8. **La cuota media baja en términos reales.** 148 € en 2024; en euros de 2024 era de 156 € en 2013 y llegó a 166 € en 2019. La inflación de 2022–2023 la recortó un 9 %.
 9. **Colegios profesionales crecen más deprisa**: +40 % entre 2013 y 2024 (796.008 declaraciones), frente al +23 % de las cuotas sindicales.
 
-<!-- TERRITORIO -->
+10. **Norte alto, Mediterráneo y Madrid bajos (2024).** Por comunidades, la tasa va del 7,7 % de Cataluña y el 8,9 % de Madrid al 15,8 % de La Rioja (Ceuta, 20,9 %). Por provincias, de Girona (5,5 %) a Burgos (17,1 %). Donde la tasa es baja, la cuota media es más alta (156 € en Cataluña).
+11. **Municipios: ciudades industriales arriba, coronas ricas abajo.** Entre los municipios con más de 20.000 declaraciones, Avilés (20,3 %), Algeciras (19,8 %) y Burgos (19,1 %) encabezan; Olot (3,5 %), Vic (3,9 %) y Pozuelo de Alarcón (4,1 %) cierran. Madrid capital, 7,8 %; Barcelona, 6,5 %.
 
 ## 1. Marco: empleo, declaraciones y afiliación
 
@@ -130,7 +131,69 @@ La tasa de los hombres baja casi dos puntos; la de las mujeres sube medio punto.
 
 43.285 declaraciones de personas extranjeras dedujeron cuota en 2024, de 1,75 millones con rentas del trabajo.
 
-<!-- TERRITORIO-DETALLE -->
+## 4. Territorio (foto de 2024)
+
+Fuente: AEAT, Estadística de los declarantes del IRPF por municipios, datos base en Excel (2023 y 2024; la AEAT solo publica estos ficheros desde 2023). En ellos las casillas de sindicatos (0014) y colegios (0015) van separadas. Tasa = declarantes con casilla 0014 / declarantes con ingresos computables del trabajo (casilla 0012). La suma de comunidades reproduce el total nacional (2.277.763 frente a 2.277.868) y el control de la Comunitat Valenciana 2023 (242.531).
+
+![Tasa por comunidad](outputs/figuras/f08_tasa_ccaa.png)
+
+*Fuente: AEAT, IRPF por municipios, 2024. Régimen común.*
+
+| Comunidad | Declaraciones con cuota | Tasa | Cuota media (€) |
+|---|---:|---:|---:|
+| Ceuta | 7.092 | 20,9 % | 161 |
+| La Rioja | 27.891 | 15,8 % | 146 |
+| Cantabria | 46.127 | 15,4 % | 143 |
+| Melilla | 5.167 | 15,3 % | 145 |
+| Asturias | 78.393 | 15,0 % | 142 |
+| Castilla y León | 176.927 | 14,0 % | 145 |
+| Canarias | 121.565 | 12,2 % | 136 |
+| Castilla-La Mancha | 116.049 | 11,6 % | 144 |
+| Galicia | 153.966 | 11,3 % | 142 |
+| Aragón | 77.780 | 10,5 % | 145 |
+| Andalucía | 410.824 | 10,4 % | 148 |
+| Comunitat Valenciana | 248.299 | 9,8 % | 147 |
+| Extremadura | 49.765 | 9,8 % | 138 |
+| Illes Balears | 56.580 | 9,6 % | 153 |
+| Región de Murcia | 66.718 | 9,4 % | 154 |
+| Comunidad de Madrid | 329.354 | 8,9 % | 154 |
+| Cataluña | 305.266 | 7,7 % | 156 |
+| **Régimen común** | **2.277.763** | **10,2 %** | **148** |
+
+El orden de 2023 es casi idéntico: es un patrón estable, no un efecto de un año.
+
+![Mapa por provincias](outputs/figuras/f09_mapa_provincias.png)
+
+*Fuente: AEAT, IRPF por municipios, 2024. En gris, régimen foral.*
+
+- **Provincias más altas:** Ceuta (20,9 %), Burgos (17,1 %), Palencia (16,5 %), La Rioja (15,8 %), Cantabria (15,4 %), Melilla (15,3 %), Asturias (15,0 %), Valladolid (14,9 %).
+- **Más bajas:** Girona (5,5 %), Lleida (7,0 %), Tarragona (7,9 %), Barcelona (8,0 %), Almería (8,1 %), Huesca (8,4 %), Alicante (8,4 %), Huelva (8,7 %), Madrid (8,9 %).
+- Coinciden con territorios donde pesan la industria y el empleo público (arriba) o el turismo, la agricultura intensiva y los servicios privados (abajo), pero estos datos no permiten comprobar que esa sea la causa. Tampoco permiten separar afiliación de comportamiento declarativo (asesorías, uso del borrador).
+
+### Municipios
+
+Mapa interactivo: [outputs/mapas/municipios_2024.html](outputs/mapas/municipios_2024.html). Hay dato para 5.296 de los 7.603 municipios del régimen común; el resto está bajo secreto estadístico.
+
+| Municipios con más de 20.000 declaraciones con rentas del trabajo | Tasa |
+|---|---:|
+| Avilés | 20,3 % |
+| Algeciras | 19,8 % |
+| Burgos | 19,1 % |
+| Albacete | 19,0 % |
+| Palencia | 18,8 % |
+| Ávila | 18,7 % |
+| Logroño | 18,1 % |
+| … | |
+| Majadahonda | 5,1 % |
+| El Ejido | 5,1 % |
+| Sant Cugat del Vallès | 4,6 % |
+| Pozuelo de Alarcón | 4,1 % |
+| Vic | 3,9 % |
+| Olot | 3,5 % |
+
+Grandes ciudades: Valladolid 14,5 %; Málaga 12,9 %; Sevilla 12,2 %; Zaragoza 11,7 %; Castelló de la Plana 11,6 %; Madrid 7,8 %; Barcelona 6,5 %. La mediana municipal es el 7,5 % (los municipios pequeños pesan igual que los grandes).
+
+**Pendiente:** la serie territorial 2013–2022 (tablas web de la AEAT por comunidad, en descarga) y los códigos postales de 2024.
 
 ## Métodos
 

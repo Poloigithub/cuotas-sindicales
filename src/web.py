@@ -53,7 +53,7 @@ def main():
     d = json.loads((W / "datos.json").read_text())
     prov = gpd.read_file(GEO / "es_provincias.topojson", layer="provinces")
     gp, alto, caja = _proyectar(prov, 0.01)
-    d["mapa"] = {"ancho": ANCHO, "alto": round(alto, 1), "caja_canarias": [round(v, 1) for v in caja],
+    d["mapa"] = {"ancho": ANCHO, "alto": round(alto, 1), "caja_canarias": [round(max(v, 1), 1) for v in caja],
                  "fuera": sorted(FUERA)}
     (W / "datos.js").write_text("window.DATOS = " + json.dumps(d, ensure_ascii=False) + ";\n")
     (W / "geo_provincias.js").write_text("window.GEO_PROV = " + json.dumps(gp) + ";\n")
