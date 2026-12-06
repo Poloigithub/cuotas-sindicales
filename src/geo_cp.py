@@ -1,9 +1,8 @@
 """Contornos de códigos postales (inigoflores/ds-codigos-postales, 2017) para la web.
 
-Descarga solo las provincias con datos de la AEAT por código postal (y Castellón entera),
+Descarga solo las provincias con datos de la AEAT por código postal,
 con pausa de 1–2 s y caché en data/raw/geo/cp/. Escribe:
     web/geo_cp.js   window.GEO_CP = {municipio_ine: {"vb": viewBox, "cp": {codigo: d}}}
-                    + "prov12": todos los CP de la provincia de Castellón
 Cada municipio se proyecta en su propio marco (equirectangular local), para dibujarlo solo.
 """
 from __future__ import annotations
@@ -81,8 +80,6 @@ def main():
             sub = g[g.COD_POSTAL.isin(cps)].dissolve("COD_POSTAL").reset_index()
             if len(sub):
                 out[m] = proyectar(sub, 0.0003)
-        if prov == "12":  # provincia de Castellón entera
-            out["prov12"] = proyectar(g.dissolve("COD_POSTAL").reset_index(), 0.001)
         print(prov, FICHERO[prov], "ok", flush=True)
     f = ROOT / "web" / "geo_cp.js"
     f.write_text("window.GEO_CP = " + json.dumps(out) + ";\n")

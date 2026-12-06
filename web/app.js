@@ -148,7 +148,7 @@
     const escalaCP = cps.map((r) => r.tasa_combinada * 100);
     alVer("cp", () => cargar("geo_cp.js").then(() => {
       const sel = document.getElementById("s-cp-mun");
-      const opciones = Object.keys(window.GEO_CP).filter((k) => k !== "prov12").map((k) => {
+      const opciones = Object.keys(window.GEO_CP).map((k) => {
         const r = cps.find((x) => x.codigo_municipio === k);
         return [k, r ? r.municipio.replace(/^.*\//, "") : k];
       }).sort((a, b) => a[1].localeCompare(b[1], "es"));
@@ -158,7 +158,7 @@
       sel.addEventListener("change", pinta);
       G.registrar(pinta);
     }));
-    alVer("castellon", () => Promise.all([cargar("geo_municipios.js"), cargar("geo_cp.js")]).then(() => {
+    alVer("castellon", () => cargar("geo_municipios.js").then(() => {
       const valsM = {}, escM = [];
       (D.municipios_ultimo || []).filter((r) => r.codigo.startsWith("12")).forEach((r) => {
         valsM[r.codigo] = { v: r.tasa == null ? null : r.tasa * 100, nombre: r.nombre,
@@ -167,10 +167,6 @@
       });
       G.registrar(() => G.mapa("g-cs-mun", window.GEO_MUN, valsM, { filtro: (k) => k.startsWith("12"), ajustar: true,
         escala: escM, borde: 0.6, etqSinDato: "secreto estadístico" }));
-      const gp = window.GEO_CP.prov12;
-      G.registrar(() => G.mapa("g-cs-cp", gp.cp, valsCP, { vb: gp.vb, escala: escalaCP, borde: 0.5,
-        etqSinDato: "sin datos por código postal",
-        sinDato: (k) => `<b>${k}</b><br>Sin datos: la AEAT solo publica códigos postales de municipios grandes` }));
     }));
     const b = document.getElementById("buscar-cp");
     b.value = "Castelló";

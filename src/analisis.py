@@ -414,18 +414,6 @@ def mapas_castellon(t: pd.DataFrame, cp: pd.DataFrame | None):
     dibuja(mun, "tasa", f"Provincia de Castellón: % que deduce cuota sindical, {y}",
            f"Fuente: AEAT, IRPF por municipios, {y} (solo sindicatos). Gris: secreto estadístico.",
            "f12_castellon_municipios", np.nanquantile(mun.tasa, np.linspace(0, 1, 8)), "% de declaraciones con rentas del trabajo")
-    if cp is None:
-        return
-    g = gpd.read_file(geo / "cp" / "CASTELLON.geojson").to_crs(4326)
-    g["COD_POSTAL"] = g.COD_POSTAL.astype(str).str.zfill(5)
-    g = g.dissolve("COD_POSTAL").reset_index()
-    c = cp[(cp.año == y) & (cp.nivel_territorial == "codigo_postal")].set_index("codigo")
-    g["tasa"] = g.COD_POSTAL.map(c.tasa_combinada) * 100
-    todas = cp[(cp.año == y) & (cp.nivel_territorial == "codigo_postal")].tasa_combinada * 100
-    dibuja(g, "tasa", f"Provincia de Castellón: % con cuota sindical o de colegio, por CP, {y}",
-           f"Fuente: AEAT, IRPF por código postal, {y} (sindicatos y colegios sumados). Contornos CP: inigoflores (2017). "
-           "La AEAT solo publica CP de municipios grandes: en la provincia, solo Castelló de la Plana (en gris, sin datos).",
-           "f13_castellon_cp", np.nanquantile(todas, np.linspace(0, 1, 8)), "% de declaraciones con rentas del trabajo (escala nacional de CP)")
 
 
 # ---------------------------------------------------------------------- mapas
