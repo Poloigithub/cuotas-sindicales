@@ -183,7 +183,8 @@
     const c = document.getElementById(id);
     c.innerHTML = "";
     c.style.position = "relative";
-    const svg = el("svg", { viewBox: vb0.join(" "), role: "img", style: "touch-action:none;cursor:grab;background:var(--fondo)" }, c);
+    const svg = el("svg", { viewBox: vb0.join(" "), role: "img", class: "mapa",
+      style: "touch-action:none;cursor:grab;background:var(--fondo);overflow:hidden" }, c);
     const g = el("g", {}, svg);
     const vs = o.categorias ? [0, 1] :
       (o.escala || Object.values(valores).map((d) => d.v)).filter((v) => v != null).sort((a, b) => a - b);
@@ -217,7 +218,12 @@
       vb = [bb.x - m, bb.y - m, bb.width + 2 * m, bb.height + 2 * m];
     }
     const base = vb.slice();
-    const pon = () => svg.setAttribute("viewBox", vb.join(" "));
+    // no deja sacar el mapa de su recuadro: la vista siempre queda dentro de la extensión inicial
+    const pon = () => {
+      vb[0] = Math.min(Math.max(vb[0], base[0]), base[0] + base[2] - vb[2]);
+      vb[1] = Math.min(Math.max(vb[1], base[1]), base[1] + base[3] - vb[3]);
+      svg.setAttribute("viewBox", vb.join(" "));
+    };
     pon();
     // ----- zoom y arrastre
     const aSvg = (cx, cy) => { const r = svg.getBoundingClientRect();
