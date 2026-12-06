@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# caché de descargas: se regenera con run.py (puede ocupar varios GB)
+data/raw/
+.claude/

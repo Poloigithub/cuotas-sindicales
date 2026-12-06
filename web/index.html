@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Quién se desgrava la cuota sindical en España?</title>
+<meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
+<meta name="author" content="@poloi">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav class="indice" aria-label="Secciones">
+  <a href="#cuantos">1. Cuántos</a>
+  <a href="#marco">2. EPA y OCDE</a>
+  <a href="#normativa">3. Normativa</a>
+  <a href="#cuanto">4. Cuánto se paga</a>
+  <a href="#renta">5. Renta</a>
+  <a href="#sexo">6. Mujeres y hombres</a>
+  <a href="#nacionalidad">7. Nacionalidad</a>
+  <a href="#territorio">8. Comunidades y provincias</a>
+  <a href="#municipios">9. Municipios</a>
+  <a href="#metodo">Metodología</a>
+</nav>
+<main>
+<p class="cabecera">Elaborado por <b>@poloi</b> · usando Claude Opus 5.5 · 6 de diciembre de 2026 · <a href="https://github.com/Poloigithub/cuotas-sindicales">datos y código</a></p>
+<h1>¿Quién se desgrava la cuota sindical en España?</h1>
+<p>La cuota sindical es un gasto deducible en el IRPF. La Agencia Tributaria publica cuántas declaraciones la deducen y por cuánto dinero, por nivel de renta, sexo, nacionalidad y territorio. Este análisis reúne esos datos de <b>2013 a 2024</b> y los compara con la Encuesta de Población Activa (EPA) y con la tasa de afiliación sindical de la OCDE.</p>
+<ul class="claves">
+  <li><b>2,28 millones de declaraciones dedujeron cuota sindical en 2024</b>, por 337 millones de euros. Es el 10,2 % de las declaraciones con rentas del trabajo.</li>
+  <li><b>Bajó hasta 2016 y desde entonces sube.</b> Entre 2013 y 2016 cayó un 3 %; entre 2016 y 2024 creció un 27 %, algo más que el empleo asalariado (22 %). La proporción sobre las declaraciones con rentas del trabajo apenas se mueve: entre el 9,7 % y el 10,7 %.</li>
+  <li><b>La cifra fiscal es parecida a la de la OCDE.</b> Las declaraciones con cuota equivalen al 13,1 % de los asalariados de la EPA; la OCDE da una afiliación del 12,5 % en 2023. Pero no miden lo mismo: el IRPF también recoge a pensionistas y parados que pagan cuota, y deja fuera a quien no declara o no la anota.</li>
+  <li><b>Hacienda no sabe quién paga cuota.</b> La empresa no la comunica en el modelo 190 y el borrador no la incluye: hay que anotarla a mano. Los datos son un <b>mínimo</b>.</li>
+  <li><b>Deducen cuota sobre todo las rentas medias.</b> El 17,7 % de las declaraciones de entre 30.000 y 60.000 € la deducen; por debajo de 12.000 €, menos del 6 %.</li>
+  <li><b>Las mujeres la deducen tanto o más que los hombres.</b> En 2013 los hombres iban dos puntos por delante; en 2021 se igualan y desde 2022 las mujeres están por encima (10,7 % frente a 10,3 % en 2024), aunque pagan una cuota media más baja.</li>
+  <li><b>Las personas extranjeras casi no aparecen:</b> el 2,5 % de sus declaraciones deduce cuota, frente al 10,8 % de las de nacionalidad española.</li>
+  <li><b>La cuota media es de 148 € al año</b>, y en euros constantes es más baja que hace diez años (156 € en 2013, a precios de 2024).</li>
+</ul>
+<div class="nota-metodo"><b>Cómo leer los datos.</b> La unidad es la <b>declaración</b>, no la persona: una declaración conjunta puede incluir dos cuotas. Solo cubre el <b>régimen fiscal común</b>: no incluye el País Vasco ni Navarra, que tienen Hacienda propia. Es un <b>mínimo</b>: no cuenta a quien no declara ni a quien no anota la cuota. «Tasa» = declaraciones con cuota sindical / declaraciones con rentas del trabajo, salvo que se diga otra cosa.</div>
+
+<section id="cuantos">
+<h2><span class="num">1.</span>2,28 millones de declaraciones deducen cuota sindical</h2>
+<p class="entradilla">Tras tres años de caída (2013-2016), la cifra sube cada año salvo en 2019, y en 2024 alcanza su máximo de la serie.</p>
+<p class="titulo-graf">Declaraciones con cuota sindical deducida (millones)</p>
+<div class="grafico" id="g-evolucion"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF, 2013-2024. Régimen fiscal común.</p>
+<div class="cifras">
+  <div class="cifra"><b>2.277.868</b><span>declaraciones con cuota sindical, 2024</span></div>
+  <div class="cifra"><b>337 M€</b><span>cuotas sindicales deducidas, 2024</span></div>
+  <div class="cifra"><b>10,2 %</b><span>de las declaraciones con rentas del trabajo</span></div>
+</div>
+<p>La subida desde 2016 acompaña al crecimiento del empleo y del número de declaraciones. Por eso la proporción de declaraciones con rentas del trabajo que deducen cuota se mantiene entre el 9,7 % (2020) y el 10,7 % (2013): <b>más gente deduce cuota, pero en la misma proporción que antes</b>.</p>
+</section>
+
+<section id="marco">
+<h2><span class="num">2.</span>Del empleo a la cuota deducida</h2>
+<p class="entradilla">Para entender la cifra hay que situarla: cuánta gente trabaja (EPA), cuánta declara la renta y cuánta está afiliada según la OCDE.</p>
+<p class="titulo-graf">Del empleo a la cuota deducida, <span id="año-embudo"></span> (millones)</p>
+<div class="grafico" id="g-embudo"></div>
+<p class="nota">AEAT; INE, EPA (medias anuales, sin País Vasco ni Navarra); OCDE/AIAS ICTWSS. Las declaraciones con rentas del trabajo superan a los asalariados porque incluyen pensiones y prestaciones por desempleo, que fiscalmente son rentas del trabajo.</p>
+<p>Hay más declaraciones con rentas del trabajo (21,9 millones en 2023) que personas asalariadas (16,8 millones en la EPA, en el mismo territorio). La razón es que <b>pensiones y paro cuentan como rentas del trabajo</b> en el IRPF. Así que la tasa sobre declaraciones con rentas del trabajo mezcla asalariados, pensionistas y parados.</p>
+<p class="titulo-graf">Dos medidas de la afiliación (% de asalariados)</p>
+<div class="grafico" id="g-ocde"></div>
+<p class="nota">IRPF: declaraciones con cuota sindical / asalariados de la EPA (régimen común). OCDE: afiliados / asalariados, España (indicador <i>trade union density</i>).</p>
+<p>Las dos series se parecen en el nivel (12-14 %) pero no en la tendencia: la OCDE baja del 16,1 % (2013) al 12,5 % (2023), mientras que la serie fiscal se queda estable. Desde 2021, <b>hay más declaraciones con cuota que afiliados estimados por la OCDE</b> (un 6 % más en 2023).</p>
+<div class="nota-metodo"><b>¿Por qué no cuadran?</b> Empujan hacia arriba: pensionistas y parados afiliados que deducen la cuota (la OCDE solo cuenta asalariados) y personas con dos afiliaciones. Empujan hacia abajo: afiliados que no declaran (están por debajo del límite de 22.000 €), que declaran sin anotar la cuota o que viven en el País Vasco o Navarra. No se puede saber cuánto pesa cada efecto con estos datos.</div>
+</section>
+
+<section id="normativa">
+<h2><span class="num">3.</span>Qué dice la ley, y por qué mucha gente no la deduce</h2>
+<p class="entradilla">La cuota sindical es deducible sin límite, pero Hacienda no la conoce: hay que anotarla a mano.</p>
+<h3>Un gasto deducible del trabajo, sin límite</h3>
+<p>El <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a19">artículo 19.2.d de la Ley del IRPF</a> considera gasto deducible de los rendimientos del trabajo «las cuotas satisfechas a sindicatos». No tiene límite (las de colegios profesionales, sí: 500 € al año, y solo si la colegiación es obligatoria). Se anota en la casilla 0014 de la declaración (en años anteriores, 011, 012 o 013).</p>
+<p>La deducción reduce la base imponible, no el impuesto. El ahorro real es la cuota por el tipo marginal: con la cuota media de 148 €, entre <b>28 y 44 € al año</b> para quien tributa al 19-30 %, y <b>nada</b> para quien no llega a pagar IRPF.</p>
+<h3>El borrador no la incluye</h3>
+<p>Las empresas informan a Hacienda de lo que pagan y retienen en el <b>modelo 190</b>. Ese modelo recoge las cotizaciones a la Seguridad Social, pero <b>no las cuotas sindicales</b>, aunque se descuenten en nómina (Orden EHA/3127/2009). Los sindicatos tampoco tienen que informar. Por eso, los datos fiscales no las traen y la persona tiene que añadirlas en Renta WEB.</p>
+<h3>Por qué una persona afiliada puede no aparecer</h3>
+<table class="datos">
+<thead><tr><th>Motivo</th><th>Tipo</th></tr></thead>
+<tbody>
+<tr><td>No está obligada a declarar (un pagador y menos de 22.000 €) y no declara</td><td>Normativo</td></tr>
+<tr><td>Declara, pero no añade la cuota al borrador</td><td>Administrativo</td></tr>
+<tr><td>No le compensa: su base liquidable es cero y la cuota no le ahorra nada</td><td>Económico</td></tr>
+<tr><td>Vive en el País Vasco o Navarra (régimen foral)</td><td>Territorial</td></tr>
+<tr><td>Declaración conjunta: dos cuotas en una sola declaración</td><td>Estadístico</td></tr>
+</tbody>
+</table>
+<p class="nota">Son explicaciones posibles: la AEAT no publica el motivo de cada caso. Más detalle en el <a href="https://github.com/Poloigithub/cuotas-sindicales/blob/main/docs/marco_normativo.md">marco normativo</a>.</p>
+</section>
+
+<section id="cuanto">
+<h2><span class="num">4.</span>148 € al año de cuota media, y bajando en términos reales</h2>
+<p class="entradilla">La cuota media sube en euros corrientes, pero menos que los precios: en euros de 2024, en 2013 era de 156 €.</p>
+<p class="titulo-graf">Cuota sindical media deducida por declaración (€)</p>
+<div class="grafico" id="g-media"></div>
+<p class="nota">AEAT; INE, IPC (media anual). Importe deducido / declaraciones con cuota.</p>
+<p>La cuota real se mantuvo hasta 2021 y cayó con la inflación de 2022-2023: las cuotas sindicales no se actualizaron al ritmo de los precios. El importe total deducido (337 millones en 2024) sí crece en términos reales, porque hay más declaraciones.</p>
+<p class="titulo-graf">Sindicatos y colegios profesionales (millones de declaraciones)</p>
+<div class="grafico" id="g-colegios"></div>
+<p class="nota">AEAT. Colegios: solo los de colegiación obligatoria.</p>
+<p>Las cuotas de colegios profesionales crecen más deprisa: un 40 % entre 2013 y 2024, frente al 23 % de las sindicales.</p>
+</section>
+
+<section id="renta">
+<h2><span class="num">5.</span>Deducen cuota sobre todo las rentas medias</h2>
+<p class="entradilla">La tasa sube con la renta hasta los 60.000 € y luego baja. Las rentas bajas casi no deducen la cuota.</p>
+<p class="titulo-graf">% de declaraciones con rentas del trabajo que deducen cuota sindical, por renta</p>
+<div class="botones" id="b-tramos" aria-label="Año"></div>
+<div class="grafico" id="g-tramos"></div>
+<p class="nota">AEAT. Tramos de rendimientos e imputaciones de la declaración, en miles de euros corrientes. Se omite el tramo de más de 601.000 €.</p>
+<p>En las rentas de 30.000 a 60.000 €, casi <b>una de cada cinco</b> declaraciones deduce cuota sindical. Por debajo de 12.000 €, menos de una de cada veinte. Encaja con dos explicaciones que no se excluyen: la afiliación es menor en el empleo precario y mal pagado, y a quien no paga IRPF la deducción no le ahorra nada, así que tiene menos motivos para anotarla.</p>
+<p>Los tramos están en euros corrientes: con la subida de salarios, cada año hay más declaraciones en los tramos altos. Por eso conviene comparar la forma de la curva, no un tramo concreto entre años.</p>
+</section>
+
+<section id="sexo">
+<h2><span class="num">6.</span>Las mujeres ya deducen cuota más que los hombres</h2>
+<p class="entradilla">En 2013 los hombres iban dos puntos por delante. En 2021 se igualan y desde 2022 las mujeres van por delante.</p>
+<p class="titulo-graf">% de declaraciones individuales que deducen cuota sindical</p>
+<div class="grafico" id="g-sexo"></div>
+<p class="nota">AEAT. Declaraciones individuales de mujeres y de hombres (las conjuntas se publican aparte). Denominador: declaraciones con ingresos íntegros del trabajo.</p>
+<p>En 2024 deducen cuota el 10,7 % de las declaraciones individuales de mujeres y el 10,3 % de las de hombres. Son ya más de un millón de declaraciones de mujeres. La cuota media de las mujeres es más baja (141 € frente a 154 €), coherente con salarios y jornadas menores.</p>
+</section>
+
+<section id="nacionalidad">
+<h2><span class="num">7.</span>La población extranjera casi no aparece</h2>
+<p class="entradilla">Solo el 2,5 % de las declaraciones de personas extranjeras deduce cuota sindical, cuatro veces menos que las de nacionalidad española.</p>
+<p class="titulo-graf">% de declaraciones que deducen cuota sindical, por nacionalidad</p>
+<div class="grafico" id="g-nac"></div>
+<p class="nota">AEAT. Nacionalidad del declarante principal. Denominador: declaraciones con ingresos íntegros del trabajo.</p>
+<p>La diferencia es enorme y estable. Con estos datos no se puede separar cuánto se debe a menor afiliación (empleo más temporal, sectores con poca presencia sindical) y cuánto a declarar sin anotar la cuota.</p>
+</section>
+
+<section id="territorio">
+<h2><span class="num">8.</span>Comunidades y provincias</h2>
+<p class="entradilla" id="txt-territorio">La tasa varía mucho entre territorios.</p>
+<p class="titulo-graf">% de declaraciones con rentas del trabajo que deducen cuota sindical</p>
+<div class="botones" id="b-terr" aria-label="Año"></div>
+<div class="grafico" id="g-ccaa"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF por municipios (datos base en Excel). La línea discontinua es el total del régimen común.</p>
+<p class="titulo-graf">Por provincias</p>
+<div class="grafico" id="g-mapa-prov"></div>
+<p class="nota">Rampa por cuantiles. En gris, País Vasco y Navarra (régimen foral, sin datos).</p>
+<div id="txt-territorio-2"></div>
+</section>
+
+<section id="municipios">
+<h2><span class="num">9.</span>Municipios</h2>
+<p class="entradilla" id="txt-municipios">Foto fija del último año disponible.</p>
+<div class="grafico" id="g-mapa-mun"></div>
+<p class="nota">AEAT. En gris, municipios sin dato (secreto estadístico, la AEAT no publica valores pequeños) y régimen foral.</p>
+<p><input class="buscador" id="buscar-mun" type="search" placeholder="Buscar municipio…" aria-label="Buscar municipio"></p>
+<table class="datos" id="t-mun">
+<thead><tr><th>Municipio (más de 5.000 declaraciones)</th><th>Tasa</th><th>Declaraciones con cuota</th><th>Cuota media</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+<section id="metodo">
+<h2>Metodología</h2>
+<h3>Fuentes</h3>
+<ul>
+  <li><b>AEAT, Estadística de los declarantes del IRPF</b> (2013-2024): totales, tramos de renta, sexo, nacionalidad. Tablas web.</li>
+  <li><b>AEAT, Estadística de los declarantes del IRPF por municipios</b>: datos base en Excel (casillas de sindicatos y de rentas del trabajo), por comunidad, provincia y municipio.</li>
+  <li><b>AEAT, Mercado de trabajo y pensiones en las fuentes tributarias</b> (modelo 190): perceptores de salarios, declaren o no.</li>
+  <li><b>INE, EPA</b> (ocupados y asalariados, medias anuales) e <b>IPC</b> (deflactor).</li>
+  <li><b>OCDE/AIAS ICTWSS</b>: tasa de afiliación sindical (<i>trade union density</i>).</li>
+  <li><b>BOE</b>: Ley 35/2006 del IRPF (arts. 19 y 96) y Orden EHA/3127/2009 (modelo 190).</li>
+</ul>
+<h3>Avisos</h3>
+<ul>
+  <li><b>Régimen común.</b> País Vasco y Navarra tienen Hacienda foral y no están. A la EPA se le restan esas tres provincias y Navarra para comparar.</li>
+  <li><b>Declaraciones, no personas.</b> En la tabla por declarante (2018-2024) se ve que las personas son algo más que las declaraciones (2,28 millones en 2024).</li>
+  <li><b>Mínimo.</b> No cuenta a quien no declara ni a quien no anota la cuota.</li>
+  <li><b>No es afiliación.</b> La cifra fiscal depende de declarar y de anotar la cuota. Las correlaciones con otras variables son asociaciones, no causas.</li>
+  <li><b>Secreto estadístico.</b> Cuando la AEAT no publica un dato («S.E.»), se trata como ausente, nunca como cero.</li>
+  <li><b>Casillas.</b> La casilla de cuotas sindicales cambia de número (011 en 2013; 012 en 2014-2016; 013 en 2017; 014 desde 2018). Las variables se identifican por su texto.</li>
+</ul>
+<p>Datos descargados de forma automatizada, con caché y pausas entre peticiones. Código, datos procesados y documentación del proceso en <a href="https://github.com/Poloigithub/cuotas-sindicales">GitHub</a>.</p>
+</section>
+<footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
+</main>
+<script src="datos.js"></script>
+<script src="geo_provincias.js"></script>
+<script src="graficos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

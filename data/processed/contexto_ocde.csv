@@ -1,0 +1,250 @@
+pais,nombre_pais,medida,nombre_medida,año,valor
+BEL,Belgium,TUD,Trade union density,2001,56.299999
+BEL,Belgium,TUD,Trade union density,2002,55.299999
+BEL,Belgium,TUD,Trade union density,2003,54.099998
+BEL,Belgium,TUD,Trade union density,2004,54.099998
+BEL,Belgium,TUD,Trade union density,2005,53.700001
+BEL,Belgium,TUD,Trade union density,2006,54.5
+BEL,Belgium,TUD,Trade union density,2007,54.900002
+BEL,Belgium,TUD,Trade union density,2008,54.900002
+BEL,Belgium,TUD,Trade union density,2009,54.799999
+BEL,Belgium,TUD,Trade union density,2010,54.5
+BEL,Belgium,TUD,Trade union density,2011,55.5
+BEL,Belgium,TUD,Trade union density,2012,55.400002
+BEL,Belgium,TUD,Trade union density,2013,54.5
+BEL,Belgium,TUD,Trade union density,2014,54.400002
+BEL,Belgium,TUD,Trade union density,2015,53.200001
+BEL,Belgium,TUD,Trade union density,2016,52.5
+BEL,Belgium,TUD,Trade union density,2017,51.900002
+BEL,Belgium,TUD,Trade union density,2018,51.799999
+BEL,Belgium,TUD,Trade union density,2019,51.099998
+BEL,Belgium,TUD,Trade union density,2020,52.599998
+BEL,Belgium,TUD,Trade union density,2021,50.599998
+BEL,Belgium,TUD,Trade union density,2022,49.400002
+BEL,Belgium,TUD,Trade union density,2023,47.5
+DNK,Denmark,TUD,Trade union density,2000,72.5
+DNK,Denmark,TUD,Trade union density,2001,71.400002
+DNK,Denmark,TUD,Trade union density,2002,70.800003
+DNK,Denmark,TUD,Trade union density,2003,68.099998
+DNK,Denmark,TUD,Trade union density,2004,70.199997
+DNK,Denmark,TUD,Trade union density,2005,69.400002
+DNK,Denmark,TUD,Trade union density,2006,67.199997
+DNK,Denmark,TUD,Trade union density,2007,65.300003
+DNK,Denmark,TUD,Trade union density,2008,64.199997
+DNK,Denmark,TUD,Trade union density,2009,64.300003
+DNK,Denmark,TUD,Trade union density,2010,64.5
+DNK,Denmark,TUD,Trade union density,2011,64.900002
+DNK,Denmark,TUD,Trade union density,2012,64.5
+DNK,Denmark,TUD,Trade union density,2013,64.199997
+DNK,Denmark,TUD,Trade union density,2014,64.099998
+DNK,Denmark,TUD,Trade union density,2015,63.900002
+DNK,Denmark,TUD,Trade union density,2016,63.200001
+DNK,Denmark,TUD,Trade union density,2017,62.599998
+DNK,Denmark,TUD,Trade union density,2018,63.400002
+DNK,Denmark,TUD,Trade union density,2019,62.900002
+DNK,Denmark,TUD,Trade union density,2020,64.0
+DNK,Denmark,TUD,Trade union density,2021,63.099998
+DNK,Denmark,TUD,Trade union density,2022,61.599998
+DNK,Denmark,TUD,Trade union density,2023,60.900002
+DNK,Denmark,TUD,Trade union density,2024,60.400002
+FIN,Finland,TUD,Trade union density,2000,73.599998
+FIN,Finland,TUD,Trade union density,2001,78.699997
+FIN,Finland,TUD,Trade union density,2002,76.599998
+FIN,Finland,TUD,Trade union density,2003,75.199997
+FIN,Finland,TUD,Trade union density,2004,74.800003
+FIN,Finland,TUD,Trade union density,2005,74.0
+FIN,Finland,TUD,Trade union density,2006,73.0
+FIN,Finland,TUD,Trade union density,2007,71.699997
+FIN,Finland,TUD,Trade union density,2009,72.599998
+FIN,Finland,TUD,Trade union density,2010,72.5
+FIN,Finland,TUD,Trade union density,2011,71.099998
+FIN,Finland,TUD,Trade union density,2012,69.900002
+FIN,Finland,TUD,Trade union density,2013,68.0
+FIN,Finland,TUD,Trade union density,2014,67.599998
+FIN,Finland,TUD,Trade union density,2015,66.900002
+FIN,Finland,TUD,Trade union density,2016,65.099998
+FIN,Finland,TUD,Trade union density,2017,62.400002
+FIN,Finland,TUD,Trade union density,2018,60.200001
+FIN,Finland,TUD,Trade union density,2019,59.400002
+FIN,Finland,TUD,Trade union density,2020,59.900002
+FIN,Finland,TUD,Trade union density,2021,57.299999
+FIN,Finland,TUD,Trade union density,2022,53.799999
+FIN,Finland,TUD,Trade union density,2023,52.299999
+FIN,Finland,TUD,Trade union density,2024,51.400002
+FRA,France,TUD,Trade union density,2008,10.7
+FRA,France,TUD,Trade union density,2019,10.1
+DEU,Germany,TUD,Trade union density,2000,22.0
+DEU,Germany,TUD,Trade union density,2001,21.4
+DEU,Germany,TUD,Trade union density,2002,21.1
+DEU,Germany,TUD,Trade union density,2003,20.700001
+DEU,Germany,TUD,Trade union density,2004,19.799999
+DEU,Germany,TUD,Trade union density,2005,19.6
+DEU,Germany,TUD,Trade union density,2006,19.1
+DEU,Germany,TUD,Trade union density,2007,18.4
+DEU,Germany,TUD,Trade union density,2008,17.799999
+DEU,Germany,TUD,Trade union density,2009,17.6
+DEU,Germany,TUD,Trade union density,2010,17.299999
+DEU,Germany,TUD,Trade union density,2011,17.0
+DEU,Germany,TUD,Trade union density,2012,16.799999
+DEU,Germany,TUD,Trade union density,2013,16.6
+DEU,Germany,TUD,Trade union density,2014,16.4
+DEU,Germany,TUD,Trade union density,2015,16.200001
+DEU,Germany,TUD,Trade union density,2016,15.9
+DEU,Germany,TUD,Trade union density,2017,15.6
+DEU,Germany,TUD,Trade union density,2018,15.4
+DEU,Germany,TUD,Trade union density,2019,15.1
+DEU,Germany,TUD,Trade union density,2020,15.1
+DEU,Germany,TUD,Trade union density,2021,14.8
+DEU,Germany,TUD,Trade union density,2022,14.4
+DEU,Germany,TUD,Trade union density,2023,14.3
+DEU,Germany,TUD,Trade union density,2024,14.1
+ITA,Italy,TUD,Trade union density,2000,32.299999
+ITA,Italy,TUD,Trade union density,2001,31.9
+ITA,Italy,TUD,Trade union density,2002,31.299999
+ITA,Italy,TUD,Trade union density,2003,31.200001
+ITA,Italy,TUD,Trade union density,2004,31.6
+ITA,Italy,TUD,Trade union density,2005,31.5
+ITA,Italy,TUD,Trade union density,2006,31.299999
+ITA,Italy,TUD,Trade union density,2007,31.5
+ITA,Italy,TUD,Trade union density,2008,31.700001
+ITA,Italy,TUD,Trade union density,2009,32.5
+ITA,Italy,TUD,Trade union density,2010,33.0
+ITA,Italy,TUD,Trade union density,2011,33.0
+ITA,Italy,TUD,Trade union density,2012,33.299999
+ITA,Italy,TUD,Trade union density,2013,33.599998
+ITA,Italy,TUD,Trade union density,2014,33.5
+ITA,Italy,TUD,Trade union density,2015,32.5
+ITA,Italy,TUD,Trade union density,2016,31.799999
+ITA,Italy,TUD,Trade union density,2017,31.4
+ITA,Italy,TUD,Trade union density,2018,30.799999
+ITA,Italy,TUD,Trade union density,2019,30.6
+ITA,Italy,TUD,Trade union density,2020,31.200001
+ITA,Italy,TUD,Trade union density,2021,30.6
+ITA,Italy,TUD,Trade union density,2022,30.1
+ITA,Italy,TUD,Trade union density,2023,30.0
+ITA,Italy,TUD,Trade union density,2024,30.200001
+ESP,Spain,TUD,Trade union density,2000,14.8
+ESP,Spain,TUD,Trade union density,2001,14.7
+ESP,Spain,TUD,Trade union density,2002,14.7
+ESP,Spain,TUD,Trade union density,2003,14.6
+ESP,Spain,TUD,Trade union density,2004,14.6
+ESP,Spain,TUD,Trade union density,2005,14.6
+ESP,Spain,TUD,Trade union density,2006,14.6
+ESP,Spain,TUD,Trade union density,2007,15.4
+ESP,Spain,TUD,Trade union density,2008,16.0
+ESP,Spain,TUD,Trade union density,2009,16.9
+ESP,Spain,TUD,Trade union density,2010,16.700001
+ESP,Spain,TUD,Trade union density,2011,16.700001
+ESP,Spain,TUD,Trade union density,2012,16.700001
+ESP,Spain,TUD,Trade union density,2013,16.1
+ESP,Spain,TUD,Trade union density,2014,15.1
+ESP,Spain,TUD,Trade union density,2015,13.7
+ESP,Spain,TUD,Trade union density,2016,13.2
+ESP,Spain,TUD,Trade union density,2017,12.7
+ESP,Spain,TUD,Trade union density,2018,12.6
+ESP,Spain,TUD,Trade union density,2019,12.4
+ESP,Spain,TUD,Trade union density,2020,13.4
+ESP,Spain,TUD,Trade union density,2021,13.1
+ESP,Spain,TUD,Trade union density,2022,12.8
+ESP,Spain,TUD,Trade union density,2023,12.5
+SWE,Sweden,TUD,Trade union density,2000,79.0
+SWE,Sweden,TUD,Trade union density,2001,77.5
+SWE,Sweden,TUD,Trade union density,2002,77.400002
+SWE,Sweden,TUD,Trade union density,2003,77.5
+SWE,Sweden,TUD,Trade union density,2005,75.900002
+SWE,Sweden,TUD,Trade union density,2006,74.5
+SWE,Sweden,TUD,Trade union density,2007,71.099998
+SWE,Sweden,TUD,Trade union density,2008,68.599998
+SWE,Sweden,TUD,Trade union density,2009,68.699997
+SWE,Sweden,TUD,Trade union density,2010,68.5
+SWE,Sweden,TUD,Trade union density,2011,67.800003
+SWE,Sweden,TUD,Trade union density,2012,67.800003
+SWE,Sweden,TUD,Trade union density,2013,68.099998
+SWE,Sweden,TUD,Trade union density,2014,67.599998
+SWE,Sweden,TUD,Trade union density,2015,67.400002
+SWE,Sweden,TUD,Trade union density,2016,67.099998
+SWE,Sweden,TUD,Trade union density,2017,66.5
+SWE,Sweden,TUD,Trade union density,2018,65.900002
+SWE,Sweden,TUD,Trade union density,2019,65.599998
+SWE,Sweden,TUD,Trade union density,2020,67.0
+SWE,Sweden,TUD,Trade union density,2021,67.0
+SWE,Sweden,TUD,Trade union density,2022,65.5
+SWE,Sweden,TUD,Trade union density,2023,65.199997
+GBR,United Kingdom,TUD,Trade union density,2016,23.5
+GBR,United Kingdom,TUD,Trade union density,2019,23.6
+GBR,United Kingdom,TUD,Trade union density,2020,23.9
+GBR,United Kingdom,TUD,Trade union density,2021,23.200001
+GBR,United Kingdom,TUD,Trade union density,2022,22.299999
+GBR,United Kingdom,TUD,Trade union density,2023,22.4
+GBR,United Kingdom,TUD,Trade union density,2024,22.0
+BEL,Belgium,TUD,Trade union density,2000,56.599998
+FRA,France,TUD,Trade union density,2000,10.8
+FRA,France,TUD,Trade union density,2001,10.8
+FRA,France,TUD,Trade union density,2002,10.8
+FRA,France,TUD,Trade union density,2003,10.8
+FRA,France,TUD,Trade union density,2004,10.5
+FRA,France,TUD,Trade union density,2005,10.5
+FRA,France,TUD,Trade union density,2010,10.8
+FRA,France,TUD,Trade union density,2013,11.0
+FRA,France,TUD,Trade union density,2016,10.8
+PRT,Portugal,TUD,Trade union density,2009,20.4
+PRT,Portugal,TUD,Trade union density,2011,18.6
+SWE,Sweden,TUD,Trade union density,2004,76.400002
+GBR,United Kingdom,TUD,Trade union density,2001,29.299999
+GBR,United Kingdom,TUD,Trade union density,2002,28.799999
+GBR,United Kingdom,TUD,Trade union density,2003,29.299999
+GBR,United Kingdom,TUD,Trade union density,2004,28.799999
+GBR,United Kingdom,TUD,Trade union density,2005,28.6
+GBR,United Kingdom,TUD,Trade union density,2006,28.299999
+GBR,United Kingdom,TUD,Trade union density,2007,28.0
+GBR,United Kingdom,TUD,Trade union density,2008,27.5
+GBR,United Kingdom,TUD,Trade union density,2009,27.4
+GBR,United Kingdom,TUD,Trade union density,2010,26.6
+GBR,United Kingdom,TUD,Trade union density,2011,26.0
+GBR,United Kingdom,TUD,Trade union density,2012,26.1
+GBR,United Kingdom,TUD,Trade union density,2013,25.6
+GBR,United Kingdom,TUD,Trade union density,2014,25.0
+GBR,United Kingdom,TUD,Trade union density,2015,24.700001
+GBR,United Kingdom,TUD,Trade union density,2017,23.299999
+GBR,United Kingdom,TUD,Trade union density,2018,23.4
+PRT,Portugal,TUD,Trade union density,2002,18.6
+PRT,Portugal,TUD,Trade union density,2003,19.200001
+PRT,Portugal,TUD,Trade union density,2004,19.6
+PRT,Portugal,TUD,Trade union density,2006,19.5
+PRT,Portugal,TUD,Trade union density,2008,19.200001
+PRT,Portugal,TUD,Trade union density,2010,18.200001
+PRT,Portugal,TUD,Trade union density,2015,15.4
+PRT,Portugal,TUD,Trade union density,2016,14.6
+PRT,Portugal,TUD,Trade union density,2020,13.9
+SWE,Sweden,TUD,Trade union density,2024,65.900002
+FIN,Finland,TUD,Trade union density,2008,70.599998
+GBR,United Kingdom,TUD,Trade union density,2000,29.799999
+OECD,OECD,TUD,Trade union density,2000,20.269323
+OECD,OECD,TUD,Trade union density,2001,19.965414
+OECD,OECD,TUD,Trade union density,2002,19.675617
+OECD,OECD,TUD,Trade union density,2003,19.418367
+OECD,OECD,TUD,Trade union density,2004,19.047894
+OECD,OECD,TUD,Trade union density,2005,18.864422
+OECD,OECD,TUD,Trade union density,2006,18.224724
+OECD,OECD,TUD,Trade union density,2007,18.038916
+OECD,OECD,TUD,Trade union density,2008,17.887299
+OECD,OECD,TUD,Trade union density,2009,17.953562
+OECD,OECD,TUD,Trade union density,2010,17.634466
+OECD,OECD,TUD,Trade union density,2011,17.444511
+OECD,OECD,TUD,Trade union density,2012,17.089111
+OECD,OECD,TUD,Trade union density,2013,16.857544
+OECD,OECD,TUD,Trade union density,2014,16.484352
+OECD,OECD,TUD,Trade union density,2015,16.296755
+OECD,OECD,TUD,Trade union density,2016,15.951301
+OECD,OECD,TUD,Trade union density,2017,15.81855
+OECD,OECD,TUD,Trade union density,2018,15.659195
+OECD,OECD,TUD,Trade union density,2019,15.593255
+OECD,OECD,TUD,Trade union density,2020,16.074997
+OECD,OECD,TUD,Trade union density,2021,15.800541
+OECD,OECD,TUD,Trade union density,2022,15.321722
+OECD,OECD,TUD,Trade union density,2023,15.207269
+OECD,OECD,TUD,Trade union density,2024,15.155582
+ESP,Spain,ERB,Employees with the right to bargain,2021,91.199997
+ESP,Spain,ERB,Employees with the right to bargain,2022,91.5
+ESP,Spain,ERB,Employees with the right to bargain,2023,91.800003
+ESP,Spain,ERB,Employees with the right to bargain,2024,92.099998

@@ -1,0 +1,290 @@
+"""Análisis: evolución nacional, perfil (tramo, sexo, nacionalidad) y foto territorial.
+
+Lee data/processed/*.parquet y outputs/tablas/marco_nacional.csv (src/marco.py).
+Escribe:
+    outputs/tablas/*.csv          tablas del informe
+    outputs/figuras/*.png|svg     figuras estáticas (fuente y año al pie)
+    web/datos.json                datos para la web (GitHub Pages)
+
+Toda tasa = declaraciones con cuota sindical / declaraciones con rendimientos del trabajo
+(misma tabla, mismo año). Unidad: declaración. Régimen fiscal común.
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).parent))
+import estilo  # noqa: E402
+from territorio import ccaa_codigo, provincia_codigo  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+P = ROOT / "data" / "processed"
+T = ROOT / "outputs" / "tablas"
+F = ROOT / "outputs" / "figuras"
+W = ROOT / "web"
+FUENTE_IRPF = "Fuente: AEAT, Estadística de los declarantes del IRPF"
+TRAMOS = ["Negativo y Cero", "(0 - 1,5]", "(1,5 - 6]", "(6 - 12]", "(12 - 21]", "(21 - 30]",
+          "(30 - 60]", "(60 - 150]", "(150 - 601]", "Mayor de 601"]
+
+estilo.aplicar()
+
+
+def irpf() -> pd.DataFrame:
+    return pd.read_parquet(P / "irpf_largo.parquet")
+
+
+def ipc() -> pd.Series:
+    return pd.read_csv(P / "contexto_ipc.csv").set_index("año").ipc_medio
+
+
+# ------------------------------------------------------------------ evolución
+def evolucion(d: pd.DataFrame) -> pd.DataFrame:
+    m = pd.read_csv(T / "marco_nacional.csv", index_col=0)
+    e = m[["declaraciones_cuota_sindical", "declaraciones_cuota_colegios", "importe_cuota_sindical",
+           "declaraciones_con_trabajo", "tasa_desgravacion_sobre_trabajo",
+           "declaraciones_cuota_sobre_asalariados", "afiliacion_ocde_pct"]].copy()
+    e["media_cuota"] = e.importe_cuota_sindical / e.declaraciones_cuota_sindical
+    base = ipc()
+    ult = int(e.index.max())
+    e["media_cuota_real"] = e.media_cuota * base.loc[ult] / base.reindex(e.index)
+    e["importe_real"] = e.importe_cuota_sindical * base.loc[ult] / base.reindex(e.index)
+    e["var_anual_pct"] = e.declaraciones_cuota_sindical.pct_change() * 100
+    e.to_csv(T / "evolucion_nacional.csv")
+    return e
+
+
+def fig_evolucion(e: pd.DataFrame):
+    y0, y1 = int(e.index.min()), int(e.index.max())
+    fig, ax = plt.subplots(figsize=(8, 4.2))
+    s = e.declaraciones_cuota_sindical / 1e6
+    ax.plot(s.index, s.values, color=estilo.SERIES[0], marker="o", ms=4)
+    for x in (y0, 2016, y1):
+        if x in s.index:
+            ax.annotate(f"{s[x]:.2f} M", (x, s[x]), textcoords="offset points", xytext=(0, 8),
+                        ha="center", fontsize=9, color=estilo.TEXT)
+    ax.set_ylim(0, s.max() * 1.15)
+    ax.set_title(f"Declaraciones con cuota sindical deducida, {y0}–{y1} (millones)")
+    estilo.pie(fig, f"{FUENTE_IRPF}, {y0}–{y1}. {estilo.NOTA_RC} Unidad: declaración. Es un mínimo.")
+    fig.subplots_adjust(bottom=0.16)
+    estilo.guardar(fig, F / "f01_evolucion_declaraciones")
+
+    fig, ax = plt.subplots(figsize=(8, 4.2))
+    ax.plot(e.index, e.media_cuota, color=estilo.SERIES[0], label="Euros corrientes")
+    ax.plot(e.index, e.media_cuota_real, color=estilo.SERIES[1], label=f"Euros de {y1} (IPC)")
+    ax.set_ylim(0, e[["media_cuota", "media_cuota_real"]].max().max() * 1.2)
+    ax.legend(loc="lower right")
+    ax.set_title("Cuota sindical media deducida por declaración (€)")
+    estilo.pie(fig, f"{FUENTE_IRPF}; INE, IPC. {y0}–{y1}. {estilo.NOTA_RC}")
+    fig.subplots_adjust(bottom=0.16)
+    estilo.guardar(fig, F / "f02_cuota_media")
+
+
+def fig_marco(e: pd.DataFrame):
+    m = pd.read_csv(T / "marco_nacional.csv", index_col=0)
+    y = int(m.dropna(subset=["afiliacion_ocde_pct", "declaraciones_cuota_sindical"]).index.max())
+    fig, ax = plt.subplots(figsize=(8, 4.2))
+    a = m.declaraciones_cuota_sobre_asalariados * 100
+    ax.plot(a.index, a.values, color=estilo.SERIES[0], label="IRPF: declaraciones con cuota / asalariados EPA")
+    ax.plot(m.index, m.afiliacion_ocde_pct, color=estilo.SERIES[1], label="OCDE: afiliación sindical (% asalariados)")
+    ax.set_ylim(0, 20)
+    ax.legend(loc="lower left")
+    ax.set_title("IRPF y OCDE: dos medidas de la afiliación (% de asalariados)")
+    estilo.pie(fig, "Fuente: AEAT (IRPF); INE (EPA, sin País Vasco ni Navarra); OCDE/AIAS ICTWSS (DF_TUD, España). "
+               "El IRPF incluye pensionistas y parados que deducen cuota: no es una tasa de afiliación.")
+    fig.subplots_adjust(bottom=0.18)
+    estilo.guardar(fig, F / "f03_irpf_vs_ocde")
+
+    r = m.loc[y]
+    filas = [("Ocupados (EPA)", r.ocupados_epa_rc), ("Asalariados (EPA)", r.asalariados_epa_rc),
+             ("Declaraciones con rentas del trabajo*", r.declaraciones_con_trabajo),
+             ("Afiliados estimados (OCDE × EPA)", r.afiliados_estimados_ocde_rc),
+             ("Declaraciones con cuota sindical", r.declaraciones_cuota_sindical)]
+    if "perceptores_salario_190" in m and not np.isnan(r.get("perceptores_salario_190", np.nan)):
+        filas.insert(2, ("Perceptores de salarios (modelo 190)", r.perceptores_salario_190))
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    lab, val = zip(*filas)
+    ax.barh(range(len(val))[::-1], np.array(val) / 1e6, color=estilo.SERIES[0], height=0.6)
+    for i, v in enumerate(val):
+        ax.text(v / 1e6 + 0.2, len(val) - 1 - i, f"{v/1e6:.2f} M", va="center", fontsize=9)
+    ax.set_yticks(range(len(val))[::-1], lab)
+    ax.set_xlim(0, max(val) / 1e6 * 1.18)
+    ax.grid(axis="y", visible=False)
+    ax.set_title(f"Del empleo a la cuota deducida, {y} (millones)")
+    estilo.pie(fig, f"Fuente: AEAT; INE; OCDE. {y}. {estilo.NOTA_RC} *Incluye pensiones y prestaciones por desempleo.")
+    fig.subplots_adjust(bottom=0.2)
+    estilo.guardar(fig, F / "f04_embudo")
+    return y
+
+
+# --------------------------------------------------------------------- perfil
+def tramos(d: pd.DataFrame) -> pd.DataFrame:
+    q = d[(d.nivel_territorial == "nacional") & (d.desagregacion == "tramo_rendimiento|tipo_declaracion=Total")]
+    p = q.pivot_table(index=["año", "categoria"], columns="variable", values="numero", aggfunc="first")
+    imp = q[q.variable == "cuota_sindical"].set_index(["año", "categoria"]).media
+    t = pd.DataFrame({"declaraciones_trabajo": p.ingresos_computables_trabajo,
+                      "declaraciones_cuota": p.cuota_sindical, "media_cuota": imp}).reset_index()
+    t["tasa"] = t.declaraciones_cuota / t.declaraciones_trabajo
+    t = t[t.categoria.isin(TRAMOS)]
+    t["orden"] = t.categoria.map({k: i for i, k in enumerate(TRAMOS)})
+    t = t.sort_values(["año", "orden"]).drop(columns="orden")
+    t.to_csv(T / "tasa_por_tramo.csv", index=False)
+    return t
+
+
+def fig_tramos(t: pd.DataFrame):
+    y = int(t.año.max())
+    q = t[(t.año == y) & ~t.categoria.isin(["Mayor de 601"])]
+    fig, ax = plt.subplots(figsize=(8, 4.2))
+    ax.bar(range(len(q)), q.tasa * 100, color=estilo.SERIES[0], width=0.6)
+    for i, v in enumerate(q.tasa * 100):
+        ax.text(i, v + 0.3, f"{v:.1f}", ha="center", fontsize=8.5)
+    ax.set_xticks(range(len(q)), q.categoria.replace({"Negativo y Cero": "≤ 0"}), fontsize=8)
+    ax.set_xlabel("Rendimientos e imputaciones de la declaración (miles de €)")
+    ax.grid(axis="x", visible=False)
+    ax.set_title(f"% que deduce cuota sindical, por nivel de renta, {y}")
+    estilo.pie(fig, f"{FUENTE_IRPF}, {y}. {estilo.NOTA_RC} Tramo de más de 601.000 € omitido.")
+    fig.subplots_adjust(bottom=0.2)
+    estilo.guardar(fig, F / "f05_tasa_por_tramo")
+
+
+def grupo(d: pd.DataFrame, desag: str, cats: list[str]) -> pd.DataFrame:
+    q = d[(d.nivel_territorial == "nacional") & (d.desagregacion == desag)
+          & d.variable.isin(["cuota_sindical", "ingresos_integros_trabajo"]) & d.categoria.isin(cats)]
+    p = q.pivot_table(index=["año", "categoria"], columns="variable", values="numero", aggfunc="first")
+    imp = q[q.variable == "cuota_sindical"].pivot_table(index=["año", "categoria"], values="importe")
+    p["tasa"] = p.cuota_sindical / p.ingresos_integros_trabajo
+    p["media_cuota"] = imp.importe / p.cuota_sindical
+    p = p.reset_index()
+    p.to_csv(T / f"tasa_por_{desag}.csv", index=False)
+    return p
+
+
+def fig_grupo(p: pd.DataFrame, nombre: str, titulo: str, nota: str):
+    fig, ax = plt.subplots(figsize=(8, 4.2))
+    grupos = list(p.groupby("categoria", sort=False))
+    finales = sorted(((g.tasa.iloc[-1], c) for c, g in grupos), reverse=True)
+    dy = {c: (7 if k == 0 else -9) for k, (_, c) in enumerate(finales)}
+    for i, (c, g) in enumerate(grupos):
+        ax.plot(g.año, g.tasa * 100, color=estilo.SERIES[i], label=c)
+        ax.annotate(f"{g.tasa.iloc[-1]*100:.1f} %", (g.año.iloc[-1], g.tasa.iloc[-1] * 100),
+                    textcoords="offset points", xytext=(6, dy[c]), va="center", fontsize=9)
+    ax.set_ylim(0, p.tasa.max() * 100 * 1.25)
+    ax.set_xlim(p.año.min() - 0.3, p.año.max() + 1)
+    ax.legend(loc="lower left")
+    ax.set_title(titulo)
+    estilo.pie(fig, f"{FUENTE_IRPF}, {p.año.min()}–{p.año.max()}. {estilo.NOTA_RC} {nota}")
+    fig.subplots_adjust(bottom=0.16)
+    estilo.guardar(fig, F / nombre)
+
+
+# ----------------------------------------------------------------- territorio
+def territorio_xlsx() -> pd.DataFrame | None:
+    f = P / "xlsx_municipios_largo.parquet"
+    if not f.exists():
+        return None
+    x = pd.read_parquet(f)
+    return x
+
+
+def tasas_territoriales(x: pd.DataFrame) -> pd.DataFrame:
+    """Tasa por territorio: declarantes con cuota sindical / declarantes con rentas del trabajo."""
+    from xlsx_municipios import casilla_sindicatos, casilla_trabajo  # noqa: PLC0415
+    out = []
+    x = x.assign(casilla=pd.to_numeric(x.casilla, errors="coerce"))
+    for y, g in x[x.medida.isin(["declarantes", "importe"])].groupby("año"):
+        cs, ct = casilla_sindicatos(y), casilla_trabajo(y)
+        k = ["nivel_territorial", "codigo", "nombre", "ccaa", "provincia"]
+        a = g[(g.casilla == cs)].pivot_table(index=k, columns="medida", values="valor", aggfunc="first")
+        b = g[(g.casilla == ct) & (g.medida == "declarantes")].set_index(k).valor
+        r = a.rename(columns={"declarantes": "declaraciones_cuota", "importe": "importe_cuota"})
+        r["declaraciones_trabajo"] = b
+        r["año"] = y
+        out.append(r.reset_index())
+    t = pd.concat(out, ignore_index=True)
+    t["tasa"] = t.declaraciones_cuota / t.declaraciones_trabajo
+    t["media_cuota"] = t.importe_cuota / t.declaraciones_cuota
+    sin = t.codigo.fillna("") == ""
+    t.loc[sin & (t.nivel_territorial == "ccaa"), "codigo"] = t.nombre.map(ccaa_codigo)
+    t.loc[sin & (t.nivel_territorial == "provincia"), "codigo"] = t.nombre.map(provincia_codigo)
+    t.to_csv(T / "tasa_territorial.csv", index=False)
+    return t
+
+
+def fig_ccaa(t: pd.DataFrame):
+    y = int(t.año.max())
+    q = t[(t.año == y) & (t.nivel_territorial == "ccaa")].sort_values("tasa")
+    nac = q.declaraciones_cuota.sum() / q.declaraciones_trabajo.sum()
+    fig, ax = plt.subplots(figsize=(8, 5))
+    ax.barh(q.nombre, q.tasa * 100, color=estilo.SERIES[0], height=0.6)
+    ax.axvline(nac * 100, color=estilo.TEXT2, lw=1, ls="--")
+    ax.text(nac * 100, len(q) - 0.4, f" media {nac*100:.1f} %", fontsize=8.5, color=estilo.TEXT2)
+    for i, v in enumerate(q.tasa * 100):
+        ax.text(v + 0.15, i, f"{v:.1f}", va="center", fontsize=8.5)
+    ax.grid(axis="y", visible=False)
+    ax.set_title(f"% que deduce cuota sindical, por comunidad autónoma, {y}")
+    estilo.pie(fig, f"Fuente: AEAT, Estadística de los declarantes del IRPF por municipios, {y}. "
+               f"{estilo.NOTA_RC} Ceuta y Melilla incluidas en régimen común.")
+    fig.subplots_adjust(bottom=0.12)
+    estilo.guardar(fig, F / "f08_tasa_ccaa")
+
+
+# ----------------------------------------------------------------------- web
+def _j(df: pd.DataFrame, cols) -> list[dict]:
+    return json.loads(df[cols].to_json(orient="records", force_ascii=False))
+
+
+def exportar_web(e, t_tramo, sexo, nac, terr):
+    m = pd.read_csv(T / "marco_nacional.csv", index_col=0)
+    datos = {
+        "evolucion": _j(e.reset_index().rename(columns={"index": "año"}),
+                        ["año", "declaraciones_cuota_sindical", "declaraciones_cuota_colegios",
+                         "importe_cuota_sindical", "media_cuota", "media_cuota_real",
+                         "tasa_desgravacion_sobre_trabajo", "declaraciones_cuota_sobre_asalariados",
+                         "afiliacion_ocde_pct"]),
+        "marco": json.loads(m.reset_index().rename(columns={"index": "año"}).to_json(orient="records")),
+        "tramos": _j(t_tramo, ["año", "categoria", "tasa", "media_cuota", "declaraciones_cuota"]),
+        "sexo": _j(sexo, ["año", "categoria", "tasa", "media_cuota", "cuota_sindical"]),
+        "nacionalidad": _j(nac, ["año", "categoria", "tasa", "media_cuota", "cuota_sindical"]),
+    }
+    if terr is not None:
+        k = ["año", "nivel_territorial", "codigo", "nombre", "tasa", "media_cuota",
+             "declaraciones_cuota", "declaraciones_trabajo"]
+        datos["ccaa"] = _j(terr[terr.nivel_territorial == "ccaa"], k)
+        datos["provincias"] = _j(terr[terr.nivel_territorial == "provincia"], k)
+        y = int(terr.año.max())
+        datos["municipios_ultimo"] = _j(terr[(terr.nivel_territorial == "municipio") & (terr.año == y)], k)
+    W.mkdir(parents=True, exist_ok=True)
+    (W / "datos.json").write_text(json.dumps(datos, ensure_ascii=False, allow_nan=False,
+                                             default=lambda o: None).replace("NaN", "null"))
+
+
+def main():
+    d = irpf()
+    e = evolucion(d)
+    fig_evolucion(e)
+    fig_marco(e)
+    t = tramos(d)
+    fig_tramos(t)
+    sexo = grupo(d, "sexo", ["Varón", "Mujer"])
+    fig_grupo(sexo, "f06_tasa_sexo", "% de declaraciones individuales con cuota sindical, por sexo",
+              "Solo declaraciones individuales (las conjuntas, aparte).")
+    nac = grupo(d, "nacionalidad", ["Nacional", "Extranjero"])
+    fig_grupo(nac, "f07_tasa_nacionalidad", "% de declaraciones con cuota sindical, por nacionalidad",
+              "Nacionalidad del declarante principal.")
+    x = territorio_xlsx()
+    terr = None
+    if x is not None:
+        terr = tasas_territoriales(x)
+        fig_ccaa(terr)
+    exportar_web(e, t, sexo, nac, terr)
+    print(e.round(3).to_string())
+
+
+if __name__ == "__main__":
+    main()
