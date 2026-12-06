@@ -267,7 +267,7 @@ def exportar_web(e, t_tramo, sexo, nac, terr, sc=None, cp=None):
     if cp is not None:
         y = int(cp.año.max())
         datos["cp_ultimo"] = _j(cp[(cp.año == y) & (cp.nivel_territorial == "codigo_postal")],
-                                ["año", "codigo", "nombre", "municipio", "tasa_combinada",
+                                ["año", "codigo", "nombre", "municipio", "codigo_municipio", "tasa_combinada",
                                  "declaraciones_cuotas", "declaraciones_trabajo"])
     W.mkdir(parents=True, exist_ok=True)
     (W / "datos.json").write_text(json.dumps(datos, ensure_ascii=False, allow_nan=False,
@@ -299,6 +299,8 @@ def main():
     cp = codigos_postales()
     if cp is not None:
         fig_castello(cp)
+    if terr is not None:
+        mapas_castellon(terr, cp)
     exportar_web(e, t, sexo, nac, terr, sc, cp)
     print(e.round(3).to_string())
 
@@ -355,7 +357,7 @@ def codigos_postales() -> pd.DataFrame | None:
     c = pd.read_parquet(f)
     c = c[(c.categoria == "Total") & c.variable.isin(["cuota_sindical_y_colegios", "ingresos_integros_trabajo"])
           & c.nivel_territorial.isin(["codigo_postal", "municipio"])]
-    p = c.pivot_table(index=["año", "nivel_territorial", "codigo", "nombre", "municipio"], columns="variable",
+    p = c.pivot_table(index=["año", "nivel_territorial", "codigo", "nombre", "municipio", "codigo_municipio"], columns="variable",
                       values="numero", aggfunc="first").reset_index()
     p = p.rename(columns={"cuota_sindical_y_colegios": "declaraciones_cuotas",
                           "ingresos_integros_trabajo": "declaraciones_trabajo"})
@@ -381,6 +383,49 @@ def fig_castello(cp: pd.DataFrame):
                "sumados: no equivale a afiliación sindical.")
     fig.subplots_adjust(bottom=0.2)
     estilo.guardar(fig, F / "f11_castello_cp")
+
+
+def mapas_castellon(t: pd.DataFrame, cp: pd.DataFrame | None):
+    """Provincia de Castellón: municipios (solo sindicatos) y códigos postales (combinada)."""
+    import geopandas as gpd  # noqa: PLC0415
+    from matplotlib.colors import BoundaryNorm, ListedColormap  # noqa: PLC0415
+
+    geo = ROOT / "data" / "raw" / "geo"
+    y = int(t.año.max())
+    cmap = ListedColormap(estilo.SEQ)
+
+    def dibuja(g, col, titulo, pie, nombre, cortes, etq):
+        fig, ax = plt.subplots(figsize=(6.5, 7.5))
+        g[g[col].isna()].plot(ax=ax, color="#d9d7d0", edgecolor="white", linewidth=0.4)
+        g[g[col].notna()].plot(ax=ax, column=col, cmap=cmap, norm=BoundaryNorm(cortes, len(estilo.SEQ)),
+                               edgecolor="white", linewidth=0.4, legend=True,
+                               legend_kwds={"shrink": 0.5, "orientation": "horizontal", "pad": 0.01,
+                                            "label": etq, "format": "%.1f"})
+        ax.set_axis_off()
+        ax.set_aspect(1 / np.cos(np.radians(40)))
+        ax.set_title(titulo)
+        estilo.pie(fig, pie)
+        estilo.guardar(fig, F / nombre)
+
+    mun = gpd.read_file(geo / "es_municipios.topojson", layer="municipalities")
+    mun = mun[mun.id.str.startswith("12")].copy()
+    q = t[(t.año == y) & (t.nivel_territorial == "municipio")].drop_duplicates("codigo").set_index("codigo")
+    mun["tasa"] = mun.id.map(q.tasa) * 100
+    dibuja(mun, "tasa", f"Provincia de Castellón: % que deduce cuota sindical, {y}",
+           f"Fuente: AEAT, IRPF por municipios, {y} (solo sindicatos). Gris: secreto estadístico.",
+           "f12_castellon_municipios", np.nanquantile(mun.tasa, np.linspace(0, 1, 8)), "% de declaraciones con rentas del trabajo")
+    if cp is None:
+        return
+    g = gpd.read_file(geo / "cp" / "CASTELLON.geojson").to_crs(4326)
+    g["COD_POSTAL"] = g.COD_POSTAL.astype(str).str.zfill(5)
+    g = g.dissolve("COD_POSTAL").reset_index()
+    c = cp[(cp.año == y) & (cp.nivel_territorial == "codigo_postal")].set_index("codigo")
+    g["tasa"] = g.COD_POSTAL.map(c.tasa_combinada) * 100
+    todas = cp[(cp.año == y) & (cp.nivel_territorial == "codigo_postal")].tasa_combinada * 100
+    dibuja(g, "tasa", f"Provincia de Castellón: % con cuota sindical o de colegio, por CP, {y}",
+           f"Fuente: AEAT, IRPF por código postal, {y} (sindicatos y colegios sumados). Contornos CP: inigoflores (2017). "
+           "La AEAT solo publica CP de municipios grandes: en la provincia, solo Castelló de la Plana (en gris, sin datos).",
+           "f13_castellon_cp", np.nanquantile(todas, np.linspace(0, 1, 8)), "% de declaraciones con rentas del trabajo (escala nacional de CP)")
 
 
 # ---------------------------------------------------------------------- mapas

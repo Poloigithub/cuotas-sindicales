@@ -85,3 +85,10 @@ Hallazgo clave: el campo «gastos deducibles» del modelo 190 solo recoge las le
 - **Serie por comunidad**: el nombre publicado de cada comunidad cambia entre años («Comunidad Valenciana» / «Comunitat Valenciana», «Balears,Illes»…); se normaliza por código INE. Ceuta y Melilla no tienen tablas propias: las 15 comunidades suman el 99,5 % del total.
 - **Controles**: los 18 tests pasan (nacional, colegios, Comunitat Valenciana 2023 en las dos fuentes, Castelló combinado y sus 7 códigos postales, secreto estadístico).
 - **No se usa** la EDM municipal en HTML (2024): los Excel cubren ya todos los municipios con sindicatos separados de colegios.
+
+## Ajustes de la web (6 de diciembre de 2026)
+
+- Solo **modo claro**. La rampa de color es siempre clara → oscura: **más oscuro = tasa más alta** (en el modo oscuro anterior se invertía).
+- **Zoom** en todos los mapas (rueda, pellizco, arrastre, botones +/−/⟲), con bordes de grosor constante.
+- **Mapa por código postal**: contornos de inigoflores/ds-codigos-postales (2017), descargados solo para las 34 provincias con datos (`src/geo_cp.py`, pausa de 1–2 s, caché en `data/raw/geo/cp/`). Los 811 códigos postales con dato de 2024 tienen contorno. Se proyecta cada municipio en su propio marco; la escala de colores es común para todos los municipios.
+- **Provincia de Castellón**: mapa municipal (solo sindicatos) y mapa de todos los códigos postales de la provincia. La AEAT solo publica códigos postales de municipios grandes, así que en la provincia solo Castelló de la Plana tiene datos. Figuras `f12` y `f13`.

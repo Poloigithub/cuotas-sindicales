@@ -27,6 +27,7 @@ PROCESADO = [
     ["src/marco.py"],
     ["src/analisis.py"],
     ["src/web.py"],
+    ["src/geo_cp.py"],
 ]
 TESTS = [["-m", "pytest", "-q", "tests"]]
 

@@ -173,7 +173,7 @@ El orden de 2023 es casi idéntico: es un patrón estable, no un efecto de un a�
 
 ### Municipios
 
-Mapa interactivo: [outputs/mapas/municipios_2024.html](outputs/mapas/municipios_2024.html). Hay dato para 5.296 de los 7.603 municipios del régimen común; el resto está bajo secreto estadístico.
+Mapas interactivos con zoom en la web (municipios de España, códigos postales por municipio y provincia de Castellón) y en [outputs/mapas/municipios_2024.html](outputs/mapas/municipios_2024.html). Hay dato para 5.296 de los 7.603 municipios del régimen común; el resto está bajo secreto estadístico.
 
 | Municipios con más de 20.000 declaraciones con rentas del trabajo | Tasa |
 |---|---:|
@@ -254,6 +254,21 @@ Fuente: AEAT, Estadística de los declarantes del IRPF por código postal, 2024:
 - Los datos de control de 2023 (Castelló 12.666 / 94.097 y los siete códigos postales) se reproducen exactamente (`tests/test_control.py`).
 - Solo sindicatos (Excel municipal), Castelló está en el 11,6 % en 2024: **los colegios profesionales añaden unos dos puntos**.
 - El centro (12001) es el código más bajo; 12003, 12005 y 12006 los más altos, en torno al 14,5 %.
+
+### Provincia de Castellón
+
+![Castellón por municipio](outputs/figuras/f12_castellon_municipios.png)
+
+*Fuente: AEAT, IRPF por municipios, 2024 (solo sindicatos). Gris: secreto estadístico.*
+
+- **Provincia:** 9,4 % en 2024 (29.312 declaraciones con cuota sindical), por debajo del 10,2 % del régimen común; 9,3 % en 2023. Hay dato para 93 de los 135 municipios.
+- **Municipios con más de 3.000 declaraciones con rentas del trabajo:** Castelló de la Plana (11,6 %), la Vall d'Uixó (10,7 %), Borriol (10,6 %) y Betxí (10,0 %) son los más altos. Las ciudades del azulejo quedan por debajo de la media provincial: Vila-real (8,3 %), Onda (8,9 %), l'Alcora (9,9 %). Los más bajos son los del litoral turístico del norte: Peníscola (5,0 %), Alcalà de Xivert (5,1 %), Orpesa (5,3 %) y Benicarló (6,5 %).
+
+![Castellón por código postal](outputs/figuras/f13_castellon_cp.png)
+
+*Fuente: AEAT, IRPF por código postal, 2024 (sindicatos y colegios sumados); contornos de CP de inigoflores (2017).*
+
+La AEAT solo publica datos por código postal de los municipios grandes: en la provincia, solo Castelló de la Plana. Los demás códigos postales quedan en gris.
 
 ## Métodos
 

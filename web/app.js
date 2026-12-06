@@ -1,6 +1,16 @@
 /* Monta los gráficos de la web a partir de window.DATOS (generado por src/analisis.py y src/web.py). */
 (function () {
   const D = window.DATOS, n = G.num;
+  const V = (document.querySelector('script[src^="app.js"]').src.split("?")[1] || "");
+  const scripts = {};
+  const cargar = (src) => (scripts[src] ||= new Promise((ok, mal) => {
+    const s = document.createElement("script");
+    s.src = src + (V ? "?" + V : "");
+    s.onload = ok; s.onerror = mal;
+    document.body.appendChild(s);
+  }));
+  const alVer = (id, f) => new IntersectionObserver((e, obs) => {
+    if (e[0].isIntersecting) { obs.disconnect(); f(); } }, { rootMargin: "500px" }).observe(document.getElementById(id));
   const pct = (v, d = 1) => (v == null ? "—" : n(v * 100, d) + " %");
   const mill = (v) => n(v / 1e6, 2) + " M";
   const ent = (v) => (v == null ? "—" : Math.round(v).toLocaleString("es-ES"));
@@ -82,20 +92,12 @@
   // 9. municipios (geometría con carga diferida)
   if (D.municipios_ultimo) {
     const mun = D.municipios_ultimo;
-    const sec = document.getElementById("municipios");
-    const cargar = () => {
-      const s = document.createElement("script");
-      s.src = "geo_municipios.js?v=1796579154";
-      s.onload = () => {
-        const vals = {};
-        mun.forEach((r) => { vals[r.codigo] = { v: r.tasa == null ? null : r.tasa * 100, nombre: r.nombre,
-          extra: r.declaraciones_cuota == null ? "secreto estadístico" : `${ent(r.declaraciones_cuota)} de ${ent(r.declaraciones_trabajo)} declaraciones` }; });
-        G.registrar(() => G.mapa("g-mapa-mun", window.GEO_MUN, vals, { borde: 0.15 }));
-      };
-      document.body.appendChild(s);
-    };
-    new IntersectionObserver((e, obs) => { if (e[0].isIntersecting) { obs.disconnect(); cargar(); } },
-      { rootMargin: "400px" }).observe(sec);
+    alVer("municipios", () => cargar("geo_municipios.js").then(() => {
+      const vals = {};
+      mun.forEach((r) => { vals[r.codigo] = { v: r.tasa == null ? null : r.tasa * 100, nombre: r.nombre,
+        extra: r.declaraciones_cuota == null ? "secreto estadístico" : `${ent(r.declaraciones_cuota)} de ${ent(r.declaraciones_trabajo)} declaraciones` }; });
+      G.registrar(() => G.mapa("g-mapa-mun", window.GEO_MUN, vals, { borde: 0.15 }));
+    }));
     // tabla con buscador: municipios de más de 5.000 declaraciones
     const grandes = mun.filter((r) => r.tasa != null && r.declaraciones_trabajo >= 5000).sort((a, b) => b.tasa - a.tasa);
     const tb = document.querySelector("#t-mun tbody");
@@ -139,6 +141,36 @@
       etq: r.codigo.endsWith("-resto") ? "Resto" : r.codigo, v: r.tasa_combinada * 100,
       tip: `<b>${r.codigo.replace("-resto", " (resto)")}</b><br>${pct(r.tasa_combinada)}<br>${ent(r.declaraciones_cuotas)} de ${ent(r.declaraciones_trabajo)} declaraciones` })),
       { fmt: (v) => n(v, 1), alto: 240 }));
+    const valsCP = {};
+    cps.forEach((r) => { valsCP[r.codigo] = { v: r.tasa_combinada * 100, nombre: `${r.codigo} · ${(r.municipio || "").replace(/^.*\//, "")}`,
+      extra: `${ent(r.declaraciones_cuotas)} de ${ent(r.declaraciones_trabajo)} declaraciones` }; });
+    const escalaCP = cps.map((r) => r.tasa_combinada * 100);
+    alVer("cp", () => cargar("geo_cp.js").then(() => {
+      const sel = document.getElementById("s-cp-mun");
+      const opciones = Object.keys(window.GEO_CP).filter((k) => k !== "prov12").map((k) => {
+        const r = cps.find((x) => x.codigo_municipio === k);
+        return [k, r ? r.municipio.replace(/^.*\//, "") : k];
+      }).sort((a, b) => a[1].localeCompare(b[1], "es"));
+      sel.innerHTML = opciones.map(([k, nom]) => `<option value="${k}"${k === "12040" ? " selected" : ""}>${nom}</option>`).join("");
+      const pinta = () => { const gm = window.GEO_CP[sel.value];
+        G.mapa("g-mapa-cp", gm.cp, valsCP, { vb: gm.vb, escala: escalaCP, borde: 0.8, etqSinDato: "sin dato" }); };
+      sel.addEventListener("change", pinta);
+      G.registrar(pinta);
+    }));
+    alVer("castellon", () => Promise.all([cargar("geo_municipios.js"), cargar("geo_cp.js")]).then(() => {
+      const valsM = {}, escM = [];
+      (D.municipios_ultimo || []).filter((r) => r.codigo.startsWith("12")).forEach((r) => {
+        valsM[r.codigo] = { v: r.tasa == null ? null : r.tasa * 100, nombre: r.nombre,
+          extra: r.declaraciones_cuota == null ? "secreto estadístico" : `${ent(r.declaraciones_cuota)} de ${ent(r.declaraciones_trabajo)} declaraciones` };
+        if (r.tasa != null) escM.push(r.tasa * 100);
+      });
+      G.registrar(() => G.mapa("g-cs-mun", window.GEO_MUN, valsM, { filtro: (k) => k.startsWith("12"), ajustar: true,
+        escala: escM, borde: 0.6, etqSinDato: "secreto estadístico" }));
+      const gp = window.GEO_CP.prov12;
+      G.registrar(() => G.mapa("g-cs-cp", gp.cp, valsCP, { vb: gp.vb, escala: escalaCP, borde: 0.5,
+        etqSinDato: "sin datos por código postal",
+        sinDato: (k) => `<b>${k}</b><br>Sin datos: la AEAT solo publica códigos postales de municipios grandes` }));
+    }));
     const b = document.getElementById("buscar-cp");
     b.value = "Castelló";
     pinta(b.value);

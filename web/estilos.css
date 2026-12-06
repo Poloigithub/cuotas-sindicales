@@ -14,23 +14,6 @@
   --seq-1: #cce3fd; --seq-2: #9dc8f7; --seq-3: #6aabf1; --seq-4: #338ced;
   --seq-5: #2370cd; --seq-6: #1757ac; --seq-7: #0e3d7e;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --fondo: #1a1a19;
-    --fondo-2: #242422;
-    --texto: #f0efec;
-    --texto-2: #c3c2b7;
-    --linea: #3a3936;
-    --acento: #3987e5;
-    --serie-1: #3987e5;
-    --serie-2: #d95926;
-    --serie-3: #199e70;
-    --sin-dato: #3a3936;
-    --seq-1: #0e3d7e; --seq-2: #1757ac; --seq-3: #2370cd; --seq-4: #338ced;
-    --seq-5: #6aabf1; --seq-6: #9dc8f7; --seq-7: #cce3fd;
-  }
-}
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 body {
@@ -99,3 +82,8 @@ svg .eje { stroke: var(--linea); }
 svg .rejilla { stroke: var(--linea); stroke-width: .6; }
 svg .etq-valor { fill: var(--texto); font-size: 12px; }
 footer { font-size: 13px; color: var(--texto-2); margin-top: 50px; }
+.zoom { position: absolute; top: 6px; right: 6px; display: flex; flex-direction: column; gap: 4px; }
+.zoom button { width: 30px; height: 30px; font: inherit; font-size: 17px; line-height: 1; cursor: pointer;
+  border: 1px solid var(--linea); border-radius: 6px; background: var(--fondo); color: var(--texto); }
+.zoom button:hover { border-color: var(--acento); color: var(--acento); }
+.mapa-ayuda { font-size: 12.5px; color: var(--texto-2); margin: 2px 0 0; }

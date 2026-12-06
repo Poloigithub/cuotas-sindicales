@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796579154">
+<link rel="stylesheet" href="estilos.css?v=1796579664">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -20,6 +21,7 @@
   <a href="#territorio">8. Comunidades y provincias</a>
   <a href="#municipios">9. Municipios</a>
   <a href="#cp">10. Códigos postales</a>
+  <a href="#castellon">11. Provincia de Castellón</a>
   <a href="#metodo">Metodología</a>
 </nav>
 <main>
@@ -158,6 +160,7 @@
 <p class="entradilla" id="txt-municipios">Foto fija de 2024. Entre los municipios con más de 20.000 declaraciones, la tasa va del 3,5 % de Olot al 20,3 % de Avilés.</p>
 <p>Encabezan la lista ciudades industriales, portuarias o administrativas: <b>Avilés (20,3 %), Algeciras (19,8 %), Burgos (19,1 %), Albacete (19,0 %), Palencia, Ávila, Logroño, Jaén y Sagunto</b>. Al final están las coronas de rentas altas de Madrid y Barcelona (<b>Pozuelo de Alarcón, 4,1 %; Sant Cugat, 4,6 %; Majadahonda, 5,1 %</b>), la Cataluña interior (Olot, Vic) y municipios de agricultura intensiva o turismo (El Ejido, Torrevieja). Entre las grandes ciudades, Valladolid (14,5 %) y Málaga (12,9 %) quedan por encima de la media; Madrid (7,8 %) y Barcelona (6,5 %), por debajo.</p>
 <div class="grafico" id="g-mapa-mun"></div>
+<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
 <p class="nota">AEAT, Estadística de los declarantes del IRPF por municipios, 2024 (datos base en Excel, sindicatos separados de colegios). Hay dato para 5.296 de 7.603 municipios. En gris, municipios sin dato (secreto estadístico, la AEAT no publica valores pequeños) y régimen foral.</p>
 <p><input class="buscador" id="buscar-mun" type="search" placeholder="Buscar municipio…" aria-label="Buscar municipio"></p>
 <table class="datos" id="t-mun">
@@ -171,6 +174,11 @@
 <p class="entradilla" id="txt-cp">Foto fija de 2024: 879 códigos postales de los 68 municipios más grandes del régimen común. Busca el tuyo en la tabla.</p>
 <div class="nota-metodo"><b>Ojo: no es lo mismo.</b> En la estadística por código postal, la AEAT suma en una sola línea las cuotas a <b>sindicatos y a colegios profesionales</b>. Por eso esta tasa es más alta que la de las secciones anteriores y no se puede leer como afiliación sindical. Solo hay datos de los municipios grandes.</div>
 <p>Entre los municipios grandes, la línea combinada va del <b>8,9 % de Mataró</b> y el 9,2 % de Sabadell y Pozuelo de Alarcón al <b>22,0 % de Albacete</b>, el 21,5 % de Burgos y el 21,3 % de Algeciras. Dentro de una ciudad las diferencias son aún mayores: en Barcelona, los códigos del centro (08001, 08002) se quedan en el 5-6 %; en Logroño, Zaragoza, Valladolid o Albacete hay códigos postales por encima del 26 %.</p>
+<h3>Mapa por código postal</h3>
+<p><select class="buscador" id="s-cp-mun" aria-label="Municipio"></select></p>
+<div class="grafico" id="g-mapa-cp"></div>
+<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
+<p class="nota">AEAT, 2024 (sindicatos y colegios sumados). Contornos de los códigos postales: <a href="https://github.com/inigoflores/ds-codigos-postales">inigoflores/ds-codigos-postales</a> (2017). La escala de colores es la misma para todos los municipios, para que se puedan comparar.</p>
 <h3>Castelló de la Plana</h3>
 <p>En Castelló, el 13,7 % de las declaraciones con rentas del trabajo deduce cuota sindical o de colegio (12.687 declaraciones). La tasa solo sindical del municipio, con los Excel de la AEAT, es del 11,6 %: <b>los colegios añaden unos dos puntos</b>. El centro (12001) queda en el 10,2 %; los barrios de los códigos 12003, 12005 y 12006, en torno al 14,5 %; el Grau (12100), en el 12,4 %. Respecto a 2023 los valores apenas cambian.</p>
 <p class="titulo-graf">Castelló de la Plana: % con cuota sindical o de colegio, por código postal, 2024</p>
@@ -181,6 +189,20 @@
 <thead><tr><th>CP</th><th>Municipio</th><th>% con cuota</th><th>Con cuota</th><th>Con trabajo</th></tr></thead>
 <tbody></tbody>
 </table>
+</section>
+
+<section id="castellon">
+<h2><span class="num">11.</span>Provincia de Castellón</h2>
+<p class="entradilla">En 2024, el 9,4 % de las declaraciones con rentas del trabajo de la provincia deduce cuota sindical (29.312 declaraciones), por debajo del 10,2 % del régimen común.</p>
+<p>Entre los municipios con más de 3.000 declaraciones, <b>Castelló de la Plana</b> es el más alto (11,6 %), seguido de la Vall d'Uixó (10,7 %), Borriol (10,6 %) y Betxí (10,0 %). Las ciudades del azulejo quedan por debajo de la media provincial: Vila-real (8,3 %), Onda (8,9 %), l'Alcora (9,9 %). Las más bajas son las del litoral turístico del norte: <b>Peníscola (5,0 %), Alcalà de Xivert (5,1 %) y Orpesa (5,3 %)</b>, y Benicarló (6,5 %).</p>
+<p class="titulo-graf">% que deduce cuota sindical, por municipio, 2024</p>
+<div class="grafico" id="g-cs-mun"></div>
+<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
+<p class="nota">AEAT, IRPF por municipios, 2024 (solo sindicatos). Hay dato para 93 de los 135 municipios; en gris, secreto estadístico (municipios pequeños). Escala propia de la provincia.</p>
+<p class="titulo-graf">% con cuota sindical o de colegio, por código postal, 2024</p>
+<div class="grafico" id="g-cs-cp"></div>
+<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
+<p class="nota">AEAT, IRPF por código postal, 2024 (sindicatos y colegios sumados). <b>La AEAT solo publica datos por código postal de los municipios grandes</b>: en la provincia, solo de Castelló de la Plana. El resto de códigos postales salen en gris. Escala común a todos los mapas por código postal.</p>
 </section>
 
 <section id="metodo">
@@ -207,9 +229,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796579154"></script>
-<script src="geo_provincias.js?v=1796579154"></script>
-<script src="graficos.js?v=1796579154"></script>
-<script src="app.js?v=1796579154"></script>
+<script src="datos.js?v=1796579664"></script>
+<script src="geo_provincias.js?v=1796579664"></script>
+<script src="graficos.js?v=1796579664"></script>
+<script src="app.js?v=1796579664"></script>
 </body>
 </html>

@@ -1,956 +1,956 @@
-año,nivel_territorial,codigo,nombre,municipio,declaraciones_cuotas,declaraciones_trabajo,tasa_combinada
-2023,codigo_postal,12001,12001-Centro-Casco Histórico,Castellón de la Plana/Castelló de la Plana,416.0,4018.0,0.10353409656545545
-2023,codigo_postal,12002,12002-Centro-Hospital-Ribalta-Pza. Toros,Castellón de la Plana/Castelló de la Plana,606.0,5564.0,0.10891445003594537
-2023,codigo_postal,12003,12003-Este/Zona Avda. del Mar,Castellón de la Plana/Castelló de la Plana,1668.0,11738.0,0.14210257284034758
-2023,codigo_postal,12004,12004-Norte-Nou Estadi Castalia-Pza. Illes Columbretes,Castellón de la Plana/Castelló de la Plana,2510.0,18382.0,0.13654662169513654
-2023,codigo_postal,12005,12005-Sur-Parque Sensal,Castellón de la Plana/Castelló de la Plana,2436.0,16999.0,0.14330254720865934
-2023,codigo_postal,12006,12006-Sur-Oeste-Universidad,Castellón de la Plana/Castelló de la Plana,3535.0,24665.0,0.1433204946280154
-2023,codigo_postal,12040-resto,Resto,Castellón de la Plana/Castelló de la Plana,305.0,3214.0,0.09489732420659615
-2023,codigo_postal,12100,12100-El Grao,Castellón de la Plana/Castelló de la Plana,1190.0,9517.0,0.1250394031732689
-2023,municipio,12040,Castellón de la Plana/Castelló de la Plana,Castellón de la Plana/Castelló de la Plana,12666.0,94097.0,0.13460577914279945
-2024,codigo_postal,12001,12001-Centro-Casco Histórico,Castellón de la Plana/Castelló de la Plana,401.0,3937.0,0.10185420370840742
-2024,codigo_postal,12002,12002-Centro-Hospital-Ribalta-Pza. Toros,Castellón de la Plana/Castelló de la Plana,639.0,5586.0,0.11439312567132116
-2024,codigo_postal,12003,12003-Este/Zona Avda. del Mar,Castellón de la Plana/Castelló de la Plana,1693.0,11742.0,0.14418327371827627
-2024,codigo_postal,12004,12004-Norte-Nou Estadi Castalia-Pza. Illes Columbretes,Castellón de la Plana/Castelló de la Plana,2481.0,18419.0,0.13469786633367717
-2024,codigo_postal,12005,12005-Sur-Parque Sensal,Castellón de la Plana/Castelló de la Plana,2493.0,17070.0,0.1460456942003515
-2024,codigo_postal,12006,12006-Sur-Oeste-Universidad,Castellón de la Plana/Castelló de la Plana,3601.0,24794.0,0.14523675082681295
-2024,codigo_postal,12040-resto,Resto,Castellón de la Plana/Castelló de la Plana,179.0,1588.0,0.11272040302267003
-2024,codigo_postal,12100,12100-El Grao,Castellón de la Plana/Castelló de la Plana,1200.0,9664.0,0.12417218543046357
-2024,codigo_postal,02001,02001-San Antonio Abad- La Pajarita- Polígono de San Antón- Centro,Albacete,1810.0,8873.0,0.2039896314662459
-2024,codigo_postal,02002,02002-Parque Sur-Huerta de Marzo,Albacete,2436.0,10636.0,0.22903347122978562
-2024,codigo_postal,02003,02003-Franciscanos,Albacete,1525.0,8486.0,0.17970775394767852
-2024,codigo_postal,02003-resto,Resto,Albacete,309.0,2001.0,0.15442278860569716
-2024,codigo_postal,02004,02004-Fátima- Villacerrada,Albacete,1939.0,10586.0,0.18316644624976383
-2024,codigo_postal,02005,02005-Industria- El Pilar- Feria- Ntra. Sra. de Cubas,Albacete,4677.0,19943.0,0.23451837737552023
-2024,codigo_postal,02006,02006-San Pedro -Mortero- Pedro Lamata- Santa Teresa- Sepulcro-Bolera- San Pablo,Albacete,5446.0,23579.0,0.23096823444590525
-2024,codigo_postal,02007,02007-Campollano,Albacete,336.0,925.0,0.36324324324324325
-2024,codigo_postal,02008,02008-La Estrella- La Milagrosa- Hermanos Falcó- Universidad,Albacete,1488.0,5396.0,0.27575982209043737
-2024,codigo_postal,02049,02049-Aguas Nuevas,Albacete,198.0,1101.0,0.17983651226158037
-2024,codigo_postal,03001,03001-Centro,Alicante/Alacant,284.0,2522.0,0.11260904044409199
-2024,codigo_postal,03002,03002-Casco Antiguo,Alicante/Alacant,215.0,2047.0,0.10503175378602833
-2024,codigo_postal,03003,03003-Ensanche,Alicante/Alacant,713.0,6317.0,0.1128700332436283
-2024,codigo_postal,03004,03004-San Antón,Alicante/Alacant,833.0,6142.0,0.13562357538261152
-2024,codigo_postal,03005,03005-Polígono de San Blas,Alicante/Alacant,3685.0,18962.0,0.19433604050205674
-2024,codigo_postal,03006,03006-Florida-Portazgo,Alicante/Alacant,975.0,8293.0,0.1175690341251658
-2024,codigo_postal,03007,03007-Polígono de Babel,Alicante/Alacant,1364.0,10130.0,0.13464955577492596
-2024,codigo_postal,03008,03008-Puerto de Alicante-El Palmeral,Alicante/Alacant,1972.0,10919.0,0.18060261928748053
-2024,codigo_postal,03009,03009-Los Ángeles-Campoamor,Alicante/Alacant,1165.0,8685.0,0.13413932066781808
-2024,codigo_postal,03010,03010-Altozano,Alicante/Alacant,1570.0,10759.0,0.14592434241100474
-2024,codigo_postal,03011,03011-Ciudad Jardín,Alicante/Alacant,346.0,4395.0,0.07872582480091013
-2024,codigo_postal,03012,03012-Carolinas,Alicante/Alacant,996.0,9417.0,0.10576616756928958
-2024,codigo_postal,03013,03013-Repós,Alicante/Alacant,792.0,6773.0,0.11693488852797874
-2024,codigo_postal,03014,03014-Nou Alacant,Alicante/Alacant,228.0,3315.0,0.06877828054298643
-2024,codigo_postal,03014-resto,Resto,Alicante/Alacant,488.0,4492.0,0.10863757791629564
-2024,codigo_postal,03015,03015-Parque de Las Avenidas-Vistahermosa,Alicante/Alacant,1786.0,10039.0,0.17790616595278413
-2024,codigo_postal,03016,03016-La Goteta-La Cantera,Alicante/Alacant,889.0,5713.0,0.15561001225275686
-2024,codigo_postal,03065-resto,Resto,Elche/Elx,354.0,3433.0,0.10311680745703466
-2024,codigo_postal,03112,03112-Villafranqueza,Alicante/Alacant,192.0,1558.0,0.12323491655969192
-2024,codigo_postal,03113,03113-El Rebolledo,Alicante/Alacant,134.0,1023.0,0.13098729227761485
-2024,codigo_postal,03139,03139-El Vincle-Novavallverda-Valverde-Barrio Alto,Elche/Elx,108.0,1009.0,0.10703666997026759
-2024,codigo_postal,03195,03195-L Altet-Els Bassars,Elche/Elx,574.0,4136.0,0.1387814313346228
-2024,codigo_postal,03201,03201-Plá de Sant Josép-Pont Nou,Elche/Elx,1502.0,15380.0,0.0976592977893368
-2024,codigo_postal,03202,03202-Altabix-Ciutat Esportiva,Elche/Elx,1998.0,14673.0,0.13616847270496832
-2024,codigo_postal,03203,03203-Parque industrial,Elche/Elx,1885.0,13971.0,0.1349223391310572
-2024,codigo_postal,03204,03204-Sector 5º-El Asilo-El Canal,Elche/Elx,1204.0,12281.0,0.09803761908639362
-2024,codigo_postal,03205,03205-Altamira-El Toscar,Elche/Elx,1152.0,13647.0,0.0844141569575731
-2024,codigo_postal,03206,03206-Carrús-Pza. Barcelona,Elche/Elx,796.0,12923.0,0.06159560473574247
-2024,codigo_postal,03207,03207-La Galia- Bonavista- Les Cases de Ferrández,Elche/Elx,137.0,1293.0,0.10595514307811292
-2024,codigo_postal,03208,03208-El Travaló,Elche/Elx,256.0,1420.0,0.18028169014084508
-2024,codigo_postal,03292,03292-Las Baias,Elche/Elx,139.0,1467.0,0.09475119291070211
-2024,codigo_postal,03293,03293-Pol.Ind. del Llano San José- Pla Nou- Algorós- El Derramador,Elche/Elx,118.0,1195.0,0.09874476987447699
-2024,codigo_postal,03294,03294-La Foia,Elche/Elx,187.0,1907.0,0.09805977975878342
-2024,codigo_postal,03295,03295-Les Selades-Jubalcoy-Maitino-Perleta,Elche/Elx,238.0,2103.0,0.11317165953399905
-2024,codigo_postal,03296,03296-Matola-Algoda,Elche/Elx,180.0,1934.0,0.09307135470527404
-2024,codigo_postal,03320,03320-Torrellano,Elche/Elx,385.0,3317.0,0.11606873681037082
-2024,codigo_postal,03540,03540-Playa de San Juan,Alicante/Alacant,4075.0,21659.0,0.18814349692968282
-2024,codigo_postal,03699,03699-Moralet,Alicante/Alacant,304.0,2277.0,0.13350900307422048
-2024,codigo_postal,04001,04001-Centro Rambla- Centro Paseo- Plaza de Toros- Catedral,Almería,325.0,2326.0,0.13972484952708514
-2024,codigo_postal,04002,04002-La Chanca- Las Cuevas de S.Joaquín- Urb.Las Pedrizas- Col.del Morato-Almedina,Almería,475.0,5396.0,0.0880281690140845
-2024,codigo_postal,04003,04003-Pza.de la Constitución- Cerro San Cristobal-Barrio de las Cruces- El Santo,Almería,633.0,4590.0,0.13790849673202615
-2024,codigo_postal,04004,04004-Oliveros- Santa Rita,Almería,860.0,5730.0,0.15008726003490402
-2024,codigo_postal,04005,04005-Barrio Alto- Col.Montserrat-Altamira,Almería,1063.0,6683.0,0.15906030225946433
-2024,codigo_postal,04006,04006-Nueva Andalucía- Regiones Devastadas- El Diezmo- La Bolera- Los Molinos,Almería,1602.0,9340.0,0.1715203426124197
-2024,codigo_postal,04007,04007-500 viviendas- El Zapillo- Cortijo Grande- Ciudad Jardín- La Bolera,Almería,3965.0,18218.0,0.21764189263365902
-2024,codigo_postal,04008,04008-La Molineta- Las Trincheras- Los Ángeles- La Fuentecica- Barrio de la Esperanza,Almería,1104.0,9145.0,0.12072170585019136
-2024,codigo_postal,04009,04009-El Puche- La Loma- Las Chocillas- Torre Cárdenas,Almería,3665.0,20099.0,0.18234738046668988
-2024,codigo_postal,04013-resto,Resto,Almería,270.0,2304.0,0.1171875
-2024,codigo_postal,04079-resto,Resto,Roquetas de Mar,122.0,1651.0,0.07389460932768019
-2024,codigo_postal,04120,04120-El Bobar- La Cañada- Costacabana- Loma Cabrera- El Mamí- Venta Gaspar,Almería,700.0,6799.0,0.10295631710545669
-2024,codigo_postal,04130,04130-Alquian,Almería,184.0,2540.0,0.07244094488188976
-2024,codigo_postal,04131,04131-Retamar,Almería,828.0,4909.0,0.16866979018129966
-2024,codigo_postal,04150,04150-Cabo de gata_ Rambla Morales,Almería,50.0,819.0,0.06105006105006105
-2024,codigo_postal,04720,04720-Aguadulce-El Campillo del Moro-Parador de las Hortichuelas,Roquetas de Mar,2975.0,19435.0,0.1530743503987651
-2024,codigo_postal,04740,04740-Las Marinas- Roquetas de Mar,Roquetas de Mar,1843.0,31314.0,0.05885546400970812
-2024,codigo_postal,04741,04741-Cortijos de Marín,Roquetas de Mar,20.0,859.0,0.023282887077997673
-2024,codigo_postal,06001,06001-Centro-Casco Antiguo,Badajoz,409.0,2670.0,0.15318352059925094
-2024,codigo_postal,06002,06002-Centro-Casco Antiguo-Catedral,Badajoz,326.0,2213.0,0.1473113420695888
-2024,codigo_postal,06003,06003-Pardaleras,Badajoz,557.0,3362.0,0.16567519333729921
-2024,codigo_postal,06004,06004-Conquistadores-Pza Santa Marta,Badajoz,467.0,3490.0,0.13381088825214899
-2024,codigo_postal,06005,06005-Santa Marina,Badajoz,444.0,3128.0,0.14194373401534527
-2024,codigo_postal,06006,06006-Urbanización Guadiana- Las Moreras-Universidad,Badajoz,1574.0,7752.0,0.20304437564499483
-2024,codigo_postal,06007,06007-Santa Engracia-El Gurugú-Los Colorines-Cerro la Muela-San Fernando,Badajoz,589.0,5147.0,0.11443559354964057
-2024,codigo_postal,06008,06008-San Roque-Ronda Norte,Badajoz,1445.0,9110.0,0.15861690450054886
-2024,codigo_postal,06009,06009-Suerte de Saavedra-El Mirador del Cerro Gordo-Tres Arroyos,Badajoz,798.0,5873.0,0.13587604290822408
-2024,codigo_postal,06010,06010-La Vaguadas-Los Cuarteles-Ciudad Jardín y otros,Badajoz,2417.0,12924.0,0.18701640359021976
-2024,codigo_postal,06011,06011-La Paz-Valdepasillas-La Granadilla y Otros,Badajoz,2385.0,12689.0,0.1879580739222949
-2024,codigo_postal,06015-resto,Resto,Badajoz,311.0,2576.0,0.12072981366459627
-2024,codigo_postal,06180,06180-Gévora,Badajoz,138.0,1158.0,0.11917098445595854
-2024,codigo_postal,06195,06195-Sagrajas,Badajoz,109.0,1080.0,0.10092592592592593
-2024,codigo_postal,07001,07001-Monti-Sion,Palma de Mallorca,272.0,2443.0,0.11133851821530905
-2024,codigo_postal,07002,07002-Centro-Mercat,Palma de Mallorca,463.0,3160.0,0.14651898734177216
-2024,codigo_postal,07003,07003-Centro-Sant Jaume,Palma de Mallorca,1199.0,8081.0,0.14837272614775399
-2024,codigo_postal,07004,07004-Son Oliva,Palma de Mallorca,3069.0,18144.0,0.1691468253968254
-2024,codigo_postal,07005,07005-Pere Garau,Palma de Mallorca,1600.0,12637.0,0.12661232887552426
-2024,codigo_postal,07006,07006-Es Portixol,Palma de Mallorca,1975.0,14136.0,0.13971420486700623
-2024,codigo_postal,07007,07007-Coll D En Rabassa,Palma de Mallorca,2180.0,17113.0,0.12738853503184713
-2024,codigo_postal,07008,07008-Son Canals,Palma de Mallorca,3109.0,24013.0,0.12947153625119726
-2024,codigo_postal,07009,07009-Son Cladera,Palma de Mallorca,1150.0,7906.0,0.14545914495320011
-2024,codigo_postal,07010,07010-Cas Capiscol,Palma de Mallorca,3202.0,19327.0,0.1656749624877115
-2024,codigo_postal,07011,07011-El Fortí-Son Ximelis,Palma de Mallorca,2649.0,18971.0,0.13963417848294765
-2024,codigo_postal,07012,07012-San Jaume,Palma de Mallorca,312.0,2869.0,0.10874869292436389
-2024,codigo_postal,07013,07013-Son Rapinya,Palma de Mallorca,2895.0,17775.0,0.16286919831223629
-2024,codigo_postal,07014,07014-Son Dureta,Palma de Mallorca,1671.0,11554.0,0.1446252380128094
-2024,codigo_postal,07015,07015-Cala Major-El Terreno,Palma de Mallorca,1047.0,9579.0,0.10930159724397119
-2024,codigo_postal,07040-resto,Resto,Palma de Mallorca,1103.0,9876.0,0.1116848926690968
-2024,codigo_postal,07120,07120-Son Sardina,Palma de Mallorca,308.0,2066.0,0.14908034849951599
-2024,codigo_postal,07198,07198-Son Ferriol,Palma de Mallorca,854.0,5483.0,0.1557541491884005
-2024,codigo_postal,07199,07199-Llevant,Palma de Mallorca,454.0,2755.0,0.1647912885662432
-2024,codigo_postal,07600,07600-El Arenal,Palma de Mallorca,540.0,5148.0,0.1048951048951049
-2024,codigo_postal,07610,07610-Can Pastilla,Palma de Mallorca,675.0,4961.0,0.1360612779681516
-2024,codigo_postal,08001,08001-Ciutat Vella-El Raval,Barcelona,1032.0,18909.0,0.054577185467237825
-2024,codigo_postal,08002,08002-Barrio Gótico,Barcelona,398.0,7729.0,0.05149437184629318
-2024,codigo_postal,08003,08003-Barceloneta y Sant Pere,Barcelona,1108.0,15860.0,0.06986128625472887
-2024,codigo_postal,08004,08004-Pueblo Seco,Barcelona,2154.0,24586.0,0.08761083543480029
-2024,codigo_postal,08005,08005-El Poblenou,Barcelona,2370.0,22750.0,0.10417582417582417
-2024,codigo_postal,08006,08006-Sant Gervasi,Barcelona,1524.0,17723.0,0.08598995655363087
-2024,codigo_postal,08007,08007-Passeig de Gràcia-Rambla de Catalunya,Barcelona,212.0,2785.0,0.07612208258527828
-2024,codigo_postal,08008,08008-Diagonal-Provença,Barcelona,293.0,3646.0,0.08036204059243006
-2024,codigo_postal,08009,08009-Dreta de L Eixample,Barcelona,505.0,6575.0,0.07680608365019011
-2024,codigo_postal,08010,08010-Tetúan-Urquinaona,Barcelona,383.0,5083.0,0.07534920322644108
-2024,codigo_postal,08011,08011-Urgel-Sant Antoni,Barcelona,1168.0,12536.0,0.09317166560306318
-2024,codigo_postal,08012,08012-Vila de Gracia,Barcelona,1687.0,18645.0,0.09048002145347278
-2024,codigo_postal,08013,08013-Glories Catalanes,Barcelona,3088.0,33370.0,0.09253820797123165
-2024,codigo_postal,08014,08014-Hostafrancs-Sants,Barcelona,4122.0,37294.0,0.1105271625462541
-2024,codigo_postal,08015,08015-Sant Antoni,Barcelona,3495.0,34092.0,0.10251671946497712
-2024,codigo_postal,08015-resto,Resto,Badalona,270.0,3037.0,0.08890352321369772
-2024,codigo_postal,08016,08016-La Prosperitat-Porta,Barcelona,3405.0,29649.0,0.11484367095011636
-2024,codigo_postal,08017,08017-Vallvidrera-Tibidabo i Les Planes,Barcelona,1091.0,16573.0,0.0658299643999276
-2024,codigo_postal,08018,08018-Sant Martí,Barcelona,2755.0,23654.0,0.11647078718187198
-2024,codigo_postal,08019,08019-Diagonal Mar i El Front Maritim Del Poblenou,Barcelona,2011.0,18257.0,0.11014953168647643
-2024,codigo_postal,08019-resto,Resto,Barcelona,2715.0,29054.0,0.09344668548220555
-2024,codigo_postal,08020,08020-La Verneda i La Pau,Barcelona,3836.0,33019.0,0.1161755352978588
-2024,codigo_postal,08021,08021-Muntaner,Barcelona,963.0,14038.0,0.06859951560051289
-2024,codigo_postal,08022,08022-Sant Gervasi-La Bonanova,Barcelona,1158.0,15376.0,0.07531217481789802
-2024,codigo_postal,08023,08023-Vallcarca i Los Penitentes,Barcelona,1876.0,20001.0,0.09379531023448827
-2024,codigo_postal,08024,08024-Gracia-La Salud,Barcelona,3165.0,32274.0,0.09806655512176984
-2024,codigo_postal,08025,08025-Sagrada Familia,Barcelona,3692.0,38019.0,0.0971093400668087
-2024,codigo_postal,08026,08026-El Clot,Barcelona,2235.0,22931.0,0.0974663119794165
-2024,codigo_postal,08027,08027-La Sagrera,Barcelona,4423.0,37380.0,0.11832530765115035
-2024,codigo_postal,08028,08028-Les Corts,Barcelona,4507.0,42997.0,0.10482126659999536
-2024,codigo_postal,08029,08029-L Nou Esquerra de L Eixample,Barcelona,3058.0,30500.0,0.10026229508196721
-2024,codigo_postal,08030,08030-Sant Andreu-Bon Pastor,Barcelona,5419.0,40786.0,0.13286421811405874
-2024,codigo_postal,08031,08031-Vilapicina i La Torre Llobeta,Barcelona,2726.0,24270.0,0.1123197362999588
-2024,codigo_postal,08032,08032-El Carmelo-El Guinardó,Barcelona,3397.0,30623.0,0.11092969336773013
-2024,codigo_postal,08033,08033-Vallbona-Ciutat Meridiana-Torre Baro-Canyelles,Barcelona,1196.0,12775.0,0.09362035225048923
-2024,codigo_postal,08034,08034-Pedralbes-Sarriá,Barcelona,1022.0,14372.0,0.07111049262454773
-2024,codigo_postal,08035,08035-Sant Genís Dels Agudells-Vall D Hebrón-Horta,Barcelona,2029.0,16325.0,0.12428790199081163
-2024,codigo_postal,08036,08036-L Antiga Esquerra de L Eixample,Barcelona,1269.0,12807.0,0.09908643710470837
-2024,codigo_postal,08037,08037-Verdaguer-L Eixample,Barcelona,738.0,9380.0,0.07867803837953091
-2024,codigo_postal,08038,08038-Sants- Montjuic-La Marina de Port,Barcelona,2125.0,16046.0,0.13243175869375545
-2024,codigo_postal,08041,08041-Guinardó i Hospital de Sant Pau,Barcelona,2275.0,20753.0,0.1096227051510625
-2024,codigo_postal,08042,08042-La Guineueta-Verdún,Barcelona,2980.0,25068.0,0.11887665549704803
-2024,codigo_postal,08101-resto,Resto,Hospitalet de Llobregat,325.0,4431.0,0.0733468742947416
-2024,codigo_postal,08121-resto,Resto,Mataró,152.0,1392.0,0.10919540229885058
-2024,codigo_postal,08172,08172-Sant Cugat Nucleo,Sant Cugat del Vallès,1199.0,14484.0,0.0827809997238332
-2024,codigo_postal,08173,08173-Golf-Eixemple-Colomer,Sant Cugat del Vallès,1297.0,13552.0,0.09570543093270366
-2024,codigo_postal,08174,08174-Can Barata,Sant Cugat del Vallès,507.0,3974.0,0.1275792652239557
-2024,codigo_postal,08187-resto,Resto,Sabadell,266.0,2919.0,0.09112709832134293
-2024,codigo_postal,08195,08195-Mirasol,Sant Cugat del Vallès,833.0,7771.0,0.10719341140136404
-2024,codigo_postal,08197,08197-Valldoreix,Sant Cugat del Vallès,286.0,3904.0,0.07325819672131148
-2024,codigo_postal,08198,08198-La Floresta,Sant Cugat del Vallès,189.0,2305.0,0.08199566160520608
-2024,codigo_postal,08201,08201-Centre,Sabadell,942.0,10124.0,0.0930462267878309
-2024,codigo_postal,08202,08202-Torre-Romeu-El Poblenou,Sabadell,1176.0,12495.0,0.09411764705882353
-2024,codigo_postal,08203,08203-Montserrat Roig-María Mercé Marçal-Montevideo,Sabadell,1256.0,13402.0,0.0937173556185644
-2024,codigo_postal,08204,08204-Margarida Xirgu-Consol Oromir-Triana-Sant Pius X,Sabadell,977.0,12995.0,0.07518276260100039
-2024,codigo_postal,08205,08205-Gracia-Aeropuerto,Sabadell,816.0,8344.0,0.0977948226270374
-2024,codigo_postal,08205-resto,Resto,Sant Cugat del Vallès,235.0,2502.0,0.09392486011191047
-2024,codigo_postal,08206,08206-Parque Odessa-Parque Catalunya,Sabadell,2290.0,21786.0,0.10511337556228771
-2024,codigo_postal,08207,08207-Matadepera,Sabadell,1327.0,15441.0,0.08594002979081666
-2024,codigo_postal,08208,08208-Creu Alta-Can Puig Gener,Sabadell,1114.0,12716.0,0.08760616546083674
-2024,codigo_postal,08221,08221-El Centre,Terrassa,1116.0,11130.0,0.10026954177897573
-2024,codigo_postal,08222,08222-Valparadis,Terrassa,1439.0,15187.0,0.09475209060380589
-2024,codigo_postal,08223,08223-Segle X,Terrassa,1162.0,12464.0,0.09322849807445444
-2024,codigo_postal,08224,08224-La Cogallura-Vista Alegre,Terrassa,1920.0,21380.0,0.08980355472404115
-2024,codigo_postal,08225,08225-Placita Del Bon Aire-Can Roca-Poble Nou,Terrassa,2289.0,23180.0,0.09874892148403797
-2024,codigo_postal,08226,08226-Can Tussel,Terrassa,1082.0,12566.0,0.08610536367977081
-2024,codigo_postal,08227,08227-Can Montlior-Els Bellots,Terrassa,1415.0,13191.0,0.10727010840724736
-2024,codigo_postal,08228,08228-P.I. Can Perellada-Perellada,Terrassa,457.0,4468.0,0.10228290062667861
-2024,codigo_postal,08245-resto,Resto,Santa Coloma de Gramenet,130.0,1673.0,0.07770472205618649
-2024,codigo_postal,08279-resto,Resto,Terrassa,329.0,2950.0,0.11152542372881356
-2024,codigo_postal,08301,08301- Centre,Mataró,1183.0,11506.0,0.10281592212758561
-2024,codigo_postal,08302,08302- Pla d´en Boet-Eixample,Mataró,1292.0,13510.0,0.09563286454478165
-2024,codigo_postal,08303,08303- Cerdanyola-Peramás,Mataró,1359.0,17163.0,0.07918196119559517
-2024,codigo_postal,08304,08304- Rocafonda-Vista Alegre-Els Molins,Mataró,1423.0,17488.0,0.08137008234217749
-2024,codigo_postal,08901,08901-Centre-Sant Josép,Hospitalet de Llobregat,3096.0,22901.0,0.13519060303043534
-2024,codigo_postal,08902,08902-Santa Eulalia-El Gornal,Hospitalet de Llobregat,3646.0,25168.0,0.14486649713922442
-2024,codigo_postal,08903,08903-La Torrassa,Hospitalet de Llobregat,906.0,9741.0,0.09300893132121958
-2024,codigo_postal,08904,08904-Collblanc,Hospitalet de Llobregat,985.0,11516.0,0.08553317124001389
-2024,codigo_postal,08905,08905-La Florida-Les Planes,Hospitalet de Llobregat,1486.0,17448.0,0.08516735442457589
-2024,codigo_postal,08906,08906-Pubilla Cases-Can Serra-San Feliú,Hospitalet de Llobregat,2143.0,20151.0,0.10634707954940202
-2024,codigo_postal,08907,08907-Bellvitge-Centre,Hospitalet de Llobregat,1894.0,13525.0,0.1400369685767098
-2024,codigo_postal,08908,08908-Bellvitge-Gran Vía Sud,Hospitalet de Llobregat,224.0,1912.0,0.11715481171548117
-2024,codigo_postal,08911,08911-Casagemes,Badalona,1593.0,12931.0,0.12319232851287604
-2024,codigo_postal,08912,08912-Badalona,Badalona,2343.0,18238.0,0.1284680337756333
-2024,codigo_postal,08913,08913-La Salut,Badalona,1269.0,13266.0,0.09565807327001356
-2024,codigo_postal,08914,08914-Centro,Badalona,1328.0,14038.0,0.0946003704231372
-2024,codigo_postal,08915,08915-Morera,Badalona,1935.0,13702.0,0.14122025981608524
-2024,codigo_postal,08916,08916-Mas Ram,Badalona,153.0,1467.0,0.10429447852760736
-2024,codigo_postal,08917,08917-Montigala,Badalona,3009.0,22023.0,0.1366298869363847
-2024,codigo_postal,08918,08918-Sant Roc,Badalona,837.0,9233.0,0.0906530921693924
-2024,codigo_postal,08921,08921-El Centre,Santa Coloma de Gramenet,1965.0,16027.0,0.1226056030448618
-2024,codigo_postal,08922,08922-El Riu-El Fondo,Santa Coloma de Gramenet,1625.0,14713.0,0.11044654387276558
-2024,codigo_postal,08923,08923-El Raval,Santa Coloma de Gramenet,1146.0,12685.0,0.0903429247142294
-2024,codigo_postal,08924,08924-Singuerlín,Santa Coloma de Gramenet,1303.0,8967.0,0.14531058324969331
-2024,codigo_postal,09001,09001-Universidad Campus San Amaro,Burgos,4455.0,19969.0,0.22309579848765587
-2024,codigo_postal,09002,09002-Museo de La Evolución Humana-Carretera Madrid-Irun,Burgos,1525.0,8689.0,0.17550926458740937
-2024,codigo_postal,09003,09003-Catedral de Burgos,Burgos,2301.0,10414.0,0.22095256385634723
-2024,codigo_postal,09004,09004-Plaza de La Libertad-Av. Arlanzón,Burgos,976.0,6845.0,0.14258582907231557
-2024,codigo_postal,09005,09005-Plaza de España-Plaza Francisco Sarmiento,Burgos,1410.0,8399.0,0.16787712822955114
-2024,codigo_postal,09006,09006-Villatoro-Cementerio San José,Burgos,5044.0,21309.0,0.23670749448589798
-2024,codigo_postal,09007,09007-San Cristóbal-Gamonal,Burgos,7622.0,32699.0,0.2330958133276247
-2024,codigo_postal,09059-resto,Resto,Burgos,390.0,1933.0,0.20175892395240558
-2024,codigo_postal,11001,11001-Pza. de las Flores- Torre Tavira. Cámara Oscura-Calle Ancha- Pza. del Palillero,Cádiz,266.0,1638.0,0.1623931623931624
-2024,codigo_postal,11002,11002-Paseo Fernando Quiñones-Playa de la Caleta-Monumento Simón Bolivar-Plazuela de Jesús Nazareno,Cádiz,699.0,4568.0,0.15302101576182137
-2024,codigo_postal,11003,11003-Parque Genovés- Baluarte de La Candelaria- Jardines Clara Campoamor-Pza. de la Oca- Oratorio San Felipe Neri,Cádiz,439.0,2593.0,0.16930196683378326
-2024,codigo_postal,11004,11004-Muelle Reina Sofía- Museo de Cádiz- Oratorio de la Santa Cueva,Cádiz,354.0,2157.0,0.16411682892906815
-2024,codigo_postal,11004-resto,Resto,Algeciras,596.0,2366.0,0.2519019442096365
-2024,codigo_postal,11005,11005-Pza. Candelaria- Catedral- Mercado Central-El Pópulo,Cádiz,321.0,2210.0,0.14524886877828055
-2024,codigo_postal,11006,11006-Muelle Alfonso XIII-Monumento a la Constitución de 1812,Cádiz,292.0,1889.0,0.15457914240338805
-2024,codigo_postal,11007,11007-Dique Seco- Punta de San Felipe- Estaciones,Cádiz,867.0,5188.0,0.16711642251349268
-2024,codigo_postal,11008,11008-Jardines de Varela Sur- Pza. del Árbol- Pza. Lisboa,Cádiz,1137.0,6217.0,0.1828856361589191
-2024,codigo_postal,11009,11009-Playa de la Victoria- Hospital Universitario Puerta el Mar- Pza. San José,Cádiz,930.0,5001.0,0.1859628074385123
-2024,codigo_postal,11010,11010-Pº Marítimo-Estadio Nuevo Mirandilla,Cádiz,1005.0,5332.0,0.18848462115528883
-2024,codigo_postal,11011,11011-Barrio de Puntales- La Cortadura,Cádiz,1055.0,6158.0,0.17132185774602143
-2024,codigo_postal,11012,11012-Pº Maritimo de la Bahía- Biblioteca Municipal de Cádiz Adolfo Suarez,Cádiz,1511.0,9071.0,0.16657479880939258
-2024,codigo_postal,11012-resto,Resto,Cádiz,209.0,1429.0,0.1462561231630511
-2024,codigo_postal,11020-resto,Resto,Jerez de la Frontera,294.0,2666.0,0.11027756939234809
-2024,codigo_postal,11201,11201-Puerto de Algeciras- Pza. Alta,Algeciras,691.0,4012.0,0.1722333000997009
-2024,codigo_postal,11202,11202-Parque María Cristina- Pza. Omeyas- Pza. Constitución,Algeciras,744.0,3970.0,0.18740554156171285
-2024,codigo_postal,11203,11203-Urb. El Pajarete-Pza. España,Algeciras,1118.0,5989.0,0.18667557188178327
-2024,codigo_postal,11204,11204-Urb. Los Cármenes de San Bernabé- Urb. Averroes-Recinto ferial,Algeciras,2292.0,9815.0,0.23352012226184413
-2024,codigo_postal,11205,11205-Urb. Bahía Azul- Urb. Agualuna sn-La Menacha,Algeciras,1995.0,9016.0,0.22127329192546583
-2024,codigo_postal,11206,11206-Rio de la Miel,Algeciras,852.0,4850.0,0.1756701030927835
-2024,codigo_postal,11207,11207-Nuevo San García- Urb. Torre Almirante-Urb. Villa Rosa- Vista Azul,Algeciras,2564.0,10863.0,0.23603056245972567
-2024,codigo_postal,11400,11400-Las Pachecas-El Mojo-Los Isletes,Jerez de la Frontera,108.0,1134.0,0.09523809523809523
-2024,codigo_postal,11401,11401-Sur,Jerez de la Frontera,594.0,5837.0,0.10176460510536234
-2024,codigo_postal,11402,11402-Centro,Jerez de la Frontera,429.0,3420.0,0.12543859649122807
-2024,codigo_postal,11403,11403-Centro-Catedral San Salvador-Alcázar,Jerez de la Frontera,315.0,2689.0,0.11714391967274079
-2024,codigo_postal,11404,11404-Hospital de Jerez,Jerez de la Frontera,498.0,5264.0,0.0946048632218845
-2024,codigo_postal,11405,11405-Norte-Noreste-Granja,Jerez de la Frontera,3294.0,21326.0,0.15445934539998124
-2024,codigo_postal,11406,11406-Este-Delicias,Jerez de la Frontera,2347.0,16652.0,0.1409440307470574
-2024,codigo_postal,11407,11407-Centro,Jerez de la Frontera,1869.0,12004.0,0.15569810063312228
-2024,codigo_postal,11408,11408-Oeste-Centro,Jerez de la Frontera,1684.0,14249.0,0.11818373219173275
-2024,codigo_postal,11570,11570-Garrapilos,Jerez de la Frontera,151.0,1871.0,0.08070550507749866
-2024,codigo_postal,11591,11591-Guadalcacín,Jerez de la Frontera,186.0,1890.0,0.09841269841269841
-2024,codigo_postal,11592,11592-Pedanías de Guadalcacín - Nueva Jarilla,Jerez de la Frontera,63.0,834.0,0.07553956834532374
-2024,codigo_postal,11593,11593-Cuartillos_Estella del Marqués,Jerez de la Frontera,79.0,959.0,0.08237747653806048
-2024,codigo_postal,11594,11594-Pedanías de San Isidro - El Torno,Jerez de la Frontera,54.0,838.0,0.06443914081145585
-2024,codigo_postal,14001,14001-Ollerías-Sta Marina-San Lorenzo,Córdoba,1387.0,8794.0,0.15772117352740506
-2024,codigo_postal,14002,14002-San Pedro-Santiago-La Magdalena,Córdoba,997.0,5576.0,0.17880200860832138
-2024,codigo_postal,14003,14003-Catedral-San Francisco,Córdoba,301.0,2364.0,0.12732656514382404
-2024,codigo_postal,14004,14004-San Basilio-Parque Cruz Conde-Alameda Del Obispo,Córdoba,2191.0,11694.0,0.18736103984949548
-2024,codigo_postal,14005,14005-Miralbaida-Palmeras,Córdoba,4731.0,22558.0,0.20972603954251262
-2024,codigo_postal,14006,14006-Valdeolleros-Huerta La Reina,Córdoba,2012.0,11506.0,0.17486528767599513
-2024,codigo_postal,14007,14007-Levante,Córdoba,1552.0,10235.0,0.15163654127992185
-2024,codigo_postal,14008,14008-Centro-Avenida de América,Córdoba,282.0,2150.0,0.13116279069767442
-2024,codigo_postal,14009,14009-Fray Albino,Córdoba,885.0,5943.0,0.14891468955073195
-2024,codigo_postal,14010,14010-Fuensanta-El Arcángel,Córdoba,1841.0,12887.0,0.14285714285714285
-2024,codigo_postal,14011,14011-El Tablero,Córdoba,3458.0,16872.0,0.20495495495495494
-2024,codigo_postal,14012,14012-El Brillante-Quitapesares,Córdoba,1803.0,10239.0,0.1760914151772634
-2024,codigo_postal,14013,14013-Sector Sur-Polígono Del Guadalquivir,Córdoba,1112.0,8645.0,0.12862926547137074
-2024,codigo_postal,14014,14014-Fátima-Parque Fidiana-Cañero,Córdoba,2396.0,15283.0,0.15677550219197803
-2024,codigo_postal,14021-resto,Resto,Córdoba,373.0,2420.0,0.1541322314049587
-2024,codigo_postal,14029,14029-Las Jaras-Las Ermitas y otros,Córdoba,318.0,1754.0,0.18129988597491448
-2024,codigo_postal,14193,14193-Cortijo El Rubio_El Higuerón,Córdoba,93.0,857.0,0.10851808634772463
-2024,codigo_postal,14610,14610-Alcolea,Córdoba,334.0,2719.0,0.12283927914674513
-2024,codigo_postal,14710,14710-Extrarradio (Villarrubia),Córdoba,263.0,2282.0,0.11524978089395267
-2024,codigo_postal,14711,14711-Encinarejo de Córdoba (Núcleo),Córdoba,226.0,1479.0,0.15280594996619337
-2024,codigo_postal,15001,15001-Ciudad Vieja-Centro,Coruña A,642.0,4743.0,0.13535736875395318
-2024,codigo_postal,15002,15002-Monte Alot-Zalaeta-Atocha,Coruña A,2282.0,15383.0,0.14834557628550998
-2024,codigo_postal,15003,15003-Ensanche,Coruña A,490.0,4175.0,0.11736526946107785
-2024,codigo_postal,15004,15004-Juan Flórez-San Pablo,Coruña A,991.0,8197.0,0.12089788947175796
-2024,codigo_postal,15005,15005-Falperra-Santa Lucía-Paseo de Los Puentes-Sta Margarita,Coruña A,934.0,7272.0,0.12843784378437845
-2024,codigo_postal,15006,15006-Los Castros-Castrillón,Coruña A,1609.0,11068.0,0.14537405131911818
-2024,codigo_postal,15007,15007-Os Mallos,Coruña A,1825.0,13789.0,0.1323518746827181
-2024,codigo_postal,15008,15008-Sagrada Familia-Vioño,Coruña A,2148.0,14066.0,0.1527086591781601
-2024,codigo_postal,15009,15009-Los Castros-Castrillón,Coruña A,2996.0,18286.0,0.16384118998140654
-2024,codigo_postal,15010,15010-Agrán Del Orzán-Ventorrillo,Coruña A,1517.0,13389.0,0.11330196429905146
-2024,codigo_postal,15011,15011-Riazor-Los Rosales,Coruña A,2506.0,16820.0,0.14898929845422115
-2024,codigo_postal,15030-resto,Resto,Coruña A,1037.0,8542.0,0.12140014048232264
-2024,codigo_postal,15078-resto,Resto,Santiago de Compostela,655.0,4257.0,0.1538642236316655
-2024,codigo_postal,15190,15190-Mesoiro,Coruña A,1028.0,4920.0,0.20894308943089432
-2024,codigo_postal,15701,15701-Ensanche sur - Centro moderno,Santiago de Compostela,629.0,4568.0,0.1376970227670753
-2024,codigo_postal,15702,15702-Ensanche Norte - San Pedro de Mezonzo,Santiago de Compostela,1430.0,8088.0,0.1768051434223541
-2024,codigo_postal,15703,15703-Casco histórico - Belvís,Santiago de Compostela,979.0,6164.0,0.15882543802725502
-2024,codigo_postal,15704,15704-Casco Histórico Centro monumental,Santiago de Compostela,596.0,4025.0,0.1480745341614907
-2024,codigo_postal,15705,15705-Santa Marta Campus Sur,Santiago de Compostela,1062.0,6326.0,0.16787859626936452
-2024,codigo_postal,15706,15706-Fontiñas / San Lázaro,Santiago de Compostela,1767.0,8600.0,0.20546511627906977
-2024,codigo_postal,15707,15707-Sur - Sureste,Santiago de Compostela,1110.0,5953.0,0.18646060809675793
-2024,codigo_postal,15884,15884-Parroquia de Marrozos - Rural sur,Santiago de Compostela,108.0,914.0,0.11816192560175055
-2024,codigo_postal,15892,15892-Parroquia de Nemenzo - Rural noroeste,Santiago de Compostela,161.0,910.0,0.17692307692307693
-2024,codigo_postal,15893,15893-Parroquia de O Eixo - Rural sureste,Santiago de Compostela,145.0,1014.0,0.14299802761341224
-2024,codigo_postal,15896,15896-Vista Alegre - Busto,Santiago de Compostela,243.0,1216.0,0.19983552631578946
-2024,codigo_postal,15897,15897-Parroquia de Grixoa - Rural norte,Santiago de Compostela,196.0,1229.0,0.1594792514239219
-2024,codigo_postal,15898,15898-Parroquias de Fecha - Marantes,Santiago de Compostela,327.0,2168.0,0.15083025830258304
-2024,codigo_postal,17001,17001-El Call- Barri Bell,Girona,458.0,4039.0,0.11339440455558307
-2024,codigo_postal,17002,17002-Eixample,Girona,585.0,5810.0,0.10068846815834767
-2024,codigo_postal,17003,17003-Midgia- Montivila-La Creu de Palau,Girona,1794.0,14172.0,0.12658763759525826
-2024,codigo_postal,17004,17004-Carme- Caputxins- La Font de la Pólvora,Girona,373.0,4098.0,0.09102000976085896
-2024,codigo_postal,17005,17005-Sant Narcís,Girona,816.0,9015.0,0.09051580698835275
-2024,codigo_postal,17006,17006-Hortas de Santa Eugenia- Can Gibert,Girona,539.0,6967.0,0.07736471939141668
-2024,codigo_postal,17007,17007-Parque de la Devesa- Domeny- Germans Sabat,Girona,986.0,9034.0,0.109143236661501
-2024,codigo_postal,17079-resto,Resto,Girona,150.0,2151.0,0.0697350069735007
-2024,codigo_postal,18001,18001-Centro,Granada,381.0,2722.0,0.1399706098457017
-2024,codigo_postal,18002,18002-Centro,Granada,871.0,5943.0,0.14655897694766953
-2024,codigo_postal,18003,18003-Ronda,Granada,1002.0,6032.0,0.16611405835543766
-2024,codigo_postal,18004,18004-Ronda-Arabial,Granada,1107.0,7284.0,0.15197693574958815
-2024,codigo_postal,18005,18005-San Antón,Granada,769.0,5483.0,0.14025168703264637
-2024,codigo_postal,18006,18006-Figares-Ciudad Jardín,Granada,1764.0,10472.0,0.16844919786096257
-2024,codigo_postal,18007,18007-Zaidín-Vergeles,Granada,1264.0,9423.0,0.13413987052955534
-2024,codigo_postal,18008,18008-Cervantes-Palacio de Deportes-Bola de Oro-Carretera Sierra,Granada,2929.0,16835.0,0.17398277398277398
-2024,codigo_postal,18009,18009-Realejo,Granada,547.0,4044.0,0.13526211671612265
-2024,codigo_postal,18010,18010-Albaicín-Sacromonte,Granada,607.0,4065.0,0.14932349323493235
-2024,codigo_postal,18011,18011-Norte-Beiro,Granada,669.0,6196.0,0.1079728857327308
-2024,codigo_postal,18012,18012-Plaza de Toros-Doctores San Lázaro,Granada,885.0,4794.0,0.1846057571964956
-2024,codigo_postal,18013,18013-Polígono de Almanjáyar-Joaquina Eguaras Sur,Granada,1306.0,7513.0,0.17383202449088248
-2024,codigo_postal,18014,18014-Barrio de Los Periodistas,Granada,3090.0,14058.0,0.21980367050789587
-2024,codigo_postal,18015,18015-La Chana,Granada,1446.0,8582.0,0.1684921929620135
-2024,codigo_postal,18087-resto,Resto,Granada,605.0,3693.0,0.16382344976983482
-2024,codigo_postal,21001,21001-Centro- Pescadería,Huelva,1078.0,5752.0,0.18741307371349095
-2024,codigo_postal,21002,21002-La Orden- Las Colonias- Santa Lucía- Navidad- El molino de la Vega- Zafra,Huelva,2026.0,12992.0,0.15594211822660098
-2024,codigo_postal,21003,21003-Casa Colón- Polvorín,Huelva,1090.0,6600.0,0.16515151515151516
-2024,codigo_postal,21004,21004-San Sebastián- Guadalupe- Adoratrices,Huelva,1370.0,7869.0,0.174100902274749
-2024,codigo_postal,21005,21005-Parque Moret- El Conquero,Huelva,1858.0,13988.0,0.1328281384043466
-2024,codigo_postal,21006,21006-Isla Chica,Huelva,1377.0,9522.0,0.1446124763705104
-2024,codigo_postal,21007,21007-Los Rosales- El Higueral,Huelva,2184.0,13016.0,0.16779348494161034
-2024,codigo_postal,21041-resto,Resto,Huelva,175.0,1472.0,0.11888586956521739
-2024,codigo_postal,23001,23001-San Ildefonso-San Félix-Centro,Jaén,739.0,4399.0,0.16799272561945897
-2024,codigo_postal,23002,23002-El Almendral-La Merced-La Alacantarilla-Valparaiso-La Glorieta,Jaén,1049.0,6371.0,0.16465233087427406
-2024,codigo_postal,23003,23003-La Salobreja-Puente Jontoya,Jaén,934.0,4491.0,0.20797149855266087
-2024,codigo_postal,23004,23004-La Magdalena-Carrretera de Circunvalación,Jaén,712.0,4742.0,0.15014761703922397
-2024,codigo_postal,23005,23005-Barrio Peñamefecit-Hospital-Santa Isabel,Jaén,1110.0,5111.0,0.21717863431813736
-2024,codigo_postal,23006,23006-Las Fuentezuelas-Urbaniz. Virgen Blanca- Urbaniz. Valdeastillas,Jaén,2120.0,10580.0,0.2003780718336484
-2024,codigo_postal,23007,23007-Paseo de la Estación-San Bartolomé-Millán de Priego,Jaén,743.0,3812.0,0.19491080797481636
-2024,codigo_postal,23008,23008-Las Protegidas-Avenida de Madrid- Centro,Jaén,1211.0,5286.0,0.22909572455542943
-2024,codigo_postal,23009,23009-El Valle-Universidad-Puente Tablas,Jaén,2744.0,11115.0,0.2468735942420153
-2024,codigo_postal,23050-resto,Resto,Jaén,346.0,2077.0,0.16658642272508425
-2024,codigo_postal,24001,24001-El Ensanche,León,518.0,3557.0,0.14562833848748946
-2024,codigo_postal,24002,24002-Eras de Renueva,León,822.0,4955.0,0.16589303733602423
-2024,codigo_postal,24003,24003-Barrio Húmedo- Barrio de Jesús Divino Obrero,León,458.0,3007.0,0.15231127369471234
-2024,codigo_postal,24004,24004-Jardín de San Francisco- Plaza de Toros- Paseo Papalaguinda,León,625.0,4254.0,0.1469205453690644
-2024,codigo_postal,24005,24005-La Lastra- Puente Castro- La Chantría,León,2129.0,10874.0,0.19578811844767335
-2024,codigo_postal,24006,24006-El Ejido-Sta. Ana,León,1345.0,8933.0,0.15056531960147768
-2024,codigo_postal,24007,24007-La Palomera- San Mamés- Barrio Romántico,León,2488.0,11560.0,0.21522491349480968
-2024,codigo_postal,24008,24008-La Inmaculada-,León,2538.0,13717.0,0.18502588029452505
-2024,codigo_postal,24009,24009-Pinilla- El Crucero- La Vega,León,975.0,7192.0,0.13556729699666295
-2024,codigo_postal,24010,24010-Área 17,León,906.0,4598.0,0.19704219225750327
-2024,codigo_postal,24089-resto,Resto,León,290.0,1764.0,0.16439909297052155
-2024,codigo_postal,25001,25001-La Bordeta-Els Magraners-Universidad-Cappont,Lleida,2447.0,17506.0,0.13978064663543927
-2024,codigo_postal,25002,25002-Seu Vella-Instituts,Lleida,557.0,5689.0,0.09790824397960977
-2024,codigo_postal,25003,25003-Joc de la Bola-Mariola-Universidad,Lleida,783.0,8344.0,0.0938398849472675
-2024,codigo_postal,25004,25004-Princep de Viana-Clot - La Magdalena-Centre Històric,Lleida,504.0,4533.0,0.11118464592984778
-2024,codigo_postal,25005,25005-Balafia-Nova Balafia-Pardinyes,Lleida,2300.0,15971.0,0.14401101997370233
-2024,codigo_postal,25006,"25006-Zona Alta-Camp d,Esports-Fleming",Lleida,868.0,6467.0,0.13421988557290862
-2024,codigo_postal,25007,25007-Rambla de Ferran-Estaciò,Lleida,299.0,3331.0,0.08976283398378865
-2024,codigo_postal,25008,25008-Clot-Principe de Viana,Lleida,524.0,4812.0,0.10889443059019119
-2024,codigo_postal,25120-resto,Resto,Lleida,619.0,5315.0,0.11646284101599247
-2024,codigo_postal,25199,25199-Ciutat Jardí,Lleida,402.0,1948.0,0.20636550308008214
-2024,codigo_postal,26001,26001-Casco Antiguo,Logroño,631.0,3919.0,0.1610104618525134
-2024,codigo_postal,26002,26002-Centro,Logroño,1568.0,9690.0,0.16181630546955625
-2024,codigo_postal,26003,26003-El Carmen- Cascajos,Logroño,1452.0,8893.0,0.16327448555043292
-2024,codigo_postal,26004,26004-San José - Los Lirios,Logroño,2600.0,13957.0,0.1862864512431038
-2024,codigo_postal,26005,26005-Carretera del Cortijo- El Cubo- Zona Oeste(AVEZO),Logroño,3392.0,17718.0,0.1914437295405802
-2024,codigo_postal,26006,26006-Varea- La Portalada,Logroño,2462.0,9194.0,0.26778333695888623
-2024,codigo_postal,26007,26007-La Cava-Fardachón-Las Gaunas-Siete Infantes,Logroño,5038.0,19360.0,0.26022727272727275
-2024,codigo_postal,26008,26008-San Adrián- La Cava,Logroño,781.0,2780.0,0.28093525179856116
-2024,codigo_postal,26009,26009-El Campillo- Polígono Cantabria,Logroño,305.0,1186.0,0.2571669477234401
-2024,codigo_postal,26089-resto,Resto,Logroño,350.0,2234.0,0.1566696508504924
-2024,codigo_postal,27001,27001-Centro Casco histórico,Lugo,420.0,2559.0,0.16412661195779601
-2024,codigo_postal,27002,27002-Magoi - Universidad - Suroeste,Lugo,3746.0,17524.0,0.21376398082629536
-2024,codigo_postal,27003,27003-A Milagrosa - Norte,Lugo,2811.0,15147.0,0.18558130322836205
-2024,codigo_postal,27004,27004-Lamas de Prado - A Ponte - Este / Sureste,Lugo,2793.0,14346.0,0.19468841488916772
-2024,codigo_postal,27028-resto,Resto,Lugo,924.0,5921.0,0.1560547204864043
-2024,codigo_postal,28001,28001-Salamanca- Goya,Madrid,991.0,12931.0,0.07663753770010054
-2024,codigo_postal,28002,28002-Chamartín,Madrid,3871.0,39310.0,0.09847367082167388
-2024,codigo_postal,28003,28003-Chamberí-Rios Rosas,Madrid,3579.0,33343.0,0.10733887172719911
-2024,codigo_postal,28004,28004-Justicia,Madrid,1928.0,21421.0,0.0900051351477522
-2024,codigo_postal,28005,28005-Arganzuela,Madrid,5916.0,50223.0,0.11779463592377994
-2024,codigo_postal,28005-resto,Resto,Alcalá de Henares,244.0,2401.0,0.10162432319866722
-2024,codigo_postal,28006,28006-Castellana,Madrid,1852.0,21876.0,0.08465898701773633
-2024,codigo_postal,28006-resto,Resto,Alcobendas,166.0,2078.0,0.07988450433108758
-2024,codigo_postal,28007,28007-Adelfas,Madrid,5713.0,50222.0,0.11375492811915097
-2024,codigo_postal,28007-resto,Resto,Alcorcón,223.0,2222.0,0.10036003600360036
-2024,codigo_postal,28008,28008-Moncloa,Madrid,2372.0,22261.0,0.10655406315978617
-2024,codigo_postal,28009,28009-Ibiza-Niño Jesús,Madrid,2568.0,25020.0,0.1026378896882494
-2024,codigo_postal,28010,28010-Almagro,Madrid,2304.0,24232.0,0.0950808847804556
-2024,codigo_postal,28011,28011-Latina,Madrid,4211.0,37942.0,0.11098518791840177
-2024,codigo_postal,28012,28012-Embajadores,Madrid,2608.0,25888.0,0.10074165636588381
-2024,codigo_postal,28013,28013-Centro,Madrid,572.0,6794.0,0.08419193405946424
-2024,codigo_postal,28014,28014-Retiro,Madrid,793.0,9336.0,0.08494001713796058
-2024,codigo_postal,28015,28015-Universidad,Madrid,4314.0,39309.0,0.10974585972678012
-2024,codigo_postal,28016,28016-Hispanoamerica-Costillares,Madrid,1886.0,21252.0,0.08874458874458875
-2024,codigo_postal,28017,28017-Ventas-Ciudad Lineal-La Elipa,Madrid,6075.0,57159.0,0.10628247520075579
-2024,codigo_postal,28018,28018-Palomeras,Madrid,4313.0,34781.0,0.12400448520744084
-2024,codigo_postal,28019,28019-Opañel-Comillas-San Isidro,Madrid,5449.0,49201.0,0.11074978150850592
-2024,codigo_postal,28020,28020-Tetuán-Castillejos-Cuatro Caminos,Madrid,3521.0,36596.0,0.09621270084162203
-2024,codigo_postal,28021,28021-Villaverde-S. Cristóbal de Los Ángeles,Madrid,6004.0,47601.0,0.12613180395369844
-2024,codigo_postal,28022,28022-San Blas,Madrid,5617.0,43775.0,0.12831524842946887
-2024,codigo_postal,28022-resto,Resto,Boadilla del Monte,238.0,2181.0,0.10912425492893169
-2024,codigo_postal,28023,28023-Aravaca,Madrid,1780.0,19247.0,0.09248194523821894
-2024,codigo_postal,28024,28024-Campamento,Madrid,2990.0,28088.0,0.10645115351751638
-2024,codigo_postal,28025,28025-Carabanchel-Abrantes,Madrid,4694.0,44913.0,0.10451316990626322
-2024,codigo_postal,28026,28026-Usera,Madrid,3539.0,35448.0,0.09983638004965019
-2024,codigo_postal,28027,28027-San Juan Bautista,Madrid,4578.0,45604.0,0.10038593105867906
-2024,codigo_postal,28028,28028-Guindalera-Fuente El Berro,Madrid,4368.0,40513.0,0.10781724384765384
-2024,codigo_postal,28029,28029-Tetuán-Valdeacederas-Barrio del Pilar,Madrid,5325.0,50256.0,0.10595749761222541
-2024,codigo_postal,28030,28030-Moratalaz,Madrid,6196.0,52925.0,0.11707132735002362
-2024,codigo_postal,28031,28031-Villa Vallecas-Santa Eugenia,Madrid,6247.0,45821.0,0.13633486829183125
-2024,codigo_postal,28032,28032-Vicalvaro- Valdebernardo,Madrid,6509.0,43274.0,0.15041364329620557
-2024,codigo_postal,28033,28033-Hortaleza-Pinar Del Rey,Madrid,4661.0,47286.0,0.09857040138730279
-2024,codigo_postal,28034,28034-Tres Olivos,Madrid,4379.0,41387.0,0.10580617101988547
-2024,codigo_postal,28035,28035-Fuencarral,Madrid,5200.0,45466.0,0.11437117846302731
-2024,codigo_postal,28036,28036-Nueva España,Madrid,1506.0,16877.0,0.08923386857853884
-2024,codigo_postal,28037,28037-San Blas,Madrid,3289.0,29972.0,0.10973575336981183
-2024,codigo_postal,28038,28038-Pavones,Madrid,4719.0,44505.0,0.10603302999662959
-2024,codigo_postal,28039,28039-Bellas Vistas-Valdeacederas,Madrid,4973.0,46249.0,0.1075266492248481
-2024,codigo_postal,28040,28040-Ciudad Universitaria,Madrid,655.0,5635.0,0.11623779946761313
-2024,codigo_postal,28041,28041-Orcasitas-San Fermín,Madrid,6800.0,53053.0,0.12817371307937345
-2024,codigo_postal,28042,28042-Barajas-La Alameda de Osuna,Madrid,4366.0,32163.0,0.13574604359046108
-2024,codigo_postal,28043,28043-Hortaleza-Canillas,Madrid,4845.0,47879.0,0.10119258965308381
-2024,codigo_postal,28044,28044-Cuatrovientos,Madrid,4466.0,37023.0,0.12062771790508603
-2024,codigo_postal,28045,28045-Delicias,Madrid,8116.0,57204.0,0.1418781903363401
-2024,codigo_postal,28046,28046-Castilla -Chamartín,Madrid,607.0,6394.0,0.09493274945261182
-2024,codigo_postal,28047,28047-Aluche-Vista Alegre,Madrid,4323.0,40798.0,0.10596107652335898
-2024,codigo_postal,28048,28048-Fuencarral El Pardo,Madrid,167.0,1969.0,0.08481462671406806
-2024,codigo_postal,28049,28049-El Goloso,Madrid,1596.0,11016.0,0.144880174291939
-2024,codigo_postal,28050,28050-Las Tablas,Madrid,5925.0,43129.0,0.13737856198845325
-2024,codigo_postal,28051,28051-Villa de Vallecas,Madrid,3883.0,22058.0,0.17603590534046604
-2024,codigo_postal,28052,28052-El Cañaveral,Madrid,2212.0,12351.0,0.17909481013683104
-2024,codigo_postal,28053,28053-Entrevías-Puente de Vallecas,Madrid,2937.0,28070.0,0.10463127894549341
-2024,codigo_postal,28054,28054-Buenavista-La Fortuna,Madrid,3264.0,16982.0,0.1922035095983983
-2024,codigo_postal,28055,28055-Valdebebas-Valdefuentes,Madrid,2188.0,14233.0,0.15372725356565728
-2024,codigo_postal,28058-resto,Resto,Fuenlabrada,273.0,2744.0,0.09948979591836735
-2024,codigo_postal,28065-resto,Resto,Getafe,349.0,2965.0,0.11770657672849916
-2024,codigo_postal,28074-resto,Resto,Leganés,226.0,2326.0,0.09716251074806535
-2024,codigo_postal,28079-resto,Resto,Madrid,5408.0,51129.0,0.1057716755657259
-2024,codigo_postal,28080-resto,Resto,Majadahonda,126.0,1218.0,0.10344827586206896
-2024,codigo_postal,28092-resto,Resto,Móstoles,258.0,2604.0,0.09907834101382489
-2024,codigo_postal,28100,28100-Valdelasfuentes,Alcobendas,4667.0,44920.0,0.10389581478183438
-2024,codigo_postal,28106-resto,Resto,Parla,415.0,3172.0,0.13083228247162673
-2024,codigo_postal,28108,28108-La Granja-Campus Empresarial,Alcobendas,348.0,3802.0,0.09153077327722252
-2024,codigo_postal,28109,28109-La Moraleja,Alcobendas,432.0,6737.0,0.0641234971055366
-2024,codigo_postal,28115-resto,Resto,Pozuelo de Alarcón,122.0,1271.0,0.0959874114870181
-2024,codigo_postal,28123-resto,Resto,Rivas-Vaciamadrid,1365.0,9054.0,0.15076209410205435
-2024,codigo_postal,28127-resto,Resto,Las Rozas,75.0,1003.0,0.07477567298105683
-2024,codigo_postal,28134-resto,Resto,San Sebastián de los Reyes,261.0,2647.0,0.09860219115980355
-2024,codigo_postal,28148-resto,Resto,Torrejón de Ardoz,198.0,2181.0,0.0907840440165062
-2024,codigo_postal,28220,28220-Majadahonda. Casco Antiguo,Majadahonda,2429.0,25301.0,0.09600411050946603
-2024,codigo_postal,28221,28221-Monte del Pilar- Majadahonda_ Carretera del Plantío- Cerro del Espino,Majadahonda,629.0,6636.0,0.09478601567209162
-2024,codigo_postal,28222,28222-Entreálamos-Golf_El Carralero,Majadahonda,438.0,3227.0,0.13572977998140687
-2024,codigo_postal,28223,28223-Somosaguas-Humera,Pozuelo de Alarcón,2106.0,23088.0,0.09121621621621621
-2024,codigo_postal,28224,28224-Pozuelo de Alarcón,Pozuelo de Alarcón,1886.0,20148.0,0.09360730593607305
-2024,codigo_postal,28231,28231-El Burgo,Las Rozas,2248.0,21435.0,0.10487520410543504
-2024,codigo_postal,28232,28232-La Chopera-Európolis,Las Rozas,2281.0,19897.0,0.11464039804995728
-2024,codigo_postal,28290,28290-Las Matas,Las Rozas,967.0,9387.0,0.1030148077127943
-2024,codigo_postal,28521,28521-Este Vaciamadrid _Casco Histórico,Rivas-Vaciamadrid,3199.0,18842.0,0.1697802781021123
-2024,codigo_postal,28522,28522-Rivas Vaciamadrid. Sector Central_Rivas Futura,Rivas-Vaciamadrid,1510.0,9957.0,0.15165210404740384
-2024,codigo_postal,28523,28523-Avd. de los Almendros_Urb. Pablo Iglesias_ Covibar_La Partija,Rivas-Vaciamadrid,3064.0,18055.0,0.169703683190252
-2024,codigo_postal,28660,28660-Boadilla del Monte_ Montepríncipe,Boadilla del Monte,3631.0,29893.0,0.12146656407854682
-2024,codigo_postal,28701,28701-Centro Urbano- Tempranales,San Sebastián de los Reyes,2444.0,22483.0,0.10870435440110306
-2024,codigo_postal,28702,28702-Dehesa Vieja-Los Arroyos,San Sebastián de los Reyes,1832.0,13812.0,0.13263828554879814
-2024,codigo_postal,28703,28703-Avda. Europa- Polígonos industriales,San Sebastián de los Reyes,862.0,8689.0,0.09920589250776844
-2024,codigo_postal,28706,28706-Club de Campo,San Sebastián de los Reyes,145.0,1442.0,0.10055478502080444
-2024,codigo_postal,28707,28707-Ciudalcampo,San Sebastián de los Reyes,61.0,1015.0,0.060098522167487685
-2024,codigo_postal,28708,28708-Fuente del Fresno,San Sebastián de los Reyes,60.0,897.0,0.06688963210702341
-2024,codigo_postal,28801,28801-Universidad de Alcalá,Alcalá de Henares,545.0,4517.0,0.12065530219172017
-2024,codigo_postal,28802,28802-Museo Arquelógico Regional-Av. Madrid,Alcalá de Henares,1243.0,11236.0,0.11062655749377003
-2024,codigo_postal,28803,28803-Av Reyes Católicos-Calle Ronda Fiscal,Alcalá de Henares,1932.0,15290.0,0.1263570961412688
-2024,codigo_postal,28804,28804-Ciudad Deportiva Municipal Del Val-Av.Lope de Figueroa,Alcalá de Henares,1830.0,16226.0,0.11278195488721804
-2024,codigo_postal,28805,28805-Hospital Universitario-Centro Penitenciario,Alcalá de Henares,1838.0,14544.0,0.12637513751375137
-2024,codigo_postal,28806,28806-Polígonos Industriales,Alcalá de Henares,6018.0,35191.0,0.17100963314483816
-2024,codigo_postal,28807,28807-Estación,Alcalá de Henares,687.0,6132.0,0.11203522504892367
-2024,codigo_postal,28850,28850-Barrio de El Castillo- Base Aérea conjunta de Torrejón- Torrejón,Torrejón de Ardoz,8725.0,69724.0,0.12513625150593768
-2024,codigo_postal,28901,28901-Getafe Centro-San Isidro,Getafe,1865.0,14327.0,0.13017379772457596
-2024,codigo_postal,28902,28902-Getafe Centro,Getafe,745.0,6191.0,0.12033597157163625
-2024,codigo_postal,28903,28903-Juan de la Cierva-Universidad,Getafe,3608.0,27796.0,0.12980284933083897
-2024,codigo_postal,28904,28904-Getafe Centro,Getafe,1637.0,11109.0,0.14735799801962374
-2024,codigo_postal,28905,28905-La Alhóndiga,Getafe,3380.0,18234.0,0.18536799385762862
-2024,codigo_postal,28906,28906-Los Olivos-Los Ángeles,Getafe,1621.0,6857.0,0.23640075834913227
-2024,codigo_postal,28907,28907-El Bercial,Getafe,2089.0,10582.0,0.19741069741069742
-2024,codigo_postal,28909,28909-Perales del Río,Getafe,840.0,5026.0,0.1671309192200557
-2024,codigo_postal,28911,28911-Zona centro,Leganés,1189.0,10390.0,0.11443695861405197
-2024,codigo_postal,28912,28912-Universidad,Leganés,1080.0,10647.0,0.1014370245139476
-2024,codigo_postal,28913,28913-San Nicasio,Leganés,1059.0,8340.0,0.12697841726618705
-2024,codigo_postal,28914,28914-Arroyo Culebro-Ciudad del Automóvil-Vereda de los Estudiantes-Polvoranca-Valdepelayo,Leganés,2522.0,13723.0,0.18377905705749473
-2024,codigo_postal,28915,28915-Zarzaquemada,Leganés,2311.0,21063.0,0.1097184636566491
-2024,codigo_postal,28916,28916-El Carrascal- Parquesur,Leganés,1087.0,7824.0,0.13893149284253578
-2024,codigo_postal,28917,28917-La Fortuna,Leganés,717.0,5834.0,0.12290023997257456
-2024,codigo_postal,28918,28918-Solagua-Butarque-Campo de Tiro-Quinto Centenario,Leganés,2178.0,10586.0,0.20574343472510864
-2024,codigo_postal,28919,28919-Leganés Norte-Legatec-Prado Overa,Leganés,1212.0,6453.0,0.18781961878196188
-2024,codigo_postal,28921,28921-Centro,Alcorcón,1442.0,14767.0,0.09765016591047607
-2024,codigo_postal,28922,28922-Prado de Santo Domingo- Parque Oeste- Fuente Cisneros,Alcorcón,5844.0,34736.0,0.168240442192538
-2024,codigo_postal,28923,28923-Parque Ondarreta- Urtinsa,Alcorcón,1356.0,13181.0,0.10287535088384796
-2024,codigo_postal,28924,28924-Parque Lisboa- La Paz,Alcorcón,1724.0,13723.0,0.12562850688624935
-2024,codigo_postal,28925,28925-San José de Valderas- Los Castillos,Alcorcón,1766.0,12716.0,0.13888015099087764
-2024,codigo_postal,28931,28931-Av. Portugal-Parque Cuartel Huerta,Móstoles,875.0,8835.0,0.09903791737408037
-2024,codigo_postal,28932,28932-Av. Alcalde Móstoles-Av. Portugal,Móstoles,811.0,7308.0,0.11097427476737821
-2024,codigo_postal,28933,28933-A5-Av. Portugal,Móstoles,1821.0,14495.0,0.1256295274232494
-2024,codigo_postal,28934,28934-Casco Antiguo,Móstoles,880.0,8984.0,0.09795191451469279
-2024,codigo_postal,28935,28935-Móstoles-El Soto,Móstoles,2818.0,20539.0,0.1372023954428161
-2024,codigo_postal,28936,28936-Av. Carlos V-Av. Onu-Osa Mayor,Móstoles,1420.0,10699.0,0.1327226843630246
-2024,codigo_postal,28937,28937-Ávila-Castellón-Libertad,Móstoles,1159.0,10849.0,0.10683012259194395
-2024,codigo_postal,28938,28938-P.I. Arroyomolinos-R5,Móstoles,3354.0,21352.0,0.15708130385912328
-2024,codigo_postal,28941,28941-Las Provincias,Fuenlabrada,1952.0,14815.0,0.13175835302058725
-2024,codigo_postal,28942,28942-Loranca- Universidad Rey Juan Carlos,Fuenlabrada,4663.0,28642.0,0.16280287689407164
-2024,codigo_postal,28943,28943-Avda. Europa- Fuente de las Escaleras- Avda. De las Naciones- Parque Europa,Fuenlabrada,1776.0,15121.0,0.11745254943456121
-2024,codigo_postal,28944,28944-Recinto Ferial- Parque del Olivar,Fuenlabrada,2239.0,17641.0,0.1269202426166317
-2024,codigo_postal,28945,28945-Avda. de la Hispanidad- Calle Leganés,Fuenlabrada,1890.0,15949.0,0.11850272744372688
-2024,codigo_postal,28981,28981-La Fuente- La Laguna- Villayuventus- Parque de las Comunidades de España- Fuentebella-Centro,Parla,2055.0,19893.0,0.10330266928065149
-2024,codigo_postal,28982,28982-Barrio 2001- Pryconsa- San Ramón,Parla,1717.0,18709.0,0.0917740125073494
-2024,codigo_postal,28983,28983-Parque del Universo- El Ferial- Tanatorio,Parla,2827.0,16552.0,0.1707950700821653
-2024,codigo_postal,29001,29001-Ensanche Centro-Soho,Málaga,174.0,1390.0,0.1251798561151079
-2024,codigo_postal,29002,29002-El Bulto-Jardín de La Abadía-La Princesa,Málaga,2470.0,15420.0,0.1601815823605707
-2024,codigo_postal,29003,29003-Barceló-El Torcal-Girón-Vistafranca-La Cordobesa,Málaga,2036.0,15698.0,0.12969805070709645
-2024,codigo_postal,29004,29004-Pol. Ind. Guadalhorce-Guadalmar-Carretera de Cádiz,Málaga,4752.0,28776.0,0.1651376146788991
-2024,codigo_postal,29006,29006-Cruz de Humilladero,Málaga,3550.0,24931.0,0.14239300469295255
-2024,codigo_postal,29007,29007-Carranque-Hazas Cuevas,Málaga,2166.0,15054.0,0.14388202471104025
-2024,codigo_postal,29008,29008-La Goleta-San Felipe Neri-Centro Histórico,Málaga,234.0,1948.0,0.12012320328542095
-2024,codigo_postal,29009,29009-Perchel Norte-La Trinidad,Málaga,1211.0,8652.0,0.13996763754045308
-2024,codigo_postal,29010,29010-Bailén-Miraflores-Suárez-Teatinos,Málaga,7987.0,41081.0,0.19442077846206277
-2024,codigo_postal,29011,29011-Martírinos-La Roca-Palma-Palmilla,Málaga,2113.0,15430.0,0.13694102397926117
-2024,codigo_postal,29012,29012-La Merced-Barcenillas-Seminario,Málaga,626.0,4927.0,0.12705500304444894
-2024,codigo_postal,29013,29013-Olletas-Sierra Blanquilla-El Ejido,Málaga,1442.0,10361.0,0.13917575523598108
-2024,codigo_postal,29014,29014-Ciudad Jardín,Málaga,2528.0,18966.0,0.1332911525888432
-2024,codigo_postal,29016,29016-Malagueta-Monte Sancha,Málaga,1305.0,9737.0,0.13402485365102187
-2024,codigo_postal,29017,29017-Pedregalejo-Morlaco-Las Acacias-El Palo,Málaga,851.0,7176.0,0.11858974358974358
-2024,codigo_postal,29018,29018-Cerrado de Calderón-Hacienda Paredes,Málaga,1621.0,11478.0,0.14122669454608816
-2024,codigo_postal,29067-resto,Resto,Málaga,741.0,6563.0,0.11290568337650465
-2024,codigo_postal,29069-resto,Resto,Marbella,130.0,1763.0,0.0737379466817924
-2024,codigo_postal,29140,29140-Churriana-La Noria-Buenavista,Málaga,1295.0,8079.0,0.16029211536081198
-2024,codigo_postal,29190,29190-El Chaparral-Los Morales-Torremar,Málaga,2156.0,12828.0,0.16806984720922982
-2024,codigo_postal,29590,29590-Campanillas,Málaga,669.0,5933.0,0.11275914377212203
-2024,codigo_postal,29591,29591-Campanillas-Puerto La Torre,Málaga,235.0,2315.0,0.10151187904967603
-2024,codigo_postal,29601,29601-Miraflores-Barrio Alto-Casco Antiguo-Divina Pastora,Marbella,1653.0,13948.0,0.1185116145683969
-2024,codigo_postal,29602,29602-Nagueles-La Carolina-El Vicario,Marbella,949.0,8619.0,0.11010558069381599
-2024,codigo_postal,29603,29603-Bello Horizonte-Lindasol-Rio Real-Bahía de Marbella-Los Monteros,Marbella,1628.0,11044.0,0.14741035856573706
-2024,codigo_postal,29604,29604-Las Chapas-El Rosario-Elviria-Cabopino-Ricmar,Marbella,341.0,3827.0,0.08910373660830938
-2024,codigo_postal,29660,29660-Nueva Andalucía-Puerto Banús,Marbella,508.0,6362.0,0.07984910405532851
-2024,codigo_postal,29670,29670-San Pedro de Alcántara-Gualdalmina-Salto del Agua,Marbella,1104.0,14289.0,0.07726222968717195
-2024,codigo_postal,30001,30001-La Catedral-San Bartolomé,Murcia,399.0,3226.0,0.12368257904525728
-2024,codigo_postal,30002,30002-El Carmen-Buenos Aires,Murcia,1414.0,9856.0,0.1434659090909091
-2024,codigo_postal,30003,30003-Sta. Eulalia-San Juan-Vistabella,Murcia,760.0,5409.0,0.14050656313551488
-2024,codigo_postal,30004,30004-San Antolín-San Pedro-Sta. Catalina,Murcia,510.0,3931.0,0.12973798015772067
-2024,codigo_postal,30005,30005-San Andrés-San Nicolás,Murcia,617.0,4529.0,0.13623316405387503
-2024,codigo_postal,30006,30006-Puente Tocinos,Murcia,1116.0,10424.0,0.10706062931696086
-2024,codigo_postal,30007,30007-Zarandona,Murcia,4245.0,20663.0,0.20543967478100952
-2024,codigo_postal,30008,30008-La Fama,Murcia,1144.0,7411.0,0.15436513291053838
-2024,codigo_postal,30009,30009-La Albatalia-San Antón-San Basilio-Sta. María de Gracia,Murcia,2679.0,15658.0,0.17109464810320602
-2024,codigo_postal,30010,30010-La Purísima-Barriomar-San Pío X,Murcia,1045.0,6618.0,0.1579026896343306
-2024,codigo_postal,30011,30011-Los Dolores,Murcia,1351.0,8898.0,0.15183187233086087
-2024,codigo_postal,30012,30012-San Benito-Patiño-Progreso,Murcia,1193.0,8467.0,0.14089996456832407
-2024,codigo_postal,30016-resto,Resto,Cartagena,897.0,8470.0,0.10590318772136954
-2024,codigo_postal,30030-resto,Resto,Murcia,1147.0,12035.0,0.09530535936850852
-2024,codigo_postal,30100,30100-El Puntal,Murcia,1609.0,8908.0,0.18062415806017063
-2024,codigo_postal,30107,30107-Guadalupe,Murcia,747.0,3937.0,0.18973837947675895
-2024,codigo_postal,30110,30110-Cabezo de Torres,Murcia,1643.0,10675.0,0.15391100702576113
-2024,codigo_postal,30120,30120-El Palmar,Murcia,1507.0,10436.0,0.14440398620160982
-2024,codigo_postal,30139,30139-El Raal,Murcia,173.0,2650.0,0.06528301886792452
-2024,codigo_postal,30150,30150-La Alberca,Murcia,1029.0,6146.0,0.1674259681093394
-2024,codigo_postal,30151,30151-Santo Angel,Murcia,572.0,3133.0,0.1825726141078838
-2024,codigo_postal,30152,30152-Aljucer,Murcia,473.0,3453.0,0.13698233420214306
-2024,codigo_postal,30153,30153-Corvera-La Murta-Los Garcías,Murcia,99.0,1442.0,0.06865464632454923
-2024,codigo_postal,30157,30157-Algezares,Murcia,375.0,2622.0,0.14302059496567507
-2024,codigo_postal,30158,30158-Garres y Lagues,Murcia,385.0,3212.0,0.11986301369863013
-2024,codigo_postal,30160,30160-Las Lumbreras-Monteagudo-La Cueva,Murcia,155.0,1768.0,0.08766968325791855
-2024,codigo_postal,30161,30161-Llano de Brujas,Murcia,239.0,2457.0,0.09727309727309727
-2024,codigo_postal,30162,30162-Santa Cruz,Murcia,83.0,1124.0,0.07384341637010676
-2024,codigo_postal,30163,30163-El Esparragal,Murcia,654.0,5270.0,0.12409867172675522
-2024,codigo_postal,30165,30165-Rincón de la Seca- La Arboleja,Murcia,109.0,985.0,0.11065989847715736
-2024,codigo_postal,30166,30166-Nonduermas,Murcia,116.0,1080.0,0.10740740740740741
-2024,codigo_postal,30167,30167-La Raya,Murcia,109.0,1002.0,0.10878243512974052
-2024,codigo_postal,30168,30168-Era Alta,Murcia,148.0,1260.0,0.11746031746031746
-2024,codigo_postal,30169,30169-San Ginés,Murcia,141.0,1252.0,0.11261980830670927
-2024,codigo_postal,30201,30201-Parque Arqueológico-Cerro Del Molinete,Cartagena,726.0,4363.0,0.16639926655970663
-2024,codigo_postal,30202,30202-Los Grifos,Cartagena,443.0,4112.0,0.10773346303501946
-2024,codigo_postal,30203,30203-San Ginés,Cartagena,1381.0,10149.0,0.13607251946004534
-2024,codigo_postal,30204,30204-Ensanche,Cartagena,1336.0,8007.0,0.16685400274759585
-2024,codigo_postal,30205,30205-Algameca,Cartagena,1874.0,10989.0,0.17053417053417053
-2024,codigo_postal,30300,30300-Peral,Cartagena,1240.0,8974.0,0.13817695564965457
-2024,codigo_postal,30310,30310-Los Dolores,Cartagena,2724.0,17797.0,0.15305950441085575
-2024,codigo_postal,30319,30319-Miranda,Cartagena,653.0,3570.0,0.18291316526610643
-2024,codigo_postal,30330,30330-Albujón,Cartagena,101.0,1249.0,0.08086469175340272
-2024,codigo_postal,30366,30366-El Algar,Cartagena,304.0,3087.0,0.09847748623258827
-2024,codigo_postal,30370,30370-Cabo de Palos,Cartagena,223.0,1513.0,0.14738929279576998
-2024,codigo_postal,30380,30380-La Manga,Cartagena,98.0,995.0,0.09849246231155778
-2024,codigo_postal,30385,30385-Los Belones-Las Barracas,Cartagena,154.0,1843.0,0.08355941399891481
-2024,codigo_postal,30390,30390-La Aljorra,Cartagena,177.0,2046.0,0.08651026392961877
-2024,codigo_postal,30393,30393-Galifa-El Portús,Cartagena,394.0,2208.0,0.17844202898550723
-2024,codigo_postal,30394,30394-Canteras-Tentengorra,Cartagena,879.0,4043.0,0.21741281226811773
-2024,codigo_postal,30395,30395-La Puebla,Cartagena,150.0,1277.0,0.11746280344557557
-2024,codigo_postal,30570,30570-Beniajan,Murcia,951.0,8339.0,0.1140424511332294
-2024,codigo_postal,30579,30579-Torreagüera,Murcia,444.0,4130.0,0.10750605326876514
-2024,codigo_postal,30580,30580-Alquerías,Murcia,174.0,2448.0,0.07107843137254902
-2024,codigo_postal,30589,30589-Los Ramos,Murcia,125.0,1448.0,0.08632596685082873
-2024,codigo_postal,30590,30590-Gea y Truyols,Murcia,64.0,1698.0,0.03769140164899882
-2024,codigo_postal,30593,30593-Los Conesas-La Palma-Los Salazares,Cartagena,206.0,2074.0,0.09932497589199614
-2024,codigo_postal,30594,30594-Pozo Estrecho,Cartagena,116.0,2222.0,0.052205220522052204
-2024,codigo_postal,30830,30830-La Ñora,Murcia,344.0,2298.0,0.1496953872932985
-2024,codigo_postal,30831,30831-Javalí Viejo,Murcia,90.0,966.0,0.09316770186335403
-2024,codigo_postal,30832,30832-Javalí Nuevo,Murcia,180.0,1490.0,0.12080536912751678
-2024,codigo_postal,30833,30833-Sangonera La Verde,Murcia,698.0,5156.0,0.13537626066718386
-2024,codigo_postal,30835,30835-Cañada Hermosa,Murcia,319.0,2738.0,0.11650840029218408
-2024,codigo_postal,30836,30836-Puebla de Soat- Los Pujante- Molino de Olma,Murcia,113.0,891.0,0.12682379349046016
-2024,codigo_postal,32001,32001-Os Coiñas- Villanueva- Cachaxuas- Seoane- Requeixo- Quintela- Outariz,Ourense,2116.0,13182.0,0.1605219238355333
-2024,codigo_postal,32002,32002-A Garduñeira- A Grauxa- A Fonte- A Valenza- Bardadás,Ourense,1878.0,12366.0,0.15186802523047063
-2024,codigo_postal,32003,32003-Hospital Cosaga- Parque San Lázaro-Parque Alameda,Ourense,934.0,5944.0,0.15713324360699865
-2024,codigo_postal,32004,32004-O Carroleiro- Ceboliño- Botánico de Montealegre- San Francisco,Ourense,1703.0,10769.0,0.15813910298077816
-2024,codigo_postal,32005,32005-Catedral- Barrocás- Puente Romano,Ourense,2565.0,14779.0,0.17355707422694364
-2024,codigo_postal,32054-resto,Resto,Ourense,483.0,3603.0,0.1340549542048293
-2024,codigo_postal,33001,33001-Pumarín,Oviedo,852.0,5673.0,0.1501850872554204
-2024,codigo_postal,33002,33002-Centro-Norte,Oviedo,315.0,2391.0,0.13174404015056462
-2024,codigo_postal,33003,33003-Centro-Este,Oviedo,167.0,1248.0,0.13381410256410256
-2024,codigo_postal,33004,33004-Centro-Oeste,Oviedo,268.0,2163.0,0.12390198797965789
-2024,codigo_postal,33005,33005-El Cristo,Oviedo,447.0,3332.0,0.13415366146458582
-2024,codigo_postal,33006,33006-Buenavista,Oviedo,1970.0,10524.0,0.18719118206005322
-2024,codigo_postal,33007,33007-Buenavista,Oviedo,691.0,5137.0,0.13451430796184544
-2024,codigo_postal,33008,33008-Fuente Del Forno,Oviedo,1411.0,7984.0,0.17672845691382766
-2024,codigo_postal,33009,33009-Fuente de La Plata,Oviedo,754.0,4610.0,0.16355748373101953
-2024,codigo_postal,33010,33010-La Florida,Oviedo,2023.0,13147.0,0.1538754088385183
-2024,codigo_postal,33011,33011-Corredoria,Oviedo,5225.0,26855.0,0.19456339601563954
-2024,codigo_postal,33012,33012-Ferreros,Oviedo,3499.0,19186.0,0.18237256332742624
-2024,codigo_postal,33013,33013-Arganosa,Oviedo,1599.0,9735.0,0.16425269645608628
-2024,codigo_postal,33024-resto,Resto,Gijón,844.0,5168.0,0.163312693498452
-2024,codigo_postal,33044-resto,Resto,Oviedo,1474.0,9165.0,0.16082924168030552
-2024,codigo_postal,33119,33119-Área Trubia,Oviedo,206.0,1151.0,0.1789748045178106
-2024,codigo_postal,33191,33191-Las Regueras,Oviedo,206.0,1503.0,0.1370592149035263
-2024,codigo_postal,33201,33201-Centro-Cimadevilla,Gijón,550.0,3945.0,0.1394169835234474
-2024,codigo_postal,33202,33202-La Arena,Gijón,1027.0,6998.0,0.14675621606173192
-2024,codigo_postal,33203,33203-La Guía-Somió,Gijón,1236.0,9100.0,0.13582417582417583
-2024,codigo_postal,33204,33204-El Coto-Viesques,Gijón,2518.0,14254.0,0.17665216781254384
-2024,codigo_postal,33205,33205-El Llano de Arriba,Gijón,1161.0,7887.0,0.14720426017497149
-2024,codigo_postal,33206,33206-Laviada,Gijón,601.0,3991.0,0.15058882485592584
-2024,codigo_postal,33207,33207-El Polígono,Gijón,2071.0,12610.0,0.16423473433782712
-2024,codigo_postal,33208,33208-El Llano de Abajo,Gijón,1716.0,11550.0,0.14857142857142858
-2024,codigo_postal,33209,33209-Ceares,Gijón,2384.0,13343.0,0.1786704639136626
-2024,codigo_postal,33210,33210-Pumarín,Gijón,2092.0,12236.0,0.17097090552468128
-2024,codigo_postal,33211,33211-Gijón Sur (Tremañes-Roces-Nuevo Gijón-Montevil),Gijón,3107.0,14058.0,0.22101294636505905
-2024,codigo_postal,33212,33212-Natahoyo,Gijón,1918.0,10381.0,0.18476062036412677
-2024,codigo_postal,33213,33213-La Calzada-Veriña,Gijón,2083.0,11480.0,0.1814459930313589
-2024,codigo_postal,33290,33290-Jove-Hospital,Gijón,175.0,873.0,0.2004581901489118
-2024,codigo_postal,33350,33350-Granda-La Camocha,Gijón,308.0,1706.0,0.18053927315357562
-2024,codigo_postal,33391,33391-Castiello-Santurio,Gijón,208.0,1297.0,0.16037008481110254
-2024,codigo_postal,33394,33394-Deva-Cabueñes,Gijón,264.0,1937.0,0.1362932369643779
-2024,codigo_postal,35001,35001-Cono Sur,Palmas de Gran Canaria Las,342.0,2187.0,0.15637860082304528
-2024,codigo_postal,35002,35002-Triana,Palmas de Gran Canaria Las,659.0,4603.0,0.14316749945687596
-2024,codigo_postal,35003,35003-Arenales,Palmas de Gran Canaria Las,784.0,4826.0,0.16245337753833403
-2024,codigo_postal,35004,35004-Lugo,Palmas de Gran Canaria Las,1366.0,8713.0,0.15677722942729255
-2024,codigo_postal,35005,35005-Ciudad Jardín,Palmas de Gran Canaria Las,278.0,1843.0,0.15084102007596312
-2024,codigo_postal,35006,35006-Alcaravaneras,Palmas de Gran Canaria Las,828.0,5737.0,0.1443263029457905
-2024,codigo_postal,35007,35007-Santa Catalina,Palmas de Gran Canaria Las,1024.0,7283.0,0.140601400521763
-2024,codigo_postal,35008,35008-Tafira,Palmas de Gran Canaria Las,443.0,3364.0,0.1316884661117717
-2024,codigo_postal,35009,35009-La Isleta,Palmas de Gran Canaria Las,1090.0,7622.0,0.14300708475465757
-2024,codigo_postal,35010,35010-Guanarteme,Palmas de Gran Canaria Las,3297.0,19037.0,0.17318905289699008
-2024,codigo_postal,35011,35011-Escaleritas,Palmas de Gran Canaria Las,2119.0,13818.0,0.15335070198292083
-2024,codigo_postal,35012,35012-Schamann,Palmas de Gran Canaria Las,1515.0,12085.0,0.12536201903185767
-2024,codigo_postal,35013,35013-La Paterna,Palmas de Gran Canaria Las,1112.0,9187.0,0.12104060084902579
-2024,codigo_postal,35014,35014-Miller,Palmas de Gran Canaria Las,1193.0,9034.0,0.13205667478414876
-2024,codigo_postal,35015,35015-La Matula,Palmas de Gran Canaria Las,947.0,7429.0,0.12747341499528872
-2024,codigo_postal,35016,35016-Vega de San José,Palmas de Gran Canaria Las,1504.0,11314.0,0.13293264981438926
-2024,codigo_postal,35016-resto,Resto,Palmas de Gran Canaria Las,1273.0,9347.0,0.1361934310473949
-2024,codigo_postal,35017,35017-Tafira,Palmas de Gran Canaria Las,951.0,5950.0,0.15983193277310925
-2024,codigo_postal,35018,35018-Tamaraceite,Palmas de Gran Canaria Las,4062.0,23792.0,0.17072965702757228
-2024,codigo_postal,35019,35019-Siete Palmas,Palmas de Gran Canaria Las,2177.0,8908.0,0.24438706780422093
-2024,codigo_postal,35026-resto,Resto,Telde,190.0,1562.0,0.12163892445582586
-2024,codigo_postal,35200,35200-San Juan-San Gregorio,Telde,1786.0,12126.0,0.14728682170542637
-2024,codigo_postal,35210,35210-Lomo de la Herradura-Tara-San José de la Longueras-Montaña de las Palmas,Telde,572.0,3913.0,0.1461794019933555
-2024,codigo_postal,35211,35211-Lomo Magullo-Valle de los Nueve-El Infiernillo-Cazadores,Telde,224.0,1566.0,0.14303959131545338
-2024,codigo_postal,35212,35212-La Garita-Hoya del Pozo-Marpequeña,Telde,999.0,5313.0,0.1880293619424054
-2024,codigo_postal,35213,35213-La Pardilla-San Isidro-San Antonio-Las Remudas,Telde,516.0,3170.0,0.16277602523659307
-2024,codigo_postal,35214,35214-Playa del Hombre-Taliarte-Salinetas-Playa de Melenara,Telde,676.0,3731.0,0.18118466898954705
-2024,codigo_postal,35215,35215-Callejón del Castillo-El Calero-El Caracol-Las Huesas-Lomo del Cementerio-Las Medianías-Jerez-Cuatro Puertas,Telde,1098.0,7422.0,0.14793856103476152
-2024,codigo_postal,35218,35218-La Gavia-La Solana-El Palmital-La Higuera Canaria-Los Caserones-El Cortijo-La Majadilla,Telde,284.0,2048.0,0.138671875
-2024,codigo_postal,35219,35219-El Goro-Ojos de Garza-Base Aérea de Gando,Telde,169.0,1273.0,0.13275726630007856
-2024,codigo_postal,35220,35220-Jinámar-Valle de Jinámar,Telde,707.0,6354.0,0.11126849228832232
-2024,codigo_postal,35229,35229-El Cernícalo- Santa Margarita- Mercalaspalmas-Hornos del Rey-Llanos de cuatro caminos- El Sabinal,Palmas de Gran Canaria Las,195.0,1476.0,0.13211382113821138
-2024,codigo_postal,36057-resto,Resto,Vigo,570.0,3846.0,0.1482059282371295
-2024,codigo_postal,36201,36201-Vigo Centro-Areal-Teis,Vigo,1373.0,9395.0,0.14614156466205427
-2024,codigo_postal,36202,36202-Casco Vello,Vigo,1220.0,8375.0,0.14567164179104478
-2024,codigo_postal,36203,36203-O Castro,Vigo,1521.0,10725.0,0.14181818181818182
-2024,codigo_postal,36204,36204-San Xosé Obreiro-Sárdoma-Casablanca-Calvario,Vigo,1474.0,10007.0,0.14729689217547717
-2024,codigo_postal,36205,36205-San Paulo-Casablanca-Calvario-Lavadores,Vigo,2175.0,13095.0,0.1660939289805269
-2024,codigo_postal,36206,36206-Lavadores-Fátima,Vigo,1468.0,9796.0,0.14985708452429564
-2024,codigo_postal,36207,36207-Teis,Vigo,1403.0,9183.0,0.15278231514755528
-2024,codigo_postal,36208,36208-Bouzas-Coia,Vigo,1232.0,7703.0,0.1599376866156043
-2024,codigo_postal,36209,36209-Coia,Vigo,1951.0,11288.0,0.1728384124734231
-2024,codigo_postal,36210,36210-Coia-Freixeiro,Vigo,1951.0,11722.0,0.16643917420235455
-2024,codigo_postal,36211,36211-Travesas-Pz Independencia-Camelias-Pi y Margall,Vigo,1122.0,8558.0,0.13110539845758354
-2024,codigo_postal,36212,36212-Alcabre-Navia,Vigo,1794.0,7395.0,0.24259634888438134
-2024,codigo_postal,36213,36213-Comesaña-Matamá,Vigo,1066.0,6193.0,0.17212982399483287
-2024,codigo_postal,36214,36214-Sárdoma-Lavadores,Vigo,823.0,4818.0,0.17081776670817767
-2024,codigo_postal,36215,36215-Cabral-Lavadores,Vigo,660.0,3535.0,0.1867043847241867
-2024,codigo_postal,36216,36216-Teis,Vigo,294.0,1832.0,0.16048034934497818
-2024,codigo_postal,36312,36312-Beade,Vigo,385.0,2571.0,0.1497471800855698
-2024,codigo_postal,36313,36313-Bembrive,Vigo,220.0,1203.0,0.1828761429758936
-2024,codigo_postal,36314,36314-Valadares zona Parque tecnológico y logístico,Vigo,153.0,983.0,0.15564598168870802
-2024,codigo_postal,36315,36315-Valadares- A Piquela- Alba- San Juan- Sobreira,Vigo,248.0,1618.0,0.15327564894932014
-2024,codigo_postal,36317,36317-Candeán,Vigo,366.0,2075.0,0.1763855421686747
-2024,codigo_postal,36318,36318-Cabral,Vigo,304.0,1700.0,0.17882352941176471
-2024,codigo_postal,36330,36330-Coruxo,Vigo,198.0,1287.0,0.15384615384615385
-2024,codigo_postal,36331,36331-Coruxo,Vigo,168.0,1291.0,0.13013168086754454
-2024,codigo_postal,36390,36390-Oya,Vigo,269.0,1954.0,0.13766632548618218
-2024,codigo_postal,37001,37001-Gran Vía,Salamanca,639.0,5183.0,0.1232876712328767
-2024,codigo_postal,37002,37002-Plaza Mayor,Salamanca,517.0,3547.0,0.14575697772765717
-2024,codigo_postal,37003,37003-La Aldehuela-El Rollo,Salamanca,2364.0,15621.0,0.15133474169387362
-2024,codigo_postal,37004,37004-Garrido,Salamanca,1624.0,12627.0,0.12861328898392335
-2024,codigo_postal,37005,37005-La Glorieta,Salamanca,1195.0,8607.0,0.13884047868014407
-2024,codigo_postal,37006,37006-Pizarrales,Salamanca,2092.0,13853.0,0.15101422074640872
-2024,codigo_postal,37007,37007-Clínico_Huerta Otea,Salamanca,1454.0,8527.0,0.17051718072006566
-2024,codigo_postal,37008,37008-Catedral_Tormes Sur,Salamanca,1970.0,12974.0,0.1518421458301218
-2024,codigo_postal,37274-resto,Resto,Salamanca,159.0,1159.0,0.1371872303710095
-2024,codigo_postal,38001,38001-Rambla de Santa Cruz-Puerto,Santa Cruz de Tenerife,1208.0,6491.0,0.18610383608072717
-2024,codigo_postal,38002,38002-San Vicente Ferrer-Plaza de España,Santa Cruz de Tenerife,588.0,3302.0,0.17807389460932768
-2024,codigo_postal,38003,38003-Av. Constitución-Palmetum,Santa Cruz de Tenerife,1201.0,5753.0,0.20876064661915522
-2024,codigo_postal,38004,38004-Ifara-Parque García Sanabria,Santa Cruz de Tenerife,1035.0,5619.0,0.18419647624132407
-2024,codigo_postal,38005,38005-Av Barranco de Santos-Tunel Juan Amigo de Lara,Santa Cruz de Tenerife,1686.0,8057.0,0.20925902941541516
-2024,codigo_postal,38006,38006-Rambla de Santa Cruz-Av Barranco de Santos,Santa Cruz de Tenerife,908.0,5128.0,0.17706708268330734
-2024,codigo_postal,38007,38007-Parque de La Granja,Santa Cruz de Tenerife,1636.0,8570.0,0.1908984830805134
-2024,codigo_postal,38008,38008-Parque Las Indias-Barranco de Santos,Santa Cruz de Tenerife,1217.0,7460.0,0.1631367292225201
-2024,codigo_postal,38009,38009-Universidad de La Laguna Campus Central,Santa Cruz de Tenerife,1062.0,6431.0,0.1651376146788991
-2024,codigo_postal,38010,38010-Av. Principes de España,Santa Cruz de Tenerife,1498.0,8615.0,0.1738827626233314
-2024,codigo_postal,38023-resto,Resto,San Cristóbal de la Laguna,492.0,3054.0,0.16110019646365423
-2024,codigo_postal,38038-resto,Resto,Santa Cruz de Tenerife,767.0,4591.0,0.16706599869309519
-2024,codigo_postal,38107,38107-El Sobradillo-La Gallega-El Pilar,Santa Cruz de Tenerife,3411.0,15111.0,0.2257296009529482
-2024,codigo_postal,38108,38108-Guajara- El Cardona,San Cristóbal de la Laguna,2420.0,13266.0,0.1824212271973466
-2024,codigo_postal,38111,38111-Santa María Del Mar-Añaza,Santa Cruz de Tenerife,1779.0,7809.0,0.22781406069919324
-2024,codigo_postal,38120,38120-San Andrés-Barranco del Cercado,Santa Cruz de Tenerife,203.0,1060.0,0.19150943396226416
-2024,codigo_postal,38150,38150-El Pozo-Cardonera-las Cuevas-Valleseco,Santa Cruz de Tenerife,143.0,814.0,0.17567567567567569
-2024,codigo_postal,38180,38180-Cueva Bermeja-Valle Crispín-Los Catalanes,Santa Cruz de Tenerife,295.0,1416.0,0.20833333333333334
-2024,codigo_postal,38201,38201-Pza. del Adelantado-Catedral-Real Santuario del Santísimo Cristo de La Laguna,San Cristóbal de la Laguna,491.0,2354.0,0.20858113848768053
-2024,codigo_postal,38202,38202-Pza. 18 de julio,San Cristóbal de la Laguna,504.0,2270.0,0.22202643171806166
-2024,codigo_postal,38203,38203-El Coromoto,San Cristóbal de la Laguna,441.0,2263.0,0.1948740609809987
-2024,codigo_postal,38204,38204-Calle Barcelona- Avenida Trinidad,San Cristóbal de la Laguna,490.0,2320.0,0.21120689655172414
-2024,codigo_postal,38205,38205-Barrio Nuevo- Finca España,San Cristóbal de la Laguna,1576.0,7465.0,0.21111855324849296
-2024,codigo_postal,38206,38206-Las Gavias,San Cristóbal de la Laguna,1207.0,5382.0,0.22426607209215904
-2024,codigo_postal,38207,38207-La Verdellada,San Cristóbal de la Laguna,471.0,2108.0,0.22343453510436434
-2024,codigo_postal,38208,38208-Vega Lagunera,San Cristóbal de la Laguna,763.0,3750.0,0.20346666666666666
-2024,codigo_postal,38240,38240-Punta del Hidalgo,San Cristóbal de la Laguna,239.0,1178.0,0.2028862478777589
-2024,codigo_postal,38250,38250-Bajamar,San Cristóbal de la Laguna,316.0,1593.0,0.19836785938480853
-2024,codigo_postal,38260,38260-Tejina,San Cristóbal de la Laguna,613.0,3405.0,0.18002936857562407
-2024,codigo_postal,38270,38270-Valle Guerra,San Cristóbal de la Laguna,422.0,2521.0,0.16739389131297105
-2024,codigo_postal,38291,38291-Mina- Los Baldíos,San Cristóbal de la Laguna,219.0,1081.0,0.20259019426456984
-2024,codigo_postal,38293,38293-Las Mercedes,San Cristóbal de la Laguna,295.0,1523.0,0.19369665134602757
-2024,codigo_postal,38296,38296-Geneto,San Cristóbal de la Laguna,1035.0,4425.0,0.23389830508474577
-2024,codigo_postal,38297,38297-Los Rodeos,San Cristóbal de la Laguna,201.0,1001.0,0.2007992007992008
-2024,codigo_postal,38320,38320-Barrio Nuevo de Ofra- Barrio de la Candelaria,San Cristóbal de la Laguna,2428.0,12018.0,0.20203028790148111
-2024,codigo_postal,38330,38330-Guamasa- El Boquerón,San Cristóbal de la Laguna,338.0,1881.0,0.1796916533758639
-2024,codigo_postal,39001,39001-Centro-Ayuntamiento,Santander,873.0,5266.0,0.16578047854158753
-2024,codigo_postal,39002,39002-Centro-Ayuntamiento,Santander,212.0,1570.0,0.13503184713375796
-2024,codigo_postal,39003,39003-Centro,Santander,658.0,4270.0,0.1540983606557377
-2024,codigo_postal,39004,39004-Puerto Chico,Santander,571.0,3964.0,0.14404641775983854
-2024,codigo_postal,39005,39005-El Sardinero-Los Pinares,Santander,1055.0,7491.0,0.1408356694700307
-2024,codigo_postal,39006,39006-San Martín-San Roque,Santander,1114.0,7092.0,0.15707839819514946
-2024,codigo_postal,39007,39007-San Fernando-General Dávila,Santander,969.0,5851.0,0.1656127157750812
-2024,codigo_postal,39008,39008-Cuatro Caminos-Numancia-San Fernando,Santander,1110.0,6263.0,0.1772313587737506
-2024,codigo_postal,39009,39009-Barrio Pesquero (Castilla-Hermida),Santander,1112.0,7150.0,0.15552447552447551
-2024,codigo_postal,39010,39010-Cuatro Caminos-San Fernando,Santander,845.0,5609.0,0.15065073988233196
-2024,codigo_postal,39011,39011-Peñacastillo-Alisal,Santander,4011.0,19231.0,0.208569497166034
-2024,codigo_postal,39012,39012-La Pereda,Santander,2819.0,14741.0,0.19123533003188387
-2024,codigo_postal,39075-resto,Resto,Santander,551.0,3335.0,0.16521739130434782
-2024,codigo_postal,41001,41001-Casco Antiguo,Sevilla,550.0,5121.0,0.10740089826205819
-2024,codigo_postal,41002,41002-Casco Antiguo,Sevilla,1382.0,8680.0,0.15921658986175116
-2024,codigo_postal,41003,41003-Casco Antiguo-Cerro-Amate-Nervión-S.Pablo-Sta.Justa,Sevilla,3013.0,17857.0,0.16872934983479868
-2024,codigo_postal,41004,41004-Casco Antiguo-Este-Nervión-Sur,Sevilla,704.0,5841.0,0.12052730696798493
-2024,codigo_postal,41005,41005-Nervión-Sur,Sevilla,2521.0,16303.0,0.15463411642029073
-2024,codigo_postal,41006,41006-Bellavista-La Palmera-Casco Antiguo-Cerro-Amate-Sur,Sevilla,4065.0,33336.0,0.12194024478041757
-2024,codigo_postal,41007,41007-Nervión-Norte-S.Pablo-Sta.Justa,Sevilla,2168.0,15674.0,0.13831823401811918
-2024,codigo_postal,41008,41008-Macarena-Norte-S.Pablo-Sta.Justa,Sevilla,5569.0,32148.0,0.1732300609680229
-2024,codigo_postal,41009,41009-Casco Antiguo-Macarena-Norte,Sevilla,2341.0,16956.0,0.1380632224581269
-2024,codigo_postal,41010,41010-Los Remedios-Triana,Sevilla,3371.0,22551.0,0.1494833931976409
-2024,codigo_postal,41011,41011-Los Remedios-Triana,Sevilla,1731.0,13701.0,0.12634114298226407
-2024,codigo_postal,41012,41012-Bellavista-La Palmera-Sur,Sevilla,1728.0,10091.0,0.1712417005252205
-2024,codigo_postal,41013,41013-Bellavista-La Palmera-Casco Antiguo-Nervión-Sur,Sevilla,3283.0,23634.0,0.1389100448506389
-2024,codigo_postal,41014,41014-Bellavista-La Palmera,Sevilla,1324.0,7100.0,0.18647887323943663
-2024,codigo_postal,41015,41015-Este-Macarena-Norte,Sevilla,4121.0,24530.0,0.16799836934366083
-2024,codigo_postal,41016,41016-Bellavista-La Palmera-Cerro-Amate-Este,Sevilla,746.0,6206.0,0.12020625201417982
-2024,codigo_postal,41017,41017-Torreblanca,Sevilla,43.0,1267.0,0.03393843725335438
-2024,codigo_postal,41018,41018-Nervión-Sur,Sevilla,1768.0,10474.0,0.16879893068550697
-2024,codigo_postal,41019,41019-Este-Norte-S. Pablo-Sta.Justa,Sevilla,1509.0,10162.0,0.1484943908679394
-2024,codigo_postal,41020,41020-Este-Norte,Sevilla,6550.0,33829.0,0.19362085784386177
-2024,codigo_postal,41038-resto,Resto,Dos Hermanas,512.0,4587.0,0.11161979507303248
-2024,codigo_postal,41089,41089-Montequinto- Urb. Fuentequintillo,Dos Hermanas,3350.0,17892.0,0.18723451822043372
-2024,codigo_postal,41091-resto,Resto,Sevilla,2462.0,21958.0,0.11212314418435194
-2024,codigo_postal,41701,41701-El Arenal- La Pólvora -Barriada Juan de la Cosa-La Moneda-El Palmarillo,Dos Hermanas,1914.0,13623.0,0.1404976877339793
-2024,codigo_postal,41702,41702-Ciudad Blanca- Los Montecillos-Costa del Sol-El Chaparral-Cerro Blanco,Dos Hermanas,1872.0,15173.0,0.12337705134119818
-2024,codigo_postal,41703,41703-Urb. Casquero- La Motilla,Dos Hermanas,842.0,5569.0,0.1511941102531873
-2024,codigo_postal,41704,41704-Urb. San Federico Echaguy,Dos Hermanas,1877.0,9664.0,0.19422599337748345
-2024,codigo_postal,43001,43001-Eixample-Nou Eixample Sud,Tarragona,711.0,6531.0,0.10886541111621498
-2024,codigo_postal,43002,43002-Nou Eixample Nord,Tarragona,992.0,7883.0,0.12584041608524674
-2024,codigo_postal,43003,43003-Part Alta-Ubarnització Bon Sol-Eixample,Tarragona,439.0,3902.0,0.11250640697078422
-2024,codigo_postal,43004,43004-Barris Maritims-El Serrallo,Tarragona,490.0,4214.0,0.11627906976744186
-2024,codigo_postal,43005,43005-Nou Eixample Sud-Centro Comercial Parc Central-Hospital Juan XXIII,Tarragona,1977.0,11331.0,0.17447709822610538
-2024,codigo_postal,43006,43006-Torreforta-La Granja-Camp Clar-Polígono Industrial Rio Claro,Tarragona,1033.0,10827.0,0.09540962408792833
-2024,codigo_postal,43007,43007 Sant Pere i Sant Pau-Urbanització Llevantina-Cala Romana,Tarragona,2253.0,14951.0,0.15069226138719818
-2024,codigo_postal,43008,43008-Ferran-Tamarit-La Mora,Tarragona,166.0,1070.0,0.15514018691588785
-2024,codigo_postal,43100,43100-Bonavista,Tarragona,305.0,3687.0,0.0827230810957418
-2024,codigo_postal,43123-resto,Resto,Reus,91.0,1148.0,0.07926829268292683
-2024,codigo_postal,43130,43130-Sant Salvador,Tarragona,388.0,3077.0,0.12609684757881054
-2024,codigo_postal,43148-resto,Resto,Tarragona,188.0,1967.0,0.09557702084392476
-2024,codigo_postal,43201,43201-Centre,Reus,520.0,5759.0,0.09029345372460497
-2024,codigo_postal,43202,43202-Barri Ample-Mare Molas-Poniente,Reus,864.0,9005.0,0.09594669627984453
-2024,codigo_postal,43203,43203-Urbanització Sant Joan-La Fira-Parc de Sant Jordi,Reus,577.0,5690.0,0.10140597539543059
-2024,codigo_postal,43204,43204-Llevant-Aeropuerto,Reus,1120.0,11689.0,0.09581657969030713
-2024,codigo_postal,43205,43205-Juncosa-Misericordia,Reus,1299.0,14850.0,0.08747474747474747
-2024,codigo_postal,43206,43206-El Pinar-Barri Gaudí-Institut Pere Mata- Sol-I-Vista,Reus,652.0,5927.0,0.11000506158258816
-2024,codigo_postal,46001,46001-El Pilar,Valencia,767.0,5770.0,0.13292894280762566
-2024,codigo_postal,46002,46002-El Centro,Valencia,233.0,2097.0,0.1111111111111111
-2024,codigo_postal,46003,46003-Carmen,Valencia,760.0,5875.0,0.12936170212765957
-2024,codigo_postal,46004,46004-Pla de Remei,Valencia,517.0,4901.0,0.10548867578045297
-2024,codigo_postal,46005,46005-Gran Vía,Valencia,1363.0,10119.0,0.13469710445696215
-2024,codigo_postal,46006,46006-Ruzafa,Valencia,3568.0,25295.0,0.1410555445740265
-2024,codigo_postal,46007,46007-Patraix,Valencia,3650.0,23841.0,0.15309760496623465
-2024,codigo_postal,46008,46008-Extramurs,Valencia,2439.0,16024.0,0.152209186220669
-2024,codigo_postal,46009,46009-Marchalenes,Valencia,3368.0,23986.0,0.14041524222463103
-2024,codigo_postal,46010,46010-Mestalla,Valencia,2050.0,14208.0,0.14428490990990991
-2024,codigo_postal,46011,46011-Poblet Maritims,Valencia,2493.0,16590.0,0.15027124773960218
-2024,codigo_postal,46012,46012-La Albufera,Valencia,500.0,3826.0,0.13068478829064298
-2024,codigo_postal,46013,46013-Quatre,Valencia,1648.0,11021.0,0.14953271028037382
-2024,codigo_postal,46014,46014-Barrio de La Luz,Valencia,3470.0,21788.0,0.15926197907104828
-2024,codigo_postal,46015,46015-Campanar,Valencia,3962.0,24124.0,0.16423478693417343
-2024,codigo_postal,46016,46016-Tavernes Blanques,Valencia,223.0,1722.0,0.1295005807200929
-2024,codigo_postal,46017,46017-La Cruz Cubierto,Valencia,3478.0,23676.0,0.14689981415779693
-2024,codigo_postal,46018,46018-La Luz,Valencia,3674.0,26456.0,0.13887208950710614
-2024,codigo_postal,46019,46019-Torrefiel,Valencia,2636.0,20029.0,0.131609166708273
-2024,codigo_postal,46020,46020-Benimaclet,Valencia,2966.0,18135.0,0.16355114419630548
-2024,codigo_postal,46021,46021-Algirós,Valencia,2815.0,18921.0,0.14877649172876697
-2024,codigo_postal,46022,46022-Ayora,Valencia,4310.0,27744.0,0.15534890426758938
-2024,codigo_postal,46023,46023-La Crus Del Grao,Valencia,2675.0,16716.0,0.1600263220866236
-2024,codigo_postal,46024,46024-Nazaret,Valencia,951.0,6474.0,0.1468952734012975
-2024,codigo_postal,46025,46025-Benicalap,Valencia,3091.0,19313.0,0.16004763630715063
-2024,codigo_postal,46026,46026-Malilla,Valencia,2150.0,13259.0,0.16215400859793347
-2024,codigo_postal,46035,46035-Sant Pau-Benimanet,Valencia,759.0,6368.0,0.11918969849246232
-2024,codigo_postal,46112,46112-Massarrochos-Santa Bárbara,Valencia,210.0,1375.0,0.15272727272727274
-2024,codigo_postal,46250-resto,Resto,Valencia,1983.0,18506.0,0.10715443639900572
-2024,codigo_postal,47001,47001-Centro-Paseo Isabel La Católica-Plaza España,Valladolid,386.0,2950.0,0.13084745762711864
-2024,codigo_postal,47002,47002-Centro-Universidad-Plaza San Juan,Valladolid,661.0,4371.0,0.15122397620681766
-2024,codigo_postal,47003,47003-Las Moreras-Rondilla-Hospital-Centro San Miguel,Valladolid,1140.0,7558.0,0.15083355385022493
-2024,codigo_postal,47004,47004-Recoletos-San Andrés-Caño Argales,Valladolid,1096.0,6641.0,0.1650353862370125
-2024,codigo_postal,47005,47005-Plaza Circular-Las Batallas,Valladolid,1741.0,10698.0,0.16274069919611142
-2024,codigo_postal,47006,47006-Paseo Zorrilla-Cuatro de Marzo,Valladolid,1040.0,7664.0,0.13569937369519833
-2024,codigo_postal,47007,47007-Campo Grande-Arco Ladrillo,Valladolid,1764.0,11481.0,0.15364515286124902
-2024,codigo_postal,47008,47008-Parque Alameda-Covaresa,Valladolid,3808.0,19568.0,0.1946034341782502
-2024,codigo_postal,47009,47009-La Overuela-Navabuena,Valladolid,2699.0,14096.0,0.19147275822928492
-2024,codigo_postal,47010,47010-Rondilla-Santa Clara-Barrio España,Valladolid,1964.0,12382.0,0.1586173477628816
-2024,codigo_postal,47011,47011-San Pablo-Barrio España-Barrio Belén-Pilarica,Valladolid,2088.0,9920.0,0.21048387096774193
-2024,codigo_postal,47012,47012-Arcas Reales-Pajarillos,Valladolid,2882.0,15834.0,0.18201338890994062
-2024,codigo_postal,47013,47013-Delicias,Valladolid,2665.0,16289.0,0.1636073423782921
-2024,codigo_postal,47014,47014-Parquesol-Huerta Del Rey,Valladolid,3984.0,22395.0,0.17789685197588748
-2024,codigo_postal,47015,47015-Villa Del Prado,Valladolid,1249.0,4539.0,0.2751707424542851
-2024,codigo_postal,47016,47016-Parquesol,Valladolid,375.0,1413.0,0.2653927813163482
-2024,codigo_postal,47186-resto,Resto,Valladolid,1633.0,11315.0,0.14432169686257182
-2024,codigo_postal,50001,50001-Casco Viejo,Zaragoza,795.0,6560.0,0.1211890243902439
-2024,codigo_postal,50002,50002-Las Fuentes,Zaragoza,2850.0,24149.0,0.11801730920535011
-2024,codigo_postal,50003,50003-La Almozara,Zaragoza,2942.0,23100.0,0.12735930735930737
-2024,codigo_postal,50004,50004-Centro-Paseo de La Independencia,Zaragoza,1406.0,11906.0,0.11809171846128003
-2024,codigo_postal,50005,50005-Centro-Cortes de Aragón,Zaragoza,1467.0,11251.0,0.1303884099191183
-2024,codigo_postal,50006,50006-Centro,Zaragoza,1963.0,15121.0,0.1298194563851597
-2024,codigo_postal,50007,50007-Torrero-La Paz-San José,Zaragoza,4849.0,37259.0,0.13014305268525725
-2024,codigo_postal,50008,50008-Centro- Paseo Sagasta,Zaragoza,2621.0,23148.0,0.11322792465871781
-2024,codigo_postal,50009,50009-Universidad-Romareda,Zaragoza,3681.0,22311.0,0.16498588140379186
-2024,codigo_postal,50010,50010-Parque Roma,Zaragoza,2489.0,21837.0,0.11398085817648944
-2024,codigo_postal,50011,50011-Miralbueno,Zaragoza,2733.0,17169.0,0.15918224707321335
-2024,codigo_postal,50012,50012-Oliver-Valdefierro-Casablanca,Zaragoza,3114.0,19551.0,0.15927574037133652
-2024,codigo_postal,50013,50013-Cartuja Baja,Zaragoza,2078.0,14612.0,0.14221188064604434
-2024,codigo_postal,50014,50014-Rabal,Zaragoza,3850.0,22699.0,0.16961099607912242
-2024,codigo_postal,50015,50015-Parque Goya 1,Zaragoza,3799.0,23857.0,0.15924047449385925
-2024,codigo_postal,50016,50016-Santa Isabel,Zaragoza,1304.0,7831.0,0.16651768611926956
-2024,codigo_postal,50017,50017-Delicias,Zaragoza,2622.0,23760.0,0.11035353535353536
-2024,codigo_postal,50018,50018-Parque Goya 2,Zaragoza,5413.0,31466.0,0.1720269497235111
-2024,codigo_postal,50019,50019-Casablanca,Zaragoza,3546.0,13876.0,0.25554914961083885
-2024,codigo_postal,50021,50021-Torrero-La Paz-Parque Venecia,Zaragoza,1431.0,5154.0,0.2776484284051222
-2024,codigo_postal,50022,50022-Arcosur,Zaragoza,802.0,3356.0,0.23897497020262218
-2024,codigo_postal,50059,50059-Montañana-Barrio Del Saso,Zaragoza,251.0,1713.0,0.14652656158785757
-2024,codigo_postal,50120,50120-Monzalbarba,Zaragoza,145.0,1100.0,0.1318181818181818
-2024,codigo_postal,50190,50190-Garrapinillos,Zaragoza,249.0,2736.0,0.09100877192982457
-2024,codigo_postal,50194,50194-Movera-Torre Larraz,Zaragoza,124.0,1233.0,0.10056772100567721
-2024,codigo_postal,50297-resto,Resto,Zaragoza,891.0,7897.0,0.11282765607192605
-2024,codigo_postal,50620,50620-Casetas,Zaragoza,420.0,3605.0,0.11650485436893204
-2024,codigo_postal,50720,50720-Cartuja Baja,Zaragoza,152.0,1138.0,0.1335676625659051
-2024,codigo_postal,50820,50820-San Juan de Mozarrifar,Zaragoza,222.0,1562.0,0.14212548015364918
-2024,municipio,12040,Castellón de la Plana/Castelló de la Plana,Castellón de la Plana/Castelló de la Plana,12687.0,92800.0,0.1367133620689655
-2024,municipio,02003,Albacete,Albacete,20164.0,91526.0,0.22030898323973516
-2024,municipio,03014,Alicante/Alacant,Alicante/Alacant,23006.0,155437.0,0.14800851792044364
-2024,municipio,08015,Badalona,Badalona,12737.0,107935.0,0.11800620743966277
-2024,municipio,08019,Barcelona,Barcelona,89605.0,888510.0,0.10084861172074597
-2024,municipio,08205,Sant Cugat del Vallès,Sant Cugat del Vallès,4546.0,48492.0,0.09374742225521736
-2024,municipio,11004,Algeciras,Algeciras,10852.0,50881.0,0.21328197165936205
-2024,municipio,11012,Cádiz,Cádiz,9085.0,53451.0,0.16996875643112383
-2024,municipio,28005,Alcalá de Henares,Alcalá de Henares,14337.0,105537.0,0.1358480911907672
-2024,municipio,28006,Alcobendas,Alcobendas,5613.0,57537.0,0.09755461702904218
-2024,municipio,28007,Alcorcón,Alcorcón,12355.0,91345.0,0.13525644534457276
-2024,municipio,28022,Boadilla del Monte,Boadilla del Monte,3869.0,32074.0,0.1206272993702064
-2024,municipio,35016,Palmas de Gran Canaria Las,Palmas de Gran Canaria Las,27159.0,177555.0,0.15296105432119625
-2024,municipio,03065,Elche/Elx,Elche/Elx,11213.0,106089.0,0.1056942755610855
-2024,municipio,04013,Almería,Almería,15724.0,98898.0,0.15899209286335417
-2024,municipio,04079,Roquetas de Mar,Roquetas de Mar,4960.0,53259.0,0.09312979965827371
-2024,municipio,06015,Badajoz,Badajoz,11969.0,73172.0,0.16357349805936697
-2024,municipio,07040,Palma de Mallorca,Palma de Mallorca,30727.0,217997.0,0.14095148098368326
-2024,municipio,08101,Hospitalet de Llobregat,Hospitalet de Llobregat,14705.0,126793.0,0.1159764340302698
-2024,municipio,08121,Mataró,Mataró,5409.0,61059.0,0.08858644917211222
-2024,municipio,08187,Sabadell,Sabadell,10164.0,110222.0,0.09221389559253143
-2024,municipio,08245,Santa Coloma de Gramenet,Santa Coloma de Gramenet,6169.0,54065.0,0.1141033940627023
-2024,municipio,08279,Terrassa,Terrassa,11209.0,116516.0,0.09620138006797349
-2024,municipio,09059,Burgos,Burgos,23723.0,110257.0,0.2151609421624024
-2024,municipio,11020,Jerez de la Frontera,Jerez de la Frontera,11965.0,91633.0,0.1305752294479063
-2024,municipio,14021,Córdoba,Córdoba,26555.0,156257.0,0.1699443864914852
-2024,municipio,15030,Coruña A,Coruña A,20005.0,140650.0,0.14223249200142196
-2024,municipio,15078,Santiago de Compostela,Santiago de Compostela,9408.0,55432.0,0.16972146052821474
-2024,municipio,17079,Girona,Girona,5701.0,55286.0,0.10311833013782874
-2024,municipio,18087,Granada,Granada,19242.0,117139.0,0.16426638438094912
-2024,municipio,21041,Huelva,Huelva,11158.0,71211.0,0.15668927553327436
-2024,municipio,23050,Jaén,Jaén,11708.0,57984.0,0.20191777041942605
-2024,municipio,24089,León,León,13094.0,74411.0,0.17596860679200657
-2024,municipio,25120,Lleida,Lleida,9303.0,73916.0,0.12585908328372747
-2024,municipio,26089,Logroño,Logroño,18579.0,88931.0,0.2089147766245741
-2024,municipio,27028,Lugo,Lugo,10694.0,55497.0,0.19269510063607043
-2024,municipio,28058,Fuenlabrada,Fuenlabrada,12793.0,94912.0,0.1347880141604855
-2024,municipio,28065,Getafe,Getafe,16134.0,103087.0,0.15650858013134536
-2024,municipio,28074,Leganés,Leganés,13581.0,97186.0,0.13974234972115326
-2024,municipio,28079,Madrid,Madrid,213168.0,1869390.0,0.11403078009404137
-2024,municipio,28080,Majadahonda,Majadahonda,3622.0,36382.0,0.0995547248639437
-2024,municipio,28092,Móstoles,Móstoles,13396.0,105665.0,0.1267780248899825
-2024,municipio,28106,Parla,Parla,7014.0,58326.0,0.12025511778623599
-2024,municipio,28115,Pozuelo de Alarcón,Pozuelo de Alarcón,4114.0,44507.0,0.09243489788123217
-2024,municipio,28123,Rivas-Vaciamadrid,Rivas-Vaciamadrid,9138.0,55908.0,0.16344709165056878
-2024,municipio,28127,Las Rozas,Las Rozas,5571.0,51722.0,0.10771045203201732
-2024,municipio,28134,San Sebastián de los Reyes,San Sebastián de los Reyes,5665.0,50985.0,0.1111111111111111
-2024,municipio,28148,Torrejón de Ardoz,Torrejón de Ardoz,8923.0,71905.0,0.12409429107850636
-2024,municipio,29067,Málaga,Málaga,40162.0,266743.0,0.15056440094023085
-2024,municipio,29069,Marbella,Marbella,6313.0,59852.0,0.10547684287910178
-2024,municipio,30016,Cartagena,Cartagena,14076.0,98988.0,0.1421990544308401
-2024,municipio,30030,Murcia,Murcia,31488.0,221539.0,0.14213298787121004
-2024,municipio,32054,Ourense,Ourense,9679.0,60643.0,0.15960622000890456
-2024,municipio,33024,Gijón,Gijón,24263.0,142814.0,0.16989230747685802
-2024,municipio,33044,Oviedo,Oviedo,21107.0,123804.0,0.1704872217375852
-2024,municipio,35026,Telde,Telde,7221.0,48478.0,0.14895416477577458
-2024,municipio,36057,Vigo,Vigo,24408.0,152148.0,0.16042274627336542
-2024,municipio,37274,Salamanca,Salamanca,12014.0,82098.0,0.14633730419742258
-2024,municipio,38023,San Cristóbal de la Laguna,San Cristóbal de la Laguna,14961.0,74858.0,0.19985839856795534
-2024,municipio,38038,Santa Cruz de Tenerife,Santa Cruz de Tenerife,18989.0,98377.0,0.19302275938481556
-2024,municipio,39075,Santander,Santander,15900.0,91833.0,0.1731403743752246
-2024,municipio,41038,Dos Hermanas,Dos Hermanas,10367.0,66508.0,0.15587598484392856
-2024,municipio,41091,Sevilla,Sevilla,50949.0,337419.0,0.15099623909738338
-2024,municipio,43123,Reus,Reus,5123.0,54068.0,0.09475105422800917
-2024,municipio,43148,Tarragona,Tarragona,8942.0,69440.0,0.12877304147465438
-2024,municipio,46250,Valencia,Valencia,62709.0,428159.0,0.14646194521194228
-2024,municipio,47186,Valladolid,Valladolid,31175.0,179114.0,0.17405116294650336
-2024,municipio,50297,Zaragoza,Zaragoza,58209.0,400957.0,0.14517516840958009
+año,nivel_territorial,codigo,nombre,municipio,codigo_municipio,declaraciones_cuotas,declaraciones_trabajo,tasa_combinada
+2023,codigo_postal,12001,12001-Centro-Casco Histórico,Castellón de la Plana/Castelló de la Plana,12040,416.0,4018.0,0.10353409656545545
+2023,codigo_postal,12002,12002-Centro-Hospital-Ribalta-Pza. Toros,Castellón de la Plana/Castelló de la Plana,12040,606.0,5564.0,0.10891445003594537
+2023,codigo_postal,12003,12003-Este/Zona Avda. del Mar,Castellón de la Plana/Castelló de la Plana,12040,1668.0,11738.0,0.14210257284034758
+2023,codigo_postal,12004,12004-Norte-Nou Estadi Castalia-Pza. Illes Columbretes,Castellón de la Plana/Castelló de la Plana,12040,2510.0,18382.0,0.13654662169513654
+2023,codigo_postal,12005,12005-Sur-Parque Sensal,Castellón de la Plana/Castelló de la Plana,12040,2436.0,16999.0,0.14330254720865934
+2023,codigo_postal,12006,12006-Sur-Oeste-Universidad,Castellón de la Plana/Castelló de la Plana,12040,3535.0,24665.0,0.1433204946280154
+2023,codigo_postal,12040-resto,Resto,Castellón de la Plana/Castelló de la Plana,12040,305.0,3214.0,0.09489732420659615
+2023,codigo_postal,12100,12100-El Grao,Castellón de la Plana/Castelló de la Plana,12040,1190.0,9517.0,0.1250394031732689
+2023,municipio,12040,Castellón de la Plana/Castelló de la Plana,Castellón de la Plana/Castelló de la Plana,12040,12666.0,94097.0,0.13460577914279945
+2024,codigo_postal,12001,12001-Centro-Casco Histórico,Castellón de la Plana/Castelló de la Plana,12040,401.0,3937.0,0.10185420370840742
+2024,codigo_postal,12002,12002-Centro-Hospital-Ribalta-Pza. Toros,Castellón de la Plana/Castelló de la Plana,12040,639.0,5586.0,0.11439312567132116
+2024,codigo_postal,12003,12003-Este/Zona Avda. del Mar,Castellón de la Plana/Castelló de la Plana,12040,1693.0,11742.0,0.14418327371827627
+2024,codigo_postal,12004,12004-Norte-Nou Estadi Castalia-Pza. Illes Columbretes,Castellón de la Plana/Castelló de la Plana,12040,2481.0,18419.0,0.13469786633367717
+2024,codigo_postal,12005,12005-Sur-Parque Sensal,Castellón de la Plana/Castelló de la Plana,12040,2493.0,17070.0,0.1460456942003515
+2024,codigo_postal,12006,12006-Sur-Oeste-Universidad,Castellón de la Plana/Castelló de la Plana,12040,3601.0,24794.0,0.14523675082681295
+2024,codigo_postal,12040-resto,Resto,Castellón de la Plana/Castelló de la Plana,12040,179.0,1588.0,0.11272040302267003
+2024,codigo_postal,12100,12100-El Grao,Castellón de la Plana/Castelló de la Plana,12040,1200.0,9664.0,0.12417218543046357
+2024,codigo_postal,02001,02001-San Antonio Abad- La Pajarita- Polígono de San Antón- Centro,Albacete,02003,1810.0,8873.0,0.2039896314662459
+2024,codigo_postal,02002,02002-Parque Sur-Huerta de Marzo,Albacete,02003,2436.0,10636.0,0.22903347122978562
+2024,codigo_postal,02003,02003-Franciscanos,Albacete,02003,1525.0,8486.0,0.17970775394767852
+2024,codigo_postal,02003-resto,Resto,Albacete,02003,309.0,2001.0,0.15442278860569716
+2024,codigo_postal,02004,02004-Fátima- Villacerrada,Albacete,02003,1939.0,10586.0,0.18316644624976383
+2024,codigo_postal,02005,02005-Industria- El Pilar- Feria- Ntra. Sra. de Cubas,Albacete,02003,4677.0,19943.0,0.23451837737552023
+2024,codigo_postal,02006,02006-San Pedro -Mortero- Pedro Lamata- Santa Teresa- Sepulcro-Bolera- San Pablo,Albacete,02003,5446.0,23579.0,0.23096823444590525
+2024,codigo_postal,02007,02007-Campollano,Albacete,02003,336.0,925.0,0.36324324324324325
+2024,codigo_postal,02008,02008-La Estrella- La Milagrosa- Hermanos Falcó- Universidad,Albacete,02003,1488.0,5396.0,0.27575982209043737
+2024,codigo_postal,02049,02049-Aguas Nuevas,Albacete,02003,198.0,1101.0,0.17983651226158037
+2024,codigo_postal,03001,03001-Centro,Alicante/Alacant,03014,284.0,2522.0,0.11260904044409199
+2024,codigo_postal,03002,03002-Casco Antiguo,Alicante/Alacant,03014,215.0,2047.0,0.10503175378602833
+2024,codigo_postal,03003,03003-Ensanche,Alicante/Alacant,03014,713.0,6317.0,0.1128700332436283
+2024,codigo_postal,03004,03004-San Antón,Alicante/Alacant,03014,833.0,6142.0,0.13562357538261152
+2024,codigo_postal,03005,03005-Polígono de San Blas,Alicante/Alacant,03014,3685.0,18962.0,0.19433604050205674
+2024,codigo_postal,03006,03006-Florida-Portazgo,Alicante/Alacant,03014,975.0,8293.0,0.1175690341251658
+2024,codigo_postal,03007,03007-Polígono de Babel,Alicante/Alacant,03014,1364.0,10130.0,0.13464955577492596
+2024,codigo_postal,03008,03008-Puerto de Alicante-El Palmeral,Alicante/Alacant,03014,1972.0,10919.0,0.18060261928748053
+2024,codigo_postal,03009,03009-Los Ángeles-Campoamor,Alicante/Alacant,03014,1165.0,8685.0,0.13413932066781808
+2024,codigo_postal,03010,03010-Altozano,Alicante/Alacant,03014,1570.0,10759.0,0.14592434241100474
+2024,codigo_postal,03011,03011-Ciudad Jardín,Alicante/Alacant,03014,346.0,4395.0,0.07872582480091013
+2024,codigo_postal,03012,03012-Carolinas,Alicante/Alacant,03014,996.0,9417.0,0.10576616756928958
+2024,codigo_postal,03013,03013-Repós,Alicante/Alacant,03014,792.0,6773.0,0.11693488852797874
+2024,codigo_postal,03014,03014-Nou Alacant,Alicante/Alacant,03014,228.0,3315.0,0.06877828054298643
+2024,codigo_postal,03014-resto,Resto,Alicante/Alacant,03014,488.0,4492.0,0.10863757791629564
+2024,codigo_postal,03015,03015-Parque de Las Avenidas-Vistahermosa,Alicante/Alacant,03014,1786.0,10039.0,0.17790616595278413
+2024,codigo_postal,03016,03016-La Goteta-La Cantera,Alicante/Alacant,03014,889.0,5713.0,0.15561001225275686
+2024,codigo_postal,03065-resto,Resto,Elche/Elx,03065,354.0,3433.0,0.10311680745703466
+2024,codigo_postal,03112,03112-Villafranqueza,Alicante/Alacant,03014,192.0,1558.0,0.12323491655969192
+2024,codigo_postal,03113,03113-El Rebolledo,Alicante/Alacant,03014,134.0,1023.0,0.13098729227761485
+2024,codigo_postal,03139,03139-El Vincle-Novavallverda-Valverde-Barrio Alto,Elche/Elx,03065,108.0,1009.0,0.10703666997026759
+2024,codigo_postal,03195,03195-L Altet-Els Bassars,Elche/Elx,03065,574.0,4136.0,0.1387814313346228
+2024,codigo_postal,03201,03201-Plá de Sant Josép-Pont Nou,Elche/Elx,03065,1502.0,15380.0,0.0976592977893368
+2024,codigo_postal,03202,03202-Altabix-Ciutat Esportiva,Elche/Elx,03065,1998.0,14673.0,0.13616847270496832
+2024,codigo_postal,03203,03203-Parque industrial,Elche/Elx,03065,1885.0,13971.0,0.1349223391310572
+2024,codigo_postal,03204,03204-Sector 5º-El Asilo-El Canal,Elche/Elx,03065,1204.0,12281.0,0.09803761908639362
+2024,codigo_postal,03205,03205-Altamira-El Toscar,Elche/Elx,03065,1152.0,13647.0,0.0844141569575731
+2024,codigo_postal,03206,03206-Carrús-Pza. Barcelona,Elche/Elx,03065,796.0,12923.0,0.06159560473574247
+2024,codigo_postal,03207,03207-La Galia- Bonavista- Les Cases de Ferrández,Elche/Elx,03065,137.0,1293.0,0.10595514307811292
+2024,codigo_postal,03208,03208-El Travaló,Elche/Elx,03065,256.0,1420.0,0.18028169014084508
+2024,codigo_postal,03292,03292-Las Baias,Elche/Elx,03065,139.0,1467.0,0.09475119291070211
+2024,codigo_postal,03293,03293-Pol.Ind. del Llano San José- Pla Nou- Algorós- El Derramador,Elche/Elx,03065,118.0,1195.0,0.09874476987447699
+2024,codigo_postal,03294,03294-La Foia,Elche/Elx,03065,187.0,1907.0,0.09805977975878342
+2024,codigo_postal,03295,03295-Les Selades-Jubalcoy-Maitino-Perleta,Elche/Elx,03065,238.0,2103.0,0.11317165953399905
+2024,codigo_postal,03296,03296-Matola-Algoda,Elche/Elx,03065,180.0,1934.0,0.09307135470527404
+2024,codigo_postal,03320,03320-Torrellano,Elche/Elx,03065,385.0,3317.0,0.11606873681037082
+2024,codigo_postal,03540,03540-Playa de San Juan,Alicante/Alacant,03014,4075.0,21659.0,0.18814349692968282
+2024,codigo_postal,03699,03699-Moralet,Alicante/Alacant,03014,304.0,2277.0,0.13350900307422048
+2024,codigo_postal,04001,04001-Centro Rambla- Centro Paseo- Plaza de Toros- Catedral,Almería,04013,325.0,2326.0,0.13972484952708514
+2024,codigo_postal,04002,04002-La Chanca- Las Cuevas de S.Joaquín- Urb.Las Pedrizas- Col.del Morato-Almedina,Almería,04013,475.0,5396.0,0.0880281690140845
+2024,codigo_postal,04003,04003-Pza.de la Constitución- Cerro San Cristobal-Barrio de las Cruces- El Santo,Almería,04013,633.0,4590.0,0.13790849673202615
+2024,codigo_postal,04004,04004-Oliveros- Santa Rita,Almería,04013,860.0,5730.0,0.15008726003490402
+2024,codigo_postal,04005,04005-Barrio Alto- Col.Montserrat-Altamira,Almería,04013,1063.0,6683.0,0.15906030225946433
+2024,codigo_postal,04006,04006-Nueva Andalucía- Regiones Devastadas- El Diezmo- La Bolera- Los Molinos,Almería,04013,1602.0,9340.0,0.1715203426124197
+2024,codigo_postal,04007,04007-500 viviendas- El Zapillo- Cortijo Grande- Ciudad Jardín- La Bolera,Almería,04013,3965.0,18218.0,0.21764189263365902
+2024,codigo_postal,04008,04008-La Molineta- Las Trincheras- Los Ángeles- La Fuentecica- Barrio de la Esperanza,Almería,04013,1104.0,9145.0,0.12072170585019136
+2024,codigo_postal,04009,04009-El Puche- La Loma- Las Chocillas- Torre Cárdenas,Almería,04013,3665.0,20099.0,0.18234738046668988
+2024,codigo_postal,04013-resto,Resto,Almería,04013,270.0,2304.0,0.1171875
+2024,codigo_postal,04079-resto,Resto,Roquetas de Mar,04079,122.0,1651.0,0.07389460932768019
+2024,codigo_postal,04120,04120-El Bobar- La Cañada- Costacabana- Loma Cabrera- El Mamí- Venta Gaspar,Almería,04013,700.0,6799.0,0.10295631710545669
+2024,codigo_postal,04130,04130-Alquian,Almería,04013,184.0,2540.0,0.07244094488188976
+2024,codigo_postal,04131,04131-Retamar,Almería,04013,828.0,4909.0,0.16866979018129966
+2024,codigo_postal,04150,04150-Cabo de gata_ Rambla Morales,Almería,04013,50.0,819.0,0.06105006105006105
+2024,codigo_postal,04720,04720-Aguadulce-El Campillo del Moro-Parador de las Hortichuelas,Roquetas de Mar,04079,2975.0,19435.0,0.1530743503987651
+2024,codigo_postal,04740,04740-Las Marinas- Roquetas de Mar,Roquetas de Mar,04079,1843.0,31314.0,0.05885546400970812
+2024,codigo_postal,04741,04741-Cortijos de Marín,Roquetas de Mar,04079,20.0,859.0,0.023282887077997673
+2024,codigo_postal,06001,06001-Centro-Casco Antiguo,Badajoz,06015,409.0,2670.0,0.15318352059925094
+2024,codigo_postal,06002,06002-Centro-Casco Antiguo-Catedral,Badajoz,06015,326.0,2213.0,0.1473113420695888
+2024,codigo_postal,06003,06003-Pardaleras,Badajoz,06015,557.0,3362.0,0.16567519333729921
+2024,codigo_postal,06004,06004-Conquistadores-Pza Santa Marta,Badajoz,06015,467.0,3490.0,0.13381088825214899
+2024,codigo_postal,06005,06005-Santa Marina,Badajoz,06015,444.0,3128.0,0.14194373401534527
+2024,codigo_postal,06006,06006-Urbanización Guadiana- Las Moreras-Universidad,Badajoz,06015,1574.0,7752.0,0.20304437564499483
+2024,codigo_postal,06007,06007-Santa Engracia-El Gurugú-Los Colorines-Cerro la Muela-San Fernando,Badajoz,06015,589.0,5147.0,0.11443559354964057
+2024,codigo_postal,06008,06008-San Roque-Ronda Norte,Badajoz,06015,1445.0,9110.0,0.15861690450054886
+2024,codigo_postal,06009,06009-Suerte de Saavedra-El Mirador del Cerro Gordo-Tres Arroyos,Badajoz,06015,798.0,5873.0,0.13587604290822408
+2024,codigo_postal,06010,06010-La Vaguadas-Los Cuarteles-Ciudad Jardín y otros,Badajoz,06015,2417.0,12924.0,0.18701640359021976
+2024,codigo_postal,06011,06011-La Paz-Valdepasillas-La Granadilla y Otros,Badajoz,06015,2385.0,12689.0,0.1879580739222949
+2024,codigo_postal,06015-resto,Resto,Badajoz,06015,311.0,2576.0,0.12072981366459627
+2024,codigo_postal,06180,06180-Gévora,Badajoz,06015,138.0,1158.0,0.11917098445595854
+2024,codigo_postal,06195,06195-Sagrajas,Badajoz,06015,109.0,1080.0,0.10092592592592593
+2024,codigo_postal,07001,07001-Monti-Sion,Palma de Mallorca,07040,272.0,2443.0,0.11133851821530905
+2024,codigo_postal,07002,07002-Centro-Mercat,Palma de Mallorca,07040,463.0,3160.0,0.14651898734177216
+2024,codigo_postal,07003,07003-Centro-Sant Jaume,Palma de Mallorca,07040,1199.0,8081.0,0.14837272614775399
+2024,codigo_postal,07004,07004-Son Oliva,Palma de Mallorca,07040,3069.0,18144.0,0.1691468253968254
+2024,codigo_postal,07005,07005-Pere Garau,Palma de Mallorca,07040,1600.0,12637.0,0.12661232887552426
+2024,codigo_postal,07006,07006-Es Portixol,Palma de Mallorca,07040,1975.0,14136.0,0.13971420486700623
+2024,codigo_postal,07007,07007-Coll D En Rabassa,Palma de Mallorca,07040,2180.0,17113.0,0.12738853503184713
+2024,codigo_postal,07008,07008-Son Canals,Palma de Mallorca,07040,3109.0,24013.0,0.12947153625119726
+2024,codigo_postal,07009,07009-Son Cladera,Palma de Mallorca,07040,1150.0,7906.0,0.14545914495320011
+2024,codigo_postal,07010,07010-Cas Capiscol,Palma de Mallorca,07040,3202.0,19327.0,0.1656749624877115
+2024,codigo_postal,07011,07011-El Fortí-Son Ximelis,Palma de Mallorca,07040,2649.0,18971.0,0.13963417848294765
+2024,codigo_postal,07012,07012-San Jaume,Palma de Mallorca,07040,312.0,2869.0,0.10874869292436389
+2024,codigo_postal,07013,07013-Son Rapinya,Palma de Mallorca,07040,2895.0,17775.0,0.16286919831223629
+2024,codigo_postal,07014,07014-Son Dureta,Palma de Mallorca,07040,1671.0,11554.0,0.1446252380128094
+2024,codigo_postal,07015,07015-Cala Major-El Terreno,Palma de Mallorca,07040,1047.0,9579.0,0.10930159724397119
+2024,codigo_postal,07040-resto,Resto,Palma de Mallorca,07040,1103.0,9876.0,0.1116848926690968
+2024,codigo_postal,07120,07120-Son Sardina,Palma de Mallorca,07040,308.0,2066.0,0.14908034849951599
+2024,codigo_postal,07198,07198-Son Ferriol,Palma de Mallorca,07040,854.0,5483.0,0.1557541491884005
+2024,codigo_postal,07199,07199-Llevant,Palma de Mallorca,07040,454.0,2755.0,0.1647912885662432
+2024,codigo_postal,07600,07600-El Arenal,Palma de Mallorca,07040,540.0,5148.0,0.1048951048951049
+2024,codigo_postal,07610,07610-Can Pastilla,Palma de Mallorca,07040,675.0,4961.0,0.1360612779681516
+2024,codigo_postal,08001,08001-Ciutat Vella-El Raval,Barcelona,08019,1032.0,18909.0,0.054577185467237825
+2024,codigo_postal,08002,08002-Barrio Gótico,Barcelona,08019,398.0,7729.0,0.05149437184629318
+2024,codigo_postal,08003,08003-Barceloneta y Sant Pere,Barcelona,08019,1108.0,15860.0,0.06986128625472887
+2024,codigo_postal,08004,08004-Pueblo Seco,Barcelona,08019,2154.0,24586.0,0.08761083543480029
+2024,codigo_postal,08005,08005-El Poblenou,Barcelona,08019,2370.0,22750.0,0.10417582417582417
+2024,codigo_postal,08006,08006-Sant Gervasi,Barcelona,08019,1524.0,17723.0,0.08598995655363087
+2024,codigo_postal,08007,08007-Passeig de Gràcia-Rambla de Catalunya,Barcelona,08019,212.0,2785.0,0.07612208258527828
+2024,codigo_postal,08008,08008-Diagonal-Provença,Barcelona,08019,293.0,3646.0,0.08036204059243006
+2024,codigo_postal,08009,08009-Dreta de L Eixample,Barcelona,08019,505.0,6575.0,0.07680608365019011
+2024,codigo_postal,08010,08010-Tetúan-Urquinaona,Barcelona,08019,383.0,5083.0,0.07534920322644108
+2024,codigo_postal,08011,08011-Urgel-Sant Antoni,Barcelona,08019,1168.0,12536.0,0.09317166560306318
+2024,codigo_postal,08012,08012-Vila de Gracia,Barcelona,08019,1687.0,18645.0,0.09048002145347278
+2024,codigo_postal,08013,08013-Glories Catalanes,Barcelona,08019,3088.0,33370.0,0.09253820797123165
+2024,codigo_postal,08014,08014-Hostafrancs-Sants,Barcelona,08019,4122.0,37294.0,0.1105271625462541
+2024,codigo_postal,08015,08015-Sant Antoni,Barcelona,08019,3495.0,34092.0,0.10251671946497712
+2024,codigo_postal,08015-resto,Resto,Badalona,08015,270.0,3037.0,0.08890352321369772
+2024,codigo_postal,08016,08016-La Prosperitat-Porta,Barcelona,08019,3405.0,29649.0,0.11484367095011636
+2024,codigo_postal,08017,08017-Vallvidrera-Tibidabo i Les Planes,Barcelona,08019,1091.0,16573.0,0.0658299643999276
+2024,codigo_postal,08018,08018-Sant Martí,Barcelona,08019,2755.0,23654.0,0.11647078718187198
+2024,codigo_postal,08019,08019-Diagonal Mar i El Front Maritim Del Poblenou,Barcelona,08019,2011.0,18257.0,0.11014953168647643
+2024,codigo_postal,08019-resto,Resto,Barcelona,08019,2715.0,29054.0,0.09344668548220555
+2024,codigo_postal,08020,08020-La Verneda i La Pau,Barcelona,08019,3836.0,33019.0,0.1161755352978588
+2024,codigo_postal,08021,08021-Muntaner,Barcelona,08019,963.0,14038.0,0.06859951560051289
+2024,codigo_postal,08022,08022-Sant Gervasi-La Bonanova,Barcelona,08019,1158.0,15376.0,0.07531217481789802
+2024,codigo_postal,08023,08023-Vallcarca i Los Penitentes,Barcelona,08019,1876.0,20001.0,0.09379531023448827
+2024,codigo_postal,08024,08024-Gracia-La Salud,Barcelona,08019,3165.0,32274.0,0.09806655512176984
+2024,codigo_postal,08025,08025-Sagrada Familia,Barcelona,08019,3692.0,38019.0,0.0971093400668087
+2024,codigo_postal,08026,08026-El Clot,Barcelona,08019,2235.0,22931.0,0.0974663119794165
+2024,codigo_postal,08027,08027-La Sagrera,Barcelona,08019,4423.0,37380.0,0.11832530765115035
+2024,codigo_postal,08028,08028-Les Corts,Barcelona,08019,4507.0,42997.0,0.10482126659999536
+2024,codigo_postal,08029,08029-L Nou Esquerra de L Eixample,Barcelona,08019,3058.0,30500.0,0.10026229508196721
+2024,codigo_postal,08030,08030-Sant Andreu-Bon Pastor,Barcelona,08019,5419.0,40786.0,0.13286421811405874
+2024,codigo_postal,08031,08031-Vilapicina i La Torre Llobeta,Barcelona,08019,2726.0,24270.0,0.1123197362999588
+2024,codigo_postal,08032,08032-El Carmelo-El Guinardó,Barcelona,08019,3397.0,30623.0,0.11092969336773013
+2024,codigo_postal,08033,08033-Vallbona-Ciutat Meridiana-Torre Baro-Canyelles,Barcelona,08019,1196.0,12775.0,0.09362035225048923
+2024,codigo_postal,08034,08034-Pedralbes-Sarriá,Barcelona,08019,1022.0,14372.0,0.07111049262454773
+2024,codigo_postal,08035,08035-Sant Genís Dels Agudells-Vall D Hebrón-Horta,Barcelona,08019,2029.0,16325.0,0.12428790199081163
+2024,codigo_postal,08036,08036-L Antiga Esquerra de L Eixample,Barcelona,08019,1269.0,12807.0,0.09908643710470837
+2024,codigo_postal,08037,08037-Verdaguer-L Eixample,Barcelona,08019,738.0,9380.0,0.07867803837953091
+2024,codigo_postal,08038,08038-Sants- Montjuic-La Marina de Port,Barcelona,08019,2125.0,16046.0,0.13243175869375545
+2024,codigo_postal,08041,08041-Guinardó i Hospital de Sant Pau,Barcelona,08019,2275.0,20753.0,0.1096227051510625
+2024,codigo_postal,08042,08042-La Guineueta-Verdún,Barcelona,08019,2980.0,25068.0,0.11887665549704803
+2024,codigo_postal,08101-resto,Resto,Hospitalet de Llobregat,08101,325.0,4431.0,0.0733468742947416
+2024,codigo_postal,08121-resto,Resto,Mataró,08121,152.0,1392.0,0.10919540229885058
+2024,codigo_postal,08172,08172-Sant Cugat Nucleo,Sant Cugat del Vallès,08205,1199.0,14484.0,0.0827809997238332
+2024,codigo_postal,08173,08173-Golf-Eixemple-Colomer,Sant Cugat del Vallès,08205,1297.0,13552.0,0.09570543093270366
+2024,codigo_postal,08174,08174-Can Barata,Sant Cugat del Vallès,08205,507.0,3974.0,0.1275792652239557
+2024,codigo_postal,08187-resto,Resto,Sabadell,08187,266.0,2919.0,0.09112709832134293
+2024,codigo_postal,08195,08195-Mirasol,Sant Cugat del Vallès,08205,833.0,7771.0,0.10719341140136404
+2024,codigo_postal,08197,08197-Valldoreix,Sant Cugat del Vallès,08205,286.0,3904.0,0.07325819672131148
+2024,codigo_postal,08198,08198-La Floresta,Sant Cugat del Vallès,08205,189.0,2305.0,0.08199566160520608
+2024,codigo_postal,08201,08201-Centre,Sabadell,08187,942.0,10124.0,0.0930462267878309
+2024,codigo_postal,08202,08202-Torre-Romeu-El Poblenou,Sabadell,08187,1176.0,12495.0,0.09411764705882353
+2024,codigo_postal,08203,08203-Montserrat Roig-María Mercé Marçal-Montevideo,Sabadell,08187,1256.0,13402.0,0.0937173556185644
+2024,codigo_postal,08204,08204-Margarida Xirgu-Consol Oromir-Triana-Sant Pius X,Sabadell,08187,977.0,12995.0,0.07518276260100039
+2024,codigo_postal,08205,08205-Gracia-Aeropuerto,Sabadell,08187,816.0,8344.0,0.0977948226270374
+2024,codigo_postal,08205-resto,Resto,Sant Cugat del Vallès,08205,235.0,2502.0,0.09392486011191047
+2024,codigo_postal,08206,08206-Parque Odessa-Parque Catalunya,Sabadell,08187,2290.0,21786.0,0.10511337556228771
+2024,codigo_postal,08207,08207-Matadepera,Sabadell,08187,1327.0,15441.0,0.08594002979081666
+2024,codigo_postal,08208,08208-Creu Alta-Can Puig Gener,Sabadell,08187,1114.0,12716.0,0.08760616546083674
+2024,codigo_postal,08221,08221-El Centre,Terrassa,08279,1116.0,11130.0,0.10026954177897573
+2024,codigo_postal,08222,08222-Valparadis,Terrassa,08279,1439.0,15187.0,0.09475209060380589
+2024,codigo_postal,08223,08223-Segle X,Terrassa,08279,1162.0,12464.0,0.09322849807445444
+2024,codigo_postal,08224,08224-La Cogallura-Vista Alegre,Terrassa,08279,1920.0,21380.0,0.08980355472404115
+2024,codigo_postal,08225,08225-Placita Del Bon Aire-Can Roca-Poble Nou,Terrassa,08279,2289.0,23180.0,0.09874892148403797
+2024,codigo_postal,08226,08226-Can Tussel,Terrassa,08279,1082.0,12566.0,0.08610536367977081
+2024,codigo_postal,08227,08227-Can Montlior-Els Bellots,Terrassa,08279,1415.0,13191.0,0.10727010840724736
+2024,codigo_postal,08228,08228-P.I. Can Perellada-Perellada,Terrassa,08279,457.0,4468.0,0.10228290062667861
+2024,codigo_postal,08245-resto,Resto,Santa Coloma de Gramenet,08245,130.0,1673.0,0.07770472205618649
+2024,codigo_postal,08279-resto,Resto,Terrassa,08279,329.0,2950.0,0.11152542372881356
+2024,codigo_postal,08301,08301- Centre,Mataró,08121,1183.0,11506.0,0.10281592212758561
+2024,codigo_postal,08302,08302- Pla d´en Boet-Eixample,Mataró,08121,1292.0,13510.0,0.09563286454478165
+2024,codigo_postal,08303,08303- Cerdanyola-Peramás,Mataró,08121,1359.0,17163.0,0.07918196119559517
+2024,codigo_postal,08304,08304- Rocafonda-Vista Alegre-Els Molins,Mataró,08121,1423.0,17488.0,0.08137008234217749
+2024,codigo_postal,08901,08901-Centre-Sant Josép,Hospitalet de Llobregat,08101,3096.0,22901.0,0.13519060303043534
+2024,codigo_postal,08902,08902-Santa Eulalia-El Gornal,Hospitalet de Llobregat,08101,3646.0,25168.0,0.14486649713922442
+2024,codigo_postal,08903,08903-La Torrassa,Hospitalet de Llobregat,08101,906.0,9741.0,0.09300893132121958
+2024,codigo_postal,08904,08904-Collblanc,Hospitalet de Llobregat,08101,985.0,11516.0,0.08553317124001389
+2024,codigo_postal,08905,08905-La Florida-Les Planes,Hospitalet de Llobregat,08101,1486.0,17448.0,0.08516735442457589
+2024,codigo_postal,08906,08906-Pubilla Cases-Can Serra-San Feliú,Hospitalet de Llobregat,08101,2143.0,20151.0,0.10634707954940202
+2024,codigo_postal,08907,08907-Bellvitge-Centre,Hospitalet de Llobregat,08101,1894.0,13525.0,0.1400369685767098
+2024,codigo_postal,08908,08908-Bellvitge-Gran Vía Sud,Hospitalet de Llobregat,08101,224.0,1912.0,0.11715481171548117
+2024,codigo_postal,08911,08911-Casagemes,Badalona,08015,1593.0,12931.0,0.12319232851287604
+2024,codigo_postal,08912,08912-Badalona,Badalona,08015,2343.0,18238.0,0.1284680337756333
+2024,codigo_postal,08913,08913-La Salut,Badalona,08015,1269.0,13266.0,0.09565807327001356
+2024,codigo_postal,08914,08914-Centro,Badalona,08015,1328.0,14038.0,0.0946003704231372
+2024,codigo_postal,08915,08915-Morera,Badalona,08015,1935.0,13702.0,0.14122025981608524
+2024,codigo_postal,08916,08916-Mas Ram,Badalona,08015,153.0,1467.0,0.10429447852760736
+2024,codigo_postal,08917,08917-Montigala,Badalona,08015,3009.0,22023.0,0.1366298869363847
+2024,codigo_postal,08918,08918-Sant Roc,Badalona,08015,837.0,9233.0,0.0906530921693924
+2024,codigo_postal,08921,08921-El Centre,Santa Coloma de Gramenet,08245,1965.0,16027.0,0.1226056030448618
+2024,codigo_postal,08922,08922-El Riu-El Fondo,Santa Coloma de Gramenet,08245,1625.0,14713.0,0.11044654387276558
+2024,codigo_postal,08923,08923-El Raval,Santa Coloma de Gramenet,08245,1146.0,12685.0,0.0903429247142294
+2024,codigo_postal,08924,08924-Singuerlín,Santa Coloma de Gramenet,08245,1303.0,8967.0,0.14531058324969331
+2024,codigo_postal,09001,09001-Universidad Campus San Amaro,Burgos,09059,4455.0,19969.0,0.22309579848765587
+2024,codigo_postal,09002,09002-Museo de La Evolución Humana-Carretera Madrid-Irun,Burgos,09059,1525.0,8689.0,0.17550926458740937
+2024,codigo_postal,09003,09003-Catedral de Burgos,Burgos,09059,2301.0,10414.0,0.22095256385634723
+2024,codigo_postal,09004,09004-Plaza de La Libertad-Av. Arlanzón,Burgos,09059,976.0,6845.0,0.14258582907231557
+2024,codigo_postal,09005,09005-Plaza de España-Plaza Francisco Sarmiento,Burgos,09059,1410.0,8399.0,0.16787712822955114
+2024,codigo_postal,09006,09006-Villatoro-Cementerio San José,Burgos,09059,5044.0,21309.0,0.23670749448589798
+2024,codigo_postal,09007,09007-San Cristóbal-Gamonal,Burgos,09059,7622.0,32699.0,0.2330958133276247
+2024,codigo_postal,09059-resto,Resto,Burgos,09059,390.0,1933.0,0.20175892395240558
+2024,codigo_postal,11001,11001-Pza. de las Flores- Torre Tavira. Cámara Oscura-Calle Ancha- Pza. del Palillero,Cádiz,11012,266.0,1638.0,0.1623931623931624
+2024,codigo_postal,11002,11002-Paseo Fernando Quiñones-Playa de la Caleta-Monumento Simón Bolivar-Plazuela de Jesús Nazareno,Cádiz,11012,699.0,4568.0,0.15302101576182137
+2024,codigo_postal,11003,11003-Parque Genovés- Baluarte de La Candelaria- Jardines Clara Campoamor-Pza. de la Oca- Oratorio San Felipe Neri,Cádiz,11012,439.0,2593.0,0.16930196683378326
+2024,codigo_postal,11004,11004-Muelle Reina Sofía- Museo de Cádiz- Oratorio de la Santa Cueva,Cádiz,11012,354.0,2157.0,0.16411682892906815
+2024,codigo_postal,11004-resto,Resto,Algeciras,11004,596.0,2366.0,0.2519019442096365
+2024,codigo_postal,11005,11005-Pza. Candelaria- Catedral- Mercado Central-El Pópulo,Cádiz,11012,321.0,2210.0,0.14524886877828055
+2024,codigo_postal,11006,11006-Muelle Alfonso XIII-Monumento a la Constitución de 1812,Cádiz,11012,292.0,1889.0,0.15457914240338805
+2024,codigo_postal,11007,11007-Dique Seco- Punta de San Felipe- Estaciones,Cádiz,11012,867.0,5188.0,0.16711642251349268
+2024,codigo_postal,11008,11008-Jardines de Varela Sur- Pza. del Árbol- Pza. Lisboa,Cádiz,11012,1137.0,6217.0,0.1828856361589191
+2024,codigo_postal,11009,11009-Playa de la Victoria- Hospital Universitario Puerta el Mar- Pza. San José,Cádiz,11012,930.0,5001.0,0.1859628074385123
+2024,codigo_postal,11010,11010-Pº Marítimo-Estadio Nuevo Mirandilla,Cádiz,11012,1005.0,5332.0,0.18848462115528883
+2024,codigo_postal,11011,11011-Barrio de Puntales- La Cortadura,Cádiz,11012,1055.0,6158.0,0.17132185774602143
+2024,codigo_postal,11012,11012-Pº Maritimo de la Bahía- Biblioteca Municipal de Cádiz Adolfo Suarez,Cádiz,11012,1511.0,9071.0,0.16657479880939258
+2024,codigo_postal,11012-resto,Resto,Cádiz,11012,209.0,1429.0,0.1462561231630511
+2024,codigo_postal,11020-resto,Resto,Jerez de la Frontera,11020,294.0,2666.0,0.11027756939234809
+2024,codigo_postal,11201,11201-Puerto de Algeciras- Pza. Alta,Algeciras,11004,691.0,4012.0,0.1722333000997009
+2024,codigo_postal,11202,11202-Parque María Cristina- Pza. Omeyas- Pza. Constitución,Algeciras,11004,744.0,3970.0,0.18740554156171285
+2024,codigo_postal,11203,11203-Urb. El Pajarete-Pza. España,Algeciras,11004,1118.0,5989.0,0.18667557188178327
+2024,codigo_postal,11204,11204-Urb. Los Cármenes de San Bernabé- Urb. Averroes-Recinto ferial,Algeciras,11004,2292.0,9815.0,0.23352012226184413
+2024,codigo_postal,11205,11205-Urb. Bahía Azul- Urb. Agualuna sn-La Menacha,Algeciras,11004,1995.0,9016.0,0.22127329192546583
+2024,codigo_postal,11206,11206-Rio de la Miel,Algeciras,11004,852.0,4850.0,0.1756701030927835
+2024,codigo_postal,11207,11207-Nuevo San García- Urb. Torre Almirante-Urb. Villa Rosa- Vista Azul,Algeciras,11004,2564.0,10863.0,0.23603056245972567
+2024,codigo_postal,11400,11400-Las Pachecas-El Mojo-Los Isletes,Jerez de la Frontera,11020,108.0,1134.0,0.09523809523809523
+2024,codigo_postal,11401,11401-Sur,Jerez de la Frontera,11020,594.0,5837.0,0.10176460510536234
+2024,codigo_postal,11402,11402-Centro,Jerez de la Frontera,11020,429.0,3420.0,0.12543859649122807
+2024,codigo_postal,11403,11403-Centro-Catedral San Salvador-Alcázar,Jerez de la Frontera,11020,315.0,2689.0,0.11714391967274079
+2024,codigo_postal,11404,11404-Hospital de Jerez,Jerez de la Frontera,11020,498.0,5264.0,0.0946048632218845
+2024,codigo_postal,11405,11405-Norte-Noreste-Granja,Jerez de la Frontera,11020,3294.0,21326.0,0.15445934539998124
+2024,codigo_postal,11406,11406-Este-Delicias,Jerez de la Frontera,11020,2347.0,16652.0,0.1409440307470574
+2024,codigo_postal,11407,11407-Centro,Jerez de la Frontera,11020,1869.0,12004.0,0.15569810063312228
+2024,codigo_postal,11408,11408-Oeste-Centro,Jerez de la Frontera,11020,1684.0,14249.0,0.11818373219173275
+2024,codigo_postal,11570,11570-Garrapilos,Jerez de la Frontera,11020,151.0,1871.0,0.08070550507749866
+2024,codigo_postal,11591,11591-Guadalcacín,Jerez de la Frontera,11020,186.0,1890.0,0.09841269841269841
+2024,codigo_postal,11592,11592-Pedanías de Guadalcacín - Nueva Jarilla,Jerez de la Frontera,11020,63.0,834.0,0.07553956834532374
+2024,codigo_postal,11593,11593-Cuartillos_Estella del Marqués,Jerez de la Frontera,11020,79.0,959.0,0.08237747653806048
+2024,codigo_postal,11594,11594-Pedanías de San Isidro - El Torno,Jerez de la Frontera,11020,54.0,838.0,0.06443914081145585
+2024,codigo_postal,14001,14001-Ollerías-Sta Marina-San Lorenzo,Córdoba,14021,1387.0,8794.0,0.15772117352740506
+2024,codigo_postal,14002,14002-San Pedro-Santiago-La Magdalena,Córdoba,14021,997.0,5576.0,0.17880200860832138
+2024,codigo_postal,14003,14003-Catedral-San Francisco,Córdoba,14021,301.0,2364.0,0.12732656514382404
+2024,codigo_postal,14004,14004-San Basilio-Parque Cruz Conde-Alameda Del Obispo,Córdoba,14021,2191.0,11694.0,0.18736103984949548
+2024,codigo_postal,14005,14005-Miralbaida-Palmeras,Córdoba,14021,4731.0,22558.0,0.20972603954251262
+2024,codigo_postal,14006,14006-Valdeolleros-Huerta La Reina,Córdoba,14021,2012.0,11506.0,0.17486528767599513
+2024,codigo_postal,14007,14007-Levante,Córdoba,14021,1552.0,10235.0,0.15163654127992185
+2024,codigo_postal,14008,14008-Centro-Avenida de América,Córdoba,14021,282.0,2150.0,0.13116279069767442
+2024,codigo_postal,14009,14009-Fray Albino,Córdoba,14021,885.0,5943.0,0.14891468955073195
+2024,codigo_postal,14010,14010-Fuensanta-El Arcángel,Córdoba,14021,1841.0,12887.0,0.14285714285714285
+2024,codigo_postal,14011,14011-El Tablero,Córdoba,14021,3458.0,16872.0,0.20495495495495494
+2024,codigo_postal,14012,14012-El Brillante-Quitapesares,Córdoba,14021,1803.0,10239.0,0.1760914151772634
+2024,codigo_postal,14013,14013-Sector Sur-Polígono Del Guadalquivir,Córdoba,14021,1112.0,8645.0,0.12862926547137074
+2024,codigo_postal,14014,14014-Fátima-Parque Fidiana-Cañero,Córdoba,14021,2396.0,15283.0,0.15677550219197803
+2024,codigo_postal,14021-resto,Resto,Córdoba,14021,373.0,2420.0,0.1541322314049587
+2024,codigo_postal,14029,14029-Las Jaras-Las Ermitas y otros,Córdoba,14021,318.0,1754.0,0.18129988597491448
+2024,codigo_postal,14193,14193-Cortijo El Rubio_El Higuerón,Córdoba,14021,93.0,857.0,0.10851808634772463
+2024,codigo_postal,14610,14610-Alcolea,Córdoba,14021,334.0,2719.0,0.12283927914674513
+2024,codigo_postal,14710,14710-Extrarradio (Villarrubia),Córdoba,14021,263.0,2282.0,0.11524978089395267
+2024,codigo_postal,14711,14711-Encinarejo de Córdoba (Núcleo),Córdoba,14021,226.0,1479.0,0.15280594996619337
+2024,codigo_postal,15001,15001-Ciudad Vieja-Centro,Coruña A,15030,642.0,4743.0,0.13535736875395318
+2024,codigo_postal,15002,15002-Monte Alot-Zalaeta-Atocha,Coruña A,15030,2282.0,15383.0,0.14834557628550998
+2024,codigo_postal,15003,15003-Ensanche,Coruña A,15030,490.0,4175.0,0.11736526946107785
+2024,codigo_postal,15004,15004-Juan Flórez-San Pablo,Coruña A,15030,991.0,8197.0,0.12089788947175796
+2024,codigo_postal,15005,15005-Falperra-Santa Lucía-Paseo de Los Puentes-Sta Margarita,Coruña A,15030,934.0,7272.0,0.12843784378437845
+2024,codigo_postal,15006,15006-Los Castros-Castrillón,Coruña A,15030,1609.0,11068.0,0.14537405131911818
+2024,codigo_postal,15007,15007-Os Mallos,Coruña A,15030,1825.0,13789.0,0.1323518746827181
+2024,codigo_postal,15008,15008-Sagrada Familia-Vioño,Coruña A,15030,2148.0,14066.0,0.1527086591781601
+2024,codigo_postal,15009,15009-Los Castros-Castrillón,Coruña A,15030,2996.0,18286.0,0.16384118998140654
+2024,codigo_postal,15010,15010-Agrán Del Orzán-Ventorrillo,Coruña A,15030,1517.0,13389.0,0.11330196429905146
+2024,codigo_postal,15011,15011-Riazor-Los Rosales,Coruña A,15030,2506.0,16820.0,0.14898929845422115
+2024,codigo_postal,15030-resto,Resto,Coruña A,15030,1037.0,8542.0,0.12140014048232264
+2024,codigo_postal,15078-resto,Resto,Santiago de Compostela,15078,655.0,4257.0,0.1538642236316655
+2024,codigo_postal,15190,15190-Mesoiro,Coruña A,15030,1028.0,4920.0,0.20894308943089432
+2024,codigo_postal,15701,15701-Ensanche sur - Centro moderno,Santiago de Compostela,15078,629.0,4568.0,0.1376970227670753
+2024,codigo_postal,15702,15702-Ensanche Norte - San Pedro de Mezonzo,Santiago de Compostela,15078,1430.0,8088.0,0.1768051434223541
+2024,codigo_postal,15703,15703-Casco histórico - Belvís,Santiago de Compostela,15078,979.0,6164.0,0.15882543802725502
+2024,codigo_postal,15704,15704-Casco Histórico Centro monumental,Santiago de Compostela,15078,596.0,4025.0,0.1480745341614907
+2024,codigo_postal,15705,15705-Santa Marta Campus Sur,Santiago de Compostela,15078,1062.0,6326.0,0.16787859626936452
+2024,codigo_postal,15706,15706-Fontiñas / San Lázaro,Santiago de Compostela,15078,1767.0,8600.0,0.20546511627906977
+2024,codigo_postal,15707,15707-Sur - Sureste,Santiago de Compostela,15078,1110.0,5953.0,0.18646060809675793
+2024,codigo_postal,15884,15884-Parroquia de Marrozos - Rural sur,Santiago de Compostela,15078,108.0,914.0,0.11816192560175055
+2024,codigo_postal,15892,15892-Parroquia de Nemenzo - Rural noroeste,Santiago de Compostela,15078,161.0,910.0,0.17692307692307693
+2024,codigo_postal,15893,15893-Parroquia de O Eixo - Rural sureste,Santiago de Compostela,15078,145.0,1014.0,0.14299802761341224
+2024,codigo_postal,15896,15896-Vista Alegre - Busto,Santiago de Compostela,15078,243.0,1216.0,0.19983552631578946
+2024,codigo_postal,15897,15897-Parroquia de Grixoa - Rural norte,Santiago de Compostela,15078,196.0,1229.0,0.1594792514239219
+2024,codigo_postal,15898,15898-Parroquias de Fecha - Marantes,Santiago de Compostela,15078,327.0,2168.0,0.15083025830258304
+2024,codigo_postal,17001,17001-El Call- Barri Bell,Girona,17079,458.0,4039.0,0.11339440455558307
+2024,codigo_postal,17002,17002-Eixample,Girona,17079,585.0,5810.0,0.10068846815834767
+2024,codigo_postal,17003,17003-Midgia- Montivila-La Creu de Palau,Girona,17079,1794.0,14172.0,0.12658763759525826
+2024,codigo_postal,17004,17004-Carme- Caputxins- La Font de la Pólvora,Girona,17079,373.0,4098.0,0.09102000976085896
+2024,codigo_postal,17005,17005-Sant Narcís,Girona,17079,816.0,9015.0,0.09051580698835275
+2024,codigo_postal,17006,17006-Hortas de Santa Eugenia- Can Gibert,Girona,17079,539.0,6967.0,0.07736471939141668
+2024,codigo_postal,17007,17007-Parque de la Devesa- Domeny- Germans Sabat,Girona,17079,986.0,9034.0,0.109143236661501
+2024,codigo_postal,17079-resto,Resto,Girona,17079,150.0,2151.0,0.0697350069735007
+2024,codigo_postal,18001,18001-Centro,Granada,18087,381.0,2722.0,0.1399706098457017
+2024,codigo_postal,18002,18002-Centro,Granada,18087,871.0,5943.0,0.14655897694766953
+2024,codigo_postal,18003,18003-Ronda,Granada,18087,1002.0,6032.0,0.16611405835543766
+2024,codigo_postal,18004,18004-Ronda-Arabial,Granada,18087,1107.0,7284.0,0.15197693574958815
+2024,codigo_postal,18005,18005-San Antón,Granada,18087,769.0,5483.0,0.14025168703264637
+2024,codigo_postal,18006,18006-Figares-Ciudad Jardín,Granada,18087,1764.0,10472.0,0.16844919786096257
+2024,codigo_postal,18007,18007-Zaidín-Vergeles,Granada,18087,1264.0,9423.0,0.13413987052955534
+2024,codigo_postal,18008,18008-Cervantes-Palacio de Deportes-Bola de Oro-Carretera Sierra,Granada,18087,2929.0,16835.0,0.17398277398277398
+2024,codigo_postal,18009,18009-Realejo,Granada,18087,547.0,4044.0,0.13526211671612265
+2024,codigo_postal,18010,18010-Albaicín-Sacromonte,Granada,18087,607.0,4065.0,0.14932349323493235
+2024,codigo_postal,18011,18011-Norte-Beiro,Granada,18087,669.0,6196.0,0.1079728857327308
+2024,codigo_postal,18012,18012-Plaza de Toros-Doctores San Lázaro,Granada,18087,885.0,4794.0,0.1846057571964956
+2024,codigo_postal,18013,18013-Polígono de Almanjáyar-Joaquina Eguaras Sur,Granada,18087,1306.0,7513.0,0.17383202449088248
+2024,codigo_postal,18014,18014-Barrio de Los Periodistas,Granada,18087,3090.0,14058.0,0.21980367050789587
+2024,codigo_postal,18015,18015-La Chana,Granada,18087,1446.0,8582.0,0.1684921929620135
+2024,codigo_postal,18087-resto,Resto,Granada,18087,605.0,3693.0,0.16382344976983482
+2024,codigo_postal,21001,21001-Centro- Pescadería,Huelva,21041,1078.0,5752.0,0.18741307371349095
+2024,codigo_postal,21002,21002-La Orden- Las Colonias- Santa Lucía- Navidad- El molino de la Vega- Zafra,Huelva,21041,2026.0,12992.0,0.15594211822660098
+2024,codigo_postal,21003,21003-Casa Colón- Polvorín,Huelva,21041,1090.0,6600.0,0.16515151515151516
+2024,codigo_postal,21004,21004-San Sebastián- Guadalupe- Adoratrices,Huelva,21041,1370.0,7869.0,0.174100902274749
+2024,codigo_postal,21005,21005-Parque Moret- El Conquero,Huelva,21041,1858.0,13988.0,0.1328281384043466
+2024,codigo_postal,21006,21006-Isla Chica,Huelva,21041,1377.0,9522.0,0.1446124763705104
+2024,codigo_postal,21007,21007-Los Rosales- El Higueral,Huelva,21041,2184.0,13016.0,0.16779348494161034
+2024,codigo_postal,21041-resto,Resto,Huelva,21041,175.0,1472.0,0.11888586956521739
+2024,codigo_postal,23001,23001-San Ildefonso-San Félix-Centro,Jaén,23050,739.0,4399.0,0.16799272561945897
+2024,codigo_postal,23002,23002-El Almendral-La Merced-La Alacantarilla-Valparaiso-La Glorieta,Jaén,23050,1049.0,6371.0,0.16465233087427406
+2024,codigo_postal,23003,23003-La Salobreja-Puente Jontoya,Jaén,23050,934.0,4491.0,0.20797149855266087
+2024,codigo_postal,23004,23004-La Magdalena-Carrretera de Circunvalación,Jaén,23050,712.0,4742.0,0.15014761703922397
+2024,codigo_postal,23005,23005-Barrio Peñamefecit-Hospital-Santa Isabel,Jaén,23050,1110.0,5111.0,0.21717863431813736
+2024,codigo_postal,23006,23006-Las Fuentezuelas-Urbaniz. Virgen Blanca- Urbaniz. Valdeastillas,Jaén,23050,2120.0,10580.0,0.2003780718336484
+2024,codigo_postal,23007,23007-Paseo de la Estación-San Bartolomé-Millán de Priego,Jaén,23050,743.0,3812.0,0.19491080797481636
+2024,codigo_postal,23008,23008-Las Protegidas-Avenida de Madrid- Centro,Jaén,23050,1211.0,5286.0,0.22909572455542943
+2024,codigo_postal,23009,23009-El Valle-Universidad-Puente Tablas,Jaén,23050,2744.0,11115.0,0.2468735942420153
+2024,codigo_postal,23050-resto,Resto,Jaén,23050,346.0,2077.0,0.16658642272508425
+2024,codigo_postal,24001,24001-El Ensanche,León,24089,518.0,3557.0,0.14562833848748946
+2024,codigo_postal,24002,24002-Eras de Renueva,León,24089,822.0,4955.0,0.16589303733602423
+2024,codigo_postal,24003,24003-Barrio Húmedo- Barrio de Jesús Divino Obrero,León,24089,458.0,3007.0,0.15231127369471234
+2024,codigo_postal,24004,24004-Jardín de San Francisco- Plaza de Toros- Paseo Papalaguinda,León,24089,625.0,4254.0,0.1469205453690644
+2024,codigo_postal,24005,24005-La Lastra- Puente Castro- La Chantría,León,24089,2129.0,10874.0,0.19578811844767335
+2024,codigo_postal,24006,24006-El Ejido-Sta. Ana,León,24089,1345.0,8933.0,0.15056531960147768
+2024,codigo_postal,24007,24007-La Palomera- San Mamés- Barrio Romántico,León,24089,2488.0,11560.0,0.21522491349480968
+2024,codigo_postal,24008,24008-La Inmaculada-,León,24089,2538.0,13717.0,0.18502588029452505
+2024,codigo_postal,24009,24009-Pinilla- El Crucero- La Vega,León,24089,975.0,7192.0,0.13556729699666295
+2024,codigo_postal,24010,24010-Área 17,León,24089,906.0,4598.0,0.19704219225750327
+2024,codigo_postal,24089-resto,Resto,León,24089,290.0,1764.0,0.16439909297052155
+2024,codigo_postal,25001,25001-La Bordeta-Els Magraners-Universidad-Cappont,Lleida,25120,2447.0,17506.0,0.13978064663543927
+2024,codigo_postal,25002,25002-Seu Vella-Instituts,Lleida,25120,557.0,5689.0,0.09790824397960977
+2024,codigo_postal,25003,25003-Joc de la Bola-Mariola-Universidad,Lleida,25120,783.0,8344.0,0.0938398849472675
+2024,codigo_postal,25004,25004-Princep de Viana-Clot - La Magdalena-Centre Històric,Lleida,25120,504.0,4533.0,0.11118464592984778
+2024,codigo_postal,25005,25005-Balafia-Nova Balafia-Pardinyes,Lleida,25120,2300.0,15971.0,0.14401101997370233
+2024,codigo_postal,25006,"25006-Zona Alta-Camp d,Esports-Fleming",Lleida,25120,868.0,6467.0,0.13421988557290862
+2024,codigo_postal,25007,25007-Rambla de Ferran-Estaciò,Lleida,25120,299.0,3331.0,0.08976283398378865
+2024,codigo_postal,25008,25008-Clot-Principe de Viana,Lleida,25120,524.0,4812.0,0.10889443059019119
+2024,codigo_postal,25120-resto,Resto,Lleida,25120,619.0,5315.0,0.11646284101599247
+2024,codigo_postal,25199,25199-Ciutat Jardí,Lleida,25120,402.0,1948.0,0.20636550308008214
+2024,codigo_postal,26001,26001-Casco Antiguo,Logroño,26089,631.0,3919.0,0.1610104618525134
+2024,codigo_postal,26002,26002-Centro,Logroño,26089,1568.0,9690.0,0.16181630546955625
+2024,codigo_postal,26003,26003-El Carmen- Cascajos,Logroño,26089,1452.0,8893.0,0.16327448555043292
+2024,codigo_postal,26004,26004-San José - Los Lirios,Logroño,26089,2600.0,13957.0,0.1862864512431038
+2024,codigo_postal,26005,26005-Carretera del Cortijo- El Cubo- Zona Oeste(AVEZO),Logroño,26089,3392.0,17718.0,0.1914437295405802
+2024,codigo_postal,26006,26006-Varea- La Portalada,Logroño,26089,2462.0,9194.0,0.26778333695888623
+2024,codigo_postal,26007,26007-La Cava-Fardachón-Las Gaunas-Siete Infantes,Logroño,26089,5038.0,19360.0,0.26022727272727275
+2024,codigo_postal,26008,26008-San Adrián- La Cava,Logroño,26089,781.0,2780.0,0.28093525179856116
+2024,codigo_postal,26009,26009-El Campillo- Polígono Cantabria,Logroño,26089,305.0,1186.0,0.2571669477234401
+2024,codigo_postal,26089-resto,Resto,Logroño,26089,350.0,2234.0,0.1566696508504924
+2024,codigo_postal,27001,27001-Centro Casco histórico,Lugo,27028,420.0,2559.0,0.16412661195779601
+2024,codigo_postal,27002,27002-Magoi - Universidad - Suroeste,Lugo,27028,3746.0,17524.0,0.21376398082629536
+2024,codigo_postal,27003,27003-A Milagrosa - Norte,Lugo,27028,2811.0,15147.0,0.18558130322836205
+2024,codigo_postal,27004,27004-Lamas de Prado - A Ponte - Este / Sureste,Lugo,27028,2793.0,14346.0,0.19468841488916772
+2024,codigo_postal,27028-resto,Resto,Lugo,27028,924.0,5921.0,0.1560547204864043
+2024,codigo_postal,28001,28001-Salamanca- Goya,Madrid,28079,991.0,12931.0,0.07663753770010054
+2024,codigo_postal,28002,28002-Chamartín,Madrid,28079,3871.0,39310.0,0.09847367082167388
+2024,codigo_postal,28003,28003-Chamberí-Rios Rosas,Madrid,28079,3579.0,33343.0,0.10733887172719911
+2024,codigo_postal,28004,28004-Justicia,Madrid,28079,1928.0,21421.0,0.0900051351477522
+2024,codigo_postal,28005,28005-Arganzuela,Madrid,28079,5916.0,50223.0,0.11779463592377994
+2024,codigo_postal,28005-resto,Resto,Alcalá de Henares,28005,244.0,2401.0,0.10162432319866722
+2024,codigo_postal,28006,28006-Castellana,Madrid,28079,1852.0,21876.0,0.08465898701773633
+2024,codigo_postal,28006-resto,Resto,Alcobendas,28006,166.0,2078.0,0.07988450433108758
+2024,codigo_postal,28007,28007-Adelfas,Madrid,28079,5713.0,50222.0,0.11375492811915097
+2024,codigo_postal,28007-resto,Resto,Alcorcón,28007,223.0,2222.0,0.10036003600360036
+2024,codigo_postal,28008,28008-Moncloa,Madrid,28079,2372.0,22261.0,0.10655406315978617
+2024,codigo_postal,28009,28009-Ibiza-Niño Jesús,Madrid,28079,2568.0,25020.0,0.1026378896882494
+2024,codigo_postal,28010,28010-Almagro,Madrid,28079,2304.0,24232.0,0.0950808847804556
+2024,codigo_postal,28011,28011-Latina,Madrid,28079,4211.0,37942.0,0.11098518791840177
+2024,codigo_postal,28012,28012-Embajadores,Madrid,28079,2608.0,25888.0,0.10074165636588381
+2024,codigo_postal,28013,28013-Centro,Madrid,28079,572.0,6794.0,0.08419193405946424
+2024,codigo_postal,28014,28014-Retiro,Madrid,28079,793.0,9336.0,0.08494001713796058
+2024,codigo_postal,28015,28015-Universidad,Madrid,28079,4314.0,39309.0,0.10974585972678012
+2024,codigo_postal,28016,28016-Hispanoamerica-Costillares,Madrid,28079,1886.0,21252.0,0.08874458874458875
+2024,codigo_postal,28017,28017-Ventas-Ciudad Lineal-La Elipa,Madrid,28079,6075.0,57159.0,0.10628247520075579
+2024,codigo_postal,28018,28018-Palomeras,Madrid,28079,4313.0,34781.0,0.12400448520744084
+2024,codigo_postal,28019,28019-Opañel-Comillas-San Isidro,Madrid,28079,5449.0,49201.0,0.11074978150850592
+2024,codigo_postal,28020,28020-Tetuán-Castillejos-Cuatro Caminos,Madrid,28079,3521.0,36596.0,0.09621270084162203
+2024,codigo_postal,28021,28021-Villaverde-S. Cristóbal de Los Ángeles,Madrid,28079,6004.0,47601.0,0.12613180395369844
+2024,codigo_postal,28022,28022-San Blas,Madrid,28079,5617.0,43775.0,0.12831524842946887
+2024,codigo_postal,28022-resto,Resto,Boadilla del Monte,28022,238.0,2181.0,0.10912425492893169
+2024,codigo_postal,28023,28023-Aravaca,Madrid,28079,1780.0,19247.0,0.09248194523821894
+2024,codigo_postal,28024,28024-Campamento,Madrid,28079,2990.0,28088.0,0.10645115351751638
+2024,codigo_postal,28025,28025-Carabanchel-Abrantes,Madrid,28079,4694.0,44913.0,0.10451316990626322
+2024,codigo_postal,28026,28026-Usera,Madrid,28079,3539.0,35448.0,0.09983638004965019
+2024,codigo_postal,28027,28027-San Juan Bautista,Madrid,28079,4578.0,45604.0,0.10038593105867906
+2024,codigo_postal,28028,28028-Guindalera-Fuente El Berro,Madrid,28079,4368.0,40513.0,0.10781724384765384
+2024,codigo_postal,28029,28029-Tetuán-Valdeacederas-Barrio del Pilar,Madrid,28079,5325.0,50256.0,0.10595749761222541
+2024,codigo_postal,28030,28030-Moratalaz,Madrid,28079,6196.0,52925.0,0.11707132735002362
+2024,codigo_postal,28031,28031-Villa Vallecas-Santa Eugenia,Madrid,28079,6247.0,45821.0,0.13633486829183125
+2024,codigo_postal,28032,28032-Vicalvaro- Valdebernardo,Madrid,28079,6509.0,43274.0,0.15041364329620557
+2024,codigo_postal,28033,28033-Hortaleza-Pinar Del Rey,Madrid,28079,4661.0,47286.0,0.09857040138730279
+2024,codigo_postal,28034,28034-Tres Olivos,Madrid,28079,4379.0,41387.0,0.10580617101988547
+2024,codigo_postal,28035,28035-Fuencarral,Madrid,28079,5200.0,45466.0,0.11437117846302731
+2024,codigo_postal,28036,28036-Nueva España,Madrid,28079,1506.0,16877.0,0.08923386857853884
+2024,codigo_postal,28037,28037-San Blas,Madrid,28079,3289.0,29972.0,0.10973575336981183
+2024,codigo_postal,28038,28038-Pavones,Madrid,28079,4719.0,44505.0,0.10603302999662959
+2024,codigo_postal,28039,28039-Bellas Vistas-Valdeacederas,Madrid,28079,4973.0,46249.0,0.1075266492248481
+2024,codigo_postal,28040,28040-Ciudad Universitaria,Madrid,28079,655.0,5635.0,0.11623779946761313
+2024,codigo_postal,28041,28041-Orcasitas-San Fermín,Madrid,28079,6800.0,53053.0,0.12817371307937345
+2024,codigo_postal,28042,28042-Barajas-La Alameda de Osuna,Madrid,28079,4366.0,32163.0,0.13574604359046108
+2024,codigo_postal,28043,28043-Hortaleza-Canillas,Madrid,28079,4845.0,47879.0,0.10119258965308381
+2024,codigo_postal,28044,28044-Cuatrovientos,Madrid,28079,4466.0,37023.0,0.12062771790508603
+2024,codigo_postal,28045,28045-Delicias,Madrid,28079,8116.0,57204.0,0.1418781903363401
+2024,codigo_postal,28046,28046-Castilla -Chamartín,Madrid,28079,607.0,6394.0,0.09493274945261182
+2024,codigo_postal,28047,28047-Aluche-Vista Alegre,Madrid,28079,4323.0,40798.0,0.10596107652335898
+2024,codigo_postal,28048,28048-Fuencarral El Pardo,Madrid,28079,167.0,1969.0,0.08481462671406806
+2024,codigo_postal,28049,28049-El Goloso,Madrid,28079,1596.0,11016.0,0.144880174291939
+2024,codigo_postal,28050,28050-Las Tablas,Madrid,28079,5925.0,43129.0,0.13737856198845325
+2024,codigo_postal,28051,28051-Villa de Vallecas,Madrid,28079,3883.0,22058.0,0.17603590534046604
+2024,codigo_postal,28052,28052-El Cañaveral,Madrid,28079,2212.0,12351.0,0.17909481013683104
+2024,codigo_postal,28053,28053-Entrevías-Puente de Vallecas,Madrid,28079,2937.0,28070.0,0.10463127894549341
+2024,codigo_postal,28054,28054-Buenavista-La Fortuna,Madrid,28079,3264.0,16982.0,0.1922035095983983
+2024,codigo_postal,28055,28055-Valdebebas-Valdefuentes,Madrid,28079,2188.0,14233.0,0.15372725356565728
+2024,codigo_postal,28058-resto,Resto,Fuenlabrada,28058,273.0,2744.0,0.09948979591836735
+2024,codigo_postal,28065-resto,Resto,Getafe,28065,349.0,2965.0,0.11770657672849916
+2024,codigo_postal,28074-resto,Resto,Leganés,28074,226.0,2326.0,0.09716251074806535
+2024,codigo_postal,28079-resto,Resto,Madrid,28079,5408.0,51129.0,0.1057716755657259
+2024,codigo_postal,28080-resto,Resto,Majadahonda,28080,126.0,1218.0,0.10344827586206896
+2024,codigo_postal,28092-resto,Resto,Móstoles,28092,258.0,2604.0,0.09907834101382489
+2024,codigo_postal,28100,28100-Valdelasfuentes,Alcobendas,28006,4667.0,44920.0,0.10389581478183438
+2024,codigo_postal,28106-resto,Resto,Parla,28106,415.0,3172.0,0.13083228247162673
+2024,codigo_postal,28108,28108-La Granja-Campus Empresarial,Alcobendas,28006,348.0,3802.0,0.09153077327722252
+2024,codigo_postal,28109,28109-La Moraleja,Alcobendas,28006,432.0,6737.0,0.0641234971055366
+2024,codigo_postal,28115-resto,Resto,Pozuelo de Alarcón,28115,122.0,1271.0,0.0959874114870181
+2024,codigo_postal,28123-resto,Resto,Rivas-Vaciamadrid,28123,1365.0,9054.0,0.15076209410205435
+2024,codigo_postal,28127-resto,Resto,Las Rozas,28127,75.0,1003.0,0.07477567298105683
+2024,codigo_postal,28134-resto,Resto,San Sebastián de los Reyes,28134,261.0,2647.0,0.09860219115980355
+2024,codigo_postal,28148-resto,Resto,Torrejón de Ardoz,28148,198.0,2181.0,0.0907840440165062
+2024,codigo_postal,28220,28220-Majadahonda. Casco Antiguo,Majadahonda,28080,2429.0,25301.0,0.09600411050946603
+2024,codigo_postal,28221,28221-Monte del Pilar- Majadahonda_ Carretera del Plantío- Cerro del Espino,Majadahonda,28080,629.0,6636.0,0.09478601567209162
+2024,codigo_postal,28222,28222-Entreálamos-Golf_El Carralero,Majadahonda,28080,438.0,3227.0,0.13572977998140687
+2024,codigo_postal,28223,28223-Somosaguas-Humera,Pozuelo de Alarcón,28115,2106.0,23088.0,0.09121621621621621
+2024,codigo_postal,28224,28224-Pozuelo de Alarcón,Pozuelo de Alarcón,28115,1886.0,20148.0,0.09360730593607305
+2024,codigo_postal,28231,28231-El Burgo,Las Rozas,28127,2248.0,21435.0,0.10487520410543504
+2024,codigo_postal,28232,28232-La Chopera-Európolis,Las Rozas,28127,2281.0,19897.0,0.11464039804995728
+2024,codigo_postal,28290,28290-Las Matas,Las Rozas,28127,967.0,9387.0,0.1030148077127943
+2024,codigo_postal,28521,28521-Este Vaciamadrid _Casco Histórico,Rivas-Vaciamadrid,28123,3199.0,18842.0,0.1697802781021123
+2024,codigo_postal,28522,28522-Rivas Vaciamadrid. Sector Central_Rivas Futura,Rivas-Vaciamadrid,28123,1510.0,9957.0,0.15165210404740384
+2024,codigo_postal,28523,28523-Avd. de los Almendros_Urb. Pablo Iglesias_ Covibar_La Partija,Rivas-Vaciamadrid,28123,3064.0,18055.0,0.169703683190252
+2024,codigo_postal,28660,28660-Boadilla del Monte_ Montepríncipe,Boadilla del Monte,28022,3631.0,29893.0,0.12146656407854682
+2024,codigo_postal,28701,28701-Centro Urbano- Tempranales,San Sebastián de los Reyes,28134,2444.0,22483.0,0.10870435440110306
+2024,codigo_postal,28702,28702-Dehesa Vieja-Los Arroyos,San Sebastián de los Reyes,28134,1832.0,13812.0,0.13263828554879814
+2024,codigo_postal,28703,28703-Avda. Europa- Polígonos industriales,San Sebastián de los Reyes,28134,862.0,8689.0,0.09920589250776844
+2024,codigo_postal,28706,28706-Club de Campo,San Sebastián de los Reyes,28134,145.0,1442.0,0.10055478502080444
+2024,codigo_postal,28707,28707-Ciudalcampo,San Sebastián de los Reyes,28134,61.0,1015.0,0.060098522167487685
+2024,codigo_postal,28708,28708-Fuente del Fresno,San Sebastián de los Reyes,28134,60.0,897.0,0.06688963210702341
+2024,codigo_postal,28801,28801-Universidad de Alcalá,Alcalá de Henares,28005,545.0,4517.0,0.12065530219172017
+2024,codigo_postal,28802,28802-Museo Arquelógico Regional-Av. Madrid,Alcalá de Henares,28005,1243.0,11236.0,0.11062655749377003
+2024,codigo_postal,28803,28803-Av Reyes Católicos-Calle Ronda Fiscal,Alcalá de Henares,28005,1932.0,15290.0,0.1263570961412688
+2024,codigo_postal,28804,28804-Ciudad Deportiva Municipal Del Val-Av.Lope de Figueroa,Alcalá de Henares,28005,1830.0,16226.0,0.11278195488721804
+2024,codigo_postal,28805,28805-Hospital Universitario-Centro Penitenciario,Alcalá de Henares,28005,1838.0,14544.0,0.12637513751375137
+2024,codigo_postal,28806,28806-Polígonos Industriales,Alcalá de Henares,28005,6018.0,35191.0,0.17100963314483816
+2024,codigo_postal,28807,28807-Estación,Alcalá de Henares,28005,687.0,6132.0,0.11203522504892367
+2024,codigo_postal,28850,28850-Barrio de El Castillo- Base Aérea conjunta de Torrejón- Torrejón,Torrejón de Ardoz,28148,8725.0,69724.0,0.12513625150593768
+2024,codigo_postal,28901,28901-Getafe Centro-San Isidro,Getafe,28065,1865.0,14327.0,0.13017379772457596
+2024,codigo_postal,28902,28902-Getafe Centro,Getafe,28065,745.0,6191.0,0.12033597157163625
+2024,codigo_postal,28903,28903-Juan de la Cierva-Universidad,Getafe,28065,3608.0,27796.0,0.12980284933083897
+2024,codigo_postal,28904,28904-Getafe Centro,Getafe,28065,1637.0,11109.0,0.14735799801962374
+2024,codigo_postal,28905,28905-La Alhóndiga,Getafe,28065,3380.0,18234.0,0.18536799385762862
+2024,codigo_postal,28906,28906-Los Olivos-Los Ángeles,Getafe,28065,1621.0,6857.0,0.23640075834913227
+2024,codigo_postal,28907,28907-El Bercial,Getafe,28065,2089.0,10582.0,0.19741069741069742
+2024,codigo_postal,28909,28909-Perales del Río,Getafe,28065,840.0,5026.0,0.1671309192200557
+2024,codigo_postal,28911,28911-Zona centro,Leganés,28074,1189.0,10390.0,0.11443695861405197
+2024,codigo_postal,28912,28912-Universidad,Leganés,28074,1080.0,10647.0,0.1014370245139476
+2024,codigo_postal,28913,28913-San Nicasio,Leganés,28074,1059.0,8340.0,0.12697841726618705
+2024,codigo_postal,28914,28914-Arroyo Culebro-Ciudad del Automóvil-Vereda de los Estudiantes-Polvoranca-Valdepelayo,Leganés,28074,2522.0,13723.0,0.18377905705749473
+2024,codigo_postal,28915,28915-Zarzaquemada,Leganés,28074,2311.0,21063.0,0.1097184636566491
+2024,codigo_postal,28916,28916-El Carrascal- Parquesur,Leganés,28074,1087.0,7824.0,0.13893149284253578
+2024,codigo_postal,28917,28917-La Fortuna,Leganés,28074,717.0,5834.0,0.12290023997257456
+2024,codigo_postal,28918,28918-Solagua-Butarque-Campo de Tiro-Quinto Centenario,Leganés,28074,2178.0,10586.0,0.20574343472510864
+2024,codigo_postal,28919,28919-Leganés Norte-Legatec-Prado Overa,Leganés,28074,1212.0,6453.0,0.18781961878196188
+2024,codigo_postal,28921,28921-Centro,Alcorcón,28007,1442.0,14767.0,0.09765016591047607
+2024,codigo_postal,28922,28922-Prado de Santo Domingo- Parque Oeste- Fuente Cisneros,Alcorcón,28007,5844.0,34736.0,0.168240442192538
+2024,codigo_postal,28923,28923-Parque Ondarreta- Urtinsa,Alcorcón,28007,1356.0,13181.0,0.10287535088384796
+2024,codigo_postal,28924,28924-Parque Lisboa- La Paz,Alcorcón,28007,1724.0,13723.0,0.12562850688624935
+2024,codigo_postal,28925,28925-San José de Valderas- Los Castillos,Alcorcón,28007,1766.0,12716.0,0.13888015099087764
+2024,codigo_postal,28931,28931-Av. Portugal-Parque Cuartel Huerta,Móstoles,28092,875.0,8835.0,0.09903791737408037
+2024,codigo_postal,28932,28932-Av. Alcalde Móstoles-Av. Portugal,Móstoles,28092,811.0,7308.0,0.11097427476737821
+2024,codigo_postal,28933,28933-A5-Av. Portugal,Móstoles,28092,1821.0,14495.0,0.1256295274232494
+2024,codigo_postal,28934,28934-Casco Antiguo,Móstoles,28092,880.0,8984.0,0.09795191451469279
+2024,codigo_postal,28935,28935-Móstoles-El Soto,Móstoles,28092,2818.0,20539.0,0.1372023954428161
+2024,codigo_postal,28936,28936-Av. Carlos V-Av. Onu-Osa Mayor,Móstoles,28092,1420.0,10699.0,0.1327226843630246
+2024,codigo_postal,28937,28937-Ávila-Castellón-Libertad,Móstoles,28092,1159.0,10849.0,0.10683012259194395
+2024,codigo_postal,28938,28938-P.I. Arroyomolinos-R5,Móstoles,28092,3354.0,21352.0,0.15708130385912328
+2024,codigo_postal,28941,28941-Las Provincias,Fuenlabrada,28058,1952.0,14815.0,0.13175835302058725
+2024,codigo_postal,28942,28942-Loranca- Universidad Rey Juan Carlos,Fuenlabrada,28058,4663.0,28642.0,0.16280287689407164
+2024,codigo_postal,28943,28943-Avda. Europa- Fuente de las Escaleras- Avda. De las Naciones- Parque Europa,Fuenlabrada,28058,1776.0,15121.0,0.11745254943456121
+2024,codigo_postal,28944,28944-Recinto Ferial- Parque del Olivar,Fuenlabrada,28058,2239.0,17641.0,0.1269202426166317
+2024,codigo_postal,28945,28945-Avda. de la Hispanidad- Calle Leganés,Fuenlabrada,28058,1890.0,15949.0,0.11850272744372688
+2024,codigo_postal,28981,28981-La Fuente- La Laguna- Villayuventus- Parque de las Comunidades de España- Fuentebella-Centro,Parla,28106,2055.0,19893.0,0.10330266928065149
+2024,codigo_postal,28982,28982-Barrio 2001- Pryconsa- San Ramón,Parla,28106,1717.0,18709.0,0.0917740125073494
+2024,codigo_postal,28983,28983-Parque del Universo- El Ferial- Tanatorio,Parla,28106,2827.0,16552.0,0.1707950700821653
+2024,codigo_postal,29001,29001-Ensanche Centro-Soho,Málaga,29067,174.0,1390.0,0.1251798561151079
+2024,codigo_postal,29002,29002-El Bulto-Jardín de La Abadía-La Princesa,Málaga,29067,2470.0,15420.0,0.1601815823605707
+2024,codigo_postal,29003,29003-Barceló-El Torcal-Girón-Vistafranca-La Cordobesa,Málaga,29067,2036.0,15698.0,0.12969805070709645
+2024,codigo_postal,29004,29004-Pol. Ind. Guadalhorce-Guadalmar-Carretera de Cádiz,Málaga,29067,4752.0,28776.0,0.1651376146788991
+2024,codigo_postal,29006,29006-Cruz de Humilladero,Málaga,29067,3550.0,24931.0,0.14239300469295255
+2024,codigo_postal,29007,29007-Carranque-Hazas Cuevas,Málaga,29067,2166.0,15054.0,0.14388202471104025
+2024,codigo_postal,29008,29008-La Goleta-San Felipe Neri-Centro Histórico,Málaga,29067,234.0,1948.0,0.12012320328542095
+2024,codigo_postal,29009,29009-Perchel Norte-La Trinidad,Málaga,29067,1211.0,8652.0,0.13996763754045308
+2024,codigo_postal,29010,29010-Bailén-Miraflores-Suárez-Teatinos,Málaga,29067,7987.0,41081.0,0.19442077846206277
+2024,codigo_postal,29011,29011-Martírinos-La Roca-Palma-Palmilla,Málaga,29067,2113.0,15430.0,0.13694102397926117
+2024,codigo_postal,29012,29012-La Merced-Barcenillas-Seminario,Málaga,29067,626.0,4927.0,0.12705500304444894
+2024,codigo_postal,29013,29013-Olletas-Sierra Blanquilla-El Ejido,Málaga,29067,1442.0,10361.0,0.13917575523598108
+2024,codigo_postal,29014,29014-Ciudad Jardín,Málaga,29067,2528.0,18966.0,0.1332911525888432
+2024,codigo_postal,29016,29016-Malagueta-Monte Sancha,Málaga,29067,1305.0,9737.0,0.13402485365102187
+2024,codigo_postal,29017,29017-Pedregalejo-Morlaco-Las Acacias-El Palo,Málaga,29067,851.0,7176.0,0.11858974358974358
+2024,codigo_postal,29018,29018-Cerrado de Calderón-Hacienda Paredes,Málaga,29067,1621.0,11478.0,0.14122669454608816
+2024,codigo_postal,29067-resto,Resto,Málaga,29067,741.0,6563.0,0.11290568337650465
+2024,codigo_postal,29069-resto,Resto,Marbella,29069,130.0,1763.0,0.0737379466817924
+2024,codigo_postal,29140,29140-Churriana-La Noria-Buenavista,Málaga,29067,1295.0,8079.0,0.16029211536081198
+2024,codigo_postal,29190,29190-El Chaparral-Los Morales-Torremar,Málaga,29067,2156.0,12828.0,0.16806984720922982
+2024,codigo_postal,29590,29590-Campanillas,Málaga,29067,669.0,5933.0,0.11275914377212203
+2024,codigo_postal,29591,29591-Campanillas-Puerto La Torre,Málaga,29067,235.0,2315.0,0.10151187904967603
+2024,codigo_postal,29601,29601-Miraflores-Barrio Alto-Casco Antiguo-Divina Pastora,Marbella,29069,1653.0,13948.0,0.1185116145683969
+2024,codigo_postal,29602,29602-Nagueles-La Carolina-El Vicario,Marbella,29069,949.0,8619.0,0.11010558069381599
+2024,codigo_postal,29603,29603-Bello Horizonte-Lindasol-Rio Real-Bahía de Marbella-Los Monteros,Marbella,29069,1628.0,11044.0,0.14741035856573706
+2024,codigo_postal,29604,29604-Las Chapas-El Rosario-Elviria-Cabopino-Ricmar,Marbella,29069,341.0,3827.0,0.08910373660830938
+2024,codigo_postal,29660,29660-Nueva Andalucía-Puerto Banús,Marbella,29069,508.0,6362.0,0.07984910405532851
+2024,codigo_postal,29670,29670-San Pedro de Alcántara-Gualdalmina-Salto del Agua,Marbella,29069,1104.0,14289.0,0.07726222968717195
+2024,codigo_postal,30001,30001-La Catedral-San Bartolomé,Murcia,30030,399.0,3226.0,0.12368257904525728
+2024,codigo_postal,30002,30002-El Carmen-Buenos Aires,Murcia,30030,1414.0,9856.0,0.1434659090909091
+2024,codigo_postal,30003,30003-Sta. Eulalia-San Juan-Vistabella,Murcia,30030,760.0,5409.0,0.14050656313551488
+2024,codigo_postal,30004,30004-San Antolín-San Pedro-Sta. Catalina,Murcia,30030,510.0,3931.0,0.12973798015772067
+2024,codigo_postal,30005,30005-San Andrés-San Nicolás,Murcia,30030,617.0,4529.0,0.13623316405387503
+2024,codigo_postal,30006,30006-Puente Tocinos,Murcia,30030,1116.0,10424.0,0.10706062931696086
+2024,codigo_postal,30007,30007-Zarandona,Murcia,30030,4245.0,20663.0,0.20543967478100952
+2024,codigo_postal,30008,30008-La Fama,Murcia,30030,1144.0,7411.0,0.15436513291053838
+2024,codigo_postal,30009,30009-La Albatalia-San Antón-San Basilio-Sta. María de Gracia,Murcia,30030,2679.0,15658.0,0.17109464810320602
+2024,codigo_postal,30010,30010-La Purísima-Barriomar-San Pío X,Murcia,30030,1045.0,6618.0,0.1579026896343306
+2024,codigo_postal,30011,30011-Los Dolores,Murcia,30030,1351.0,8898.0,0.15183187233086087
+2024,codigo_postal,30012,30012-San Benito-Patiño-Progreso,Murcia,30030,1193.0,8467.0,0.14089996456832407
+2024,codigo_postal,30016-resto,Resto,Cartagena,30016,897.0,8470.0,0.10590318772136954
+2024,codigo_postal,30030-resto,Resto,Murcia,30030,1147.0,12035.0,0.09530535936850852
+2024,codigo_postal,30100,30100-El Puntal,Murcia,30030,1609.0,8908.0,0.18062415806017063
+2024,codigo_postal,30107,30107-Guadalupe,Murcia,30030,747.0,3937.0,0.18973837947675895
+2024,codigo_postal,30110,30110-Cabezo de Torres,Murcia,30030,1643.0,10675.0,0.15391100702576113
+2024,codigo_postal,30120,30120-El Palmar,Murcia,30030,1507.0,10436.0,0.14440398620160982
+2024,codigo_postal,30139,30139-El Raal,Murcia,30030,173.0,2650.0,0.06528301886792452
+2024,codigo_postal,30150,30150-La Alberca,Murcia,30030,1029.0,6146.0,0.1674259681093394
+2024,codigo_postal,30151,30151-Santo Angel,Murcia,30030,572.0,3133.0,0.1825726141078838
+2024,codigo_postal,30152,30152-Aljucer,Murcia,30030,473.0,3453.0,0.13698233420214306
+2024,codigo_postal,30153,30153-Corvera-La Murta-Los Garcías,Murcia,30030,99.0,1442.0,0.06865464632454923
+2024,codigo_postal,30157,30157-Algezares,Murcia,30030,375.0,2622.0,0.14302059496567507
+2024,codigo_postal,30158,30158-Garres y Lagues,Murcia,30030,385.0,3212.0,0.11986301369863013
+2024,codigo_postal,30160,30160-Las Lumbreras-Monteagudo-La Cueva,Murcia,30030,155.0,1768.0,0.08766968325791855
+2024,codigo_postal,30161,30161-Llano de Brujas,Murcia,30030,239.0,2457.0,0.09727309727309727
+2024,codigo_postal,30162,30162-Santa Cruz,Murcia,30030,83.0,1124.0,0.07384341637010676
+2024,codigo_postal,30163,30163-El Esparragal,Murcia,30030,654.0,5270.0,0.12409867172675522
+2024,codigo_postal,30165,30165-Rincón de la Seca- La Arboleja,Murcia,30030,109.0,985.0,0.11065989847715736
+2024,codigo_postal,30166,30166-Nonduermas,Murcia,30030,116.0,1080.0,0.10740740740740741
+2024,codigo_postal,30167,30167-La Raya,Murcia,30030,109.0,1002.0,0.10878243512974052
+2024,codigo_postal,30168,30168-Era Alta,Murcia,30030,148.0,1260.0,0.11746031746031746
+2024,codigo_postal,30169,30169-San Ginés,Murcia,30030,141.0,1252.0,0.11261980830670927
+2024,codigo_postal,30201,30201-Parque Arqueológico-Cerro Del Molinete,Cartagena,30016,726.0,4363.0,0.16639926655970663
+2024,codigo_postal,30202,30202-Los Grifos,Cartagena,30016,443.0,4112.0,0.10773346303501946
+2024,codigo_postal,30203,30203-San Ginés,Cartagena,30016,1381.0,10149.0,0.13607251946004534
+2024,codigo_postal,30204,30204-Ensanche,Cartagena,30016,1336.0,8007.0,0.16685400274759585
+2024,codigo_postal,30205,30205-Algameca,Cartagena,30016,1874.0,10989.0,0.17053417053417053
+2024,codigo_postal,30300,30300-Peral,Cartagena,30016,1240.0,8974.0,0.13817695564965457
+2024,codigo_postal,30310,30310-Los Dolores,Cartagena,30016,2724.0,17797.0,0.15305950441085575
+2024,codigo_postal,30319,30319-Miranda,Cartagena,30016,653.0,3570.0,0.18291316526610643
+2024,codigo_postal,30330,30330-Albujón,Cartagena,30016,101.0,1249.0,0.08086469175340272
+2024,codigo_postal,30366,30366-El Algar,Cartagena,30016,304.0,3087.0,0.09847748623258827
+2024,codigo_postal,30370,30370-Cabo de Palos,Cartagena,30016,223.0,1513.0,0.14738929279576998
+2024,codigo_postal,30380,30380-La Manga,Cartagena,30016,98.0,995.0,0.09849246231155778
+2024,codigo_postal,30385,30385-Los Belones-Las Barracas,Cartagena,30016,154.0,1843.0,0.08355941399891481
+2024,codigo_postal,30390,30390-La Aljorra,Cartagena,30016,177.0,2046.0,0.08651026392961877
+2024,codigo_postal,30393,30393-Galifa-El Portús,Cartagena,30016,394.0,2208.0,0.17844202898550723
+2024,codigo_postal,30394,30394-Canteras-Tentengorra,Cartagena,30016,879.0,4043.0,0.21741281226811773
+2024,codigo_postal,30395,30395-La Puebla,Cartagena,30016,150.0,1277.0,0.11746280344557557
+2024,codigo_postal,30570,30570-Beniajan,Murcia,30030,951.0,8339.0,0.1140424511332294
+2024,codigo_postal,30579,30579-Torreagüera,Murcia,30030,444.0,4130.0,0.10750605326876514
+2024,codigo_postal,30580,30580-Alquerías,Murcia,30030,174.0,2448.0,0.07107843137254902
+2024,codigo_postal,30589,30589-Los Ramos,Murcia,30030,125.0,1448.0,0.08632596685082873
+2024,codigo_postal,30590,30590-Gea y Truyols,Murcia,30030,64.0,1698.0,0.03769140164899882
+2024,codigo_postal,30593,30593-Los Conesas-La Palma-Los Salazares,Cartagena,30016,206.0,2074.0,0.09932497589199614
+2024,codigo_postal,30594,30594-Pozo Estrecho,Cartagena,30016,116.0,2222.0,0.052205220522052204
+2024,codigo_postal,30830,30830-La Ñora,Murcia,30030,344.0,2298.0,0.1496953872932985
+2024,codigo_postal,30831,30831-Javalí Viejo,Murcia,30030,90.0,966.0,0.09316770186335403
+2024,codigo_postal,30832,30832-Javalí Nuevo,Murcia,30030,180.0,1490.0,0.12080536912751678
+2024,codigo_postal,30833,30833-Sangonera La Verde,Murcia,30030,698.0,5156.0,0.13537626066718386
+2024,codigo_postal,30835,30835-Cañada Hermosa,Murcia,30030,319.0,2738.0,0.11650840029218408
+2024,codigo_postal,30836,30836-Puebla de Soat- Los Pujante- Molino de Olma,Murcia,30030,113.0,891.0,0.12682379349046016
+2024,codigo_postal,32001,32001-Os Coiñas- Villanueva- Cachaxuas- Seoane- Requeixo- Quintela- Outariz,Ourense,32054,2116.0,13182.0,0.1605219238355333
+2024,codigo_postal,32002,32002-A Garduñeira- A Grauxa- A Fonte- A Valenza- Bardadás,Ourense,32054,1878.0,12366.0,0.15186802523047063
+2024,codigo_postal,32003,32003-Hospital Cosaga- Parque San Lázaro-Parque Alameda,Ourense,32054,934.0,5944.0,0.15713324360699865
+2024,codigo_postal,32004,32004-O Carroleiro- Ceboliño- Botánico de Montealegre- San Francisco,Ourense,32054,1703.0,10769.0,0.15813910298077816
+2024,codigo_postal,32005,32005-Catedral- Barrocás- Puente Romano,Ourense,32054,2565.0,14779.0,0.17355707422694364
+2024,codigo_postal,32054-resto,Resto,Ourense,32054,483.0,3603.0,0.1340549542048293
+2024,codigo_postal,33001,33001-Pumarín,Oviedo,33044,852.0,5673.0,0.1501850872554204
+2024,codigo_postal,33002,33002-Centro-Norte,Oviedo,33044,315.0,2391.0,0.13174404015056462
+2024,codigo_postal,33003,33003-Centro-Este,Oviedo,33044,167.0,1248.0,0.13381410256410256
+2024,codigo_postal,33004,33004-Centro-Oeste,Oviedo,33044,268.0,2163.0,0.12390198797965789
+2024,codigo_postal,33005,33005-El Cristo,Oviedo,33044,447.0,3332.0,0.13415366146458582
+2024,codigo_postal,33006,33006-Buenavista,Oviedo,33044,1970.0,10524.0,0.18719118206005322
+2024,codigo_postal,33007,33007-Buenavista,Oviedo,33044,691.0,5137.0,0.13451430796184544
+2024,codigo_postal,33008,33008-Fuente Del Forno,Oviedo,33044,1411.0,7984.0,0.17672845691382766
+2024,codigo_postal,33009,33009-Fuente de La Plata,Oviedo,33044,754.0,4610.0,0.16355748373101953
+2024,codigo_postal,33010,33010-La Florida,Oviedo,33044,2023.0,13147.0,0.1538754088385183
+2024,codigo_postal,33011,33011-Corredoria,Oviedo,33044,5225.0,26855.0,0.19456339601563954
+2024,codigo_postal,33012,33012-Ferreros,Oviedo,33044,3499.0,19186.0,0.18237256332742624
+2024,codigo_postal,33013,33013-Arganosa,Oviedo,33044,1599.0,9735.0,0.16425269645608628
+2024,codigo_postal,33024-resto,Resto,Gijón,33024,844.0,5168.0,0.163312693498452
+2024,codigo_postal,33044-resto,Resto,Oviedo,33044,1474.0,9165.0,0.16082924168030552
+2024,codigo_postal,33119,33119-Área Trubia,Oviedo,33044,206.0,1151.0,0.1789748045178106
+2024,codigo_postal,33191,33191-Las Regueras,Oviedo,33044,206.0,1503.0,0.1370592149035263
+2024,codigo_postal,33201,33201-Centro-Cimadevilla,Gijón,33024,550.0,3945.0,0.1394169835234474
+2024,codigo_postal,33202,33202-La Arena,Gijón,33024,1027.0,6998.0,0.14675621606173192
+2024,codigo_postal,33203,33203-La Guía-Somió,Gijón,33024,1236.0,9100.0,0.13582417582417583
+2024,codigo_postal,33204,33204-El Coto-Viesques,Gijón,33024,2518.0,14254.0,0.17665216781254384
+2024,codigo_postal,33205,33205-El Llano de Arriba,Gijón,33024,1161.0,7887.0,0.14720426017497149
+2024,codigo_postal,33206,33206-Laviada,Gijón,33024,601.0,3991.0,0.15058882485592584
+2024,codigo_postal,33207,33207-El Polígono,Gijón,33024,2071.0,12610.0,0.16423473433782712
+2024,codigo_postal,33208,33208-El Llano de Abajo,Gijón,33024,1716.0,11550.0,0.14857142857142858
+2024,codigo_postal,33209,33209-Ceares,Gijón,33024,2384.0,13343.0,0.1786704639136626
+2024,codigo_postal,33210,33210-Pumarín,Gijón,33024,2092.0,12236.0,0.17097090552468128
+2024,codigo_postal,33211,33211-Gijón Sur (Tremañes-Roces-Nuevo Gijón-Montevil),Gijón,33024,3107.0,14058.0,0.22101294636505905
+2024,codigo_postal,33212,33212-Natahoyo,Gijón,33024,1918.0,10381.0,0.18476062036412677
+2024,codigo_postal,33213,33213-La Calzada-Veriña,Gijón,33024,2083.0,11480.0,0.1814459930313589
+2024,codigo_postal,33290,33290-Jove-Hospital,Gijón,33024,175.0,873.0,0.2004581901489118
+2024,codigo_postal,33350,33350-Granda-La Camocha,Gijón,33024,308.0,1706.0,0.18053927315357562
+2024,codigo_postal,33391,33391-Castiello-Santurio,Gijón,33024,208.0,1297.0,0.16037008481110254
+2024,codigo_postal,33394,33394-Deva-Cabueñes,Gijón,33024,264.0,1937.0,0.1362932369643779
+2024,codigo_postal,35001,35001-Cono Sur,Palmas de Gran Canaria Las,35016,342.0,2187.0,0.15637860082304528
+2024,codigo_postal,35002,35002-Triana,Palmas de Gran Canaria Las,35016,659.0,4603.0,0.14316749945687596
+2024,codigo_postal,35003,35003-Arenales,Palmas de Gran Canaria Las,35016,784.0,4826.0,0.16245337753833403
+2024,codigo_postal,35004,35004-Lugo,Palmas de Gran Canaria Las,35016,1366.0,8713.0,0.15677722942729255
+2024,codigo_postal,35005,35005-Ciudad Jardín,Palmas de Gran Canaria Las,35016,278.0,1843.0,0.15084102007596312
+2024,codigo_postal,35006,35006-Alcaravaneras,Palmas de Gran Canaria Las,35016,828.0,5737.0,0.1443263029457905
+2024,codigo_postal,35007,35007-Santa Catalina,Palmas de Gran Canaria Las,35016,1024.0,7283.0,0.140601400521763
+2024,codigo_postal,35008,35008-Tafira,Palmas de Gran Canaria Las,35016,443.0,3364.0,0.1316884661117717
+2024,codigo_postal,35009,35009-La Isleta,Palmas de Gran Canaria Las,35016,1090.0,7622.0,0.14300708475465757
+2024,codigo_postal,35010,35010-Guanarteme,Palmas de Gran Canaria Las,35016,3297.0,19037.0,0.17318905289699008
+2024,codigo_postal,35011,35011-Escaleritas,Palmas de Gran Canaria Las,35016,2119.0,13818.0,0.15335070198292083
+2024,codigo_postal,35012,35012-Schamann,Palmas de Gran Canaria Las,35016,1515.0,12085.0,0.12536201903185767
+2024,codigo_postal,35013,35013-La Paterna,Palmas de Gran Canaria Las,35016,1112.0,9187.0,0.12104060084902579
+2024,codigo_postal,35014,35014-Miller,Palmas de Gran Canaria Las,35016,1193.0,9034.0,0.13205667478414876
+2024,codigo_postal,35015,35015-La Matula,Palmas de Gran Canaria Las,35016,947.0,7429.0,0.12747341499528872
+2024,codigo_postal,35016,35016-Vega de San José,Palmas de Gran Canaria Las,35016,1504.0,11314.0,0.13293264981438926
+2024,codigo_postal,35016-resto,Resto,Palmas de Gran Canaria Las,35016,1273.0,9347.0,0.1361934310473949
+2024,codigo_postal,35017,35017-Tafira,Palmas de Gran Canaria Las,35016,951.0,5950.0,0.15983193277310925
+2024,codigo_postal,35018,35018-Tamaraceite,Palmas de Gran Canaria Las,35016,4062.0,23792.0,0.17072965702757228
+2024,codigo_postal,35019,35019-Siete Palmas,Palmas de Gran Canaria Las,35016,2177.0,8908.0,0.24438706780422093
+2024,codigo_postal,35026-resto,Resto,Telde,35026,190.0,1562.0,0.12163892445582586
+2024,codigo_postal,35200,35200-San Juan-San Gregorio,Telde,35026,1786.0,12126.0,0.14728682170542637
+2024,codigo_postal,35210,35210-Lomo de la Herradura-Tara-San José de la Longueras-Montaña de las Palmas,Telde,35026,572.0,3913.0,0.1461794019933555
+2024,codigo_postal,35211,35211-Lomo Magullo-Valle de los Nueve-El Infiernillo-Cazadores,Telde,35026,224.0,1566.0,0.14303959131545338
+2024,codigo_postal,35212,35212-La Garita-Hoya del Pozo-Marpequeña,Telde,35026,999.0,5313.0,0.1880293619424054
+2024,codigo_postal,35213,35213-La Pardilla-San Isidro-San Antonio-Las Remudas,Telde,35026,516.0,3170.0,0.16277602523659307
+2024,codigo_postal,35214,35214-Playa del Hombre-Taliarte-Salinetas-Playa de Melenara,Telde,35026,676.0,3731.0,0.18118466898954705
+2024,codigo_postal,35215,35215-Callejón del Castillo-El Calero-El Caracol-Las Huesas-Lomo del Cementerio-Las Medianías-Jerez-Cuatro Puertas,Telde,35026,1098.0,7422.0,0.14793856103476152
+2024,codigo_postal,35218,35218-La Gavia-La Solana-El Palmital-La Higuera Canaria-Los Caserones-El Cortijo-La Majadilla,Telde,35026,284.0,2048.0,0.138671875
+2024,codigo_postal,35219,35219-El Goro-Ojos de Garza-Base Aérea de Gando,Telde,35026,169.0,1273.0,0.13275726630007856
+2024,codigo_postal,35220,35220-Jinámar-Valle de Jinámar,Telde,35026,707.0,6354.0,0.11126849228832232
+2024,codigo_postal,35229,35229-El Cernícalo- Santa Margarita- Mercalaspalmas-Hornos del Rey-Llanos de cuatro caminos- El Sabinal,Palmas de Gran Canaria Las,35016,195.0,1476.0,0.13211382113821138
+2024,codigo_postal,36057-resto,Resto,Vigo,36057,570.0,3846.0,0.1482059282371295
+2024,codigo_postal,36201,36201-Vigo Centro-Areal-Teis,Vigo,36057,1373.0,9395.0,0.14614156466205427
+2024,codigo_postal,36202,36202-Casco Vello,Vigo,36057,1220.0,8375.0,0.14567164179104478
+2024,codigo_postal,36203,36203-O Castro,Vigo,36057,1521.0,10725.0,0.14181818181818182
+2024,codigo_postal,36204,36204-San Xosé Obreiro-Sárdoma-Casablanca-Calvario,Vigo,36057,1474.0,10007.0,0.14729689217547717
+2024,codigo_postal,36205,36205-San Paulo-Casablanca-Calvario-Lavadores,Vigo,36057,2175.0,13095.0,0.1660939289805269
+2024,codigo_postal,36206,36206-Lavadores-Fátima,Vigo,36057,1468.0,9796.0,0.14985708452429564
+2024,codigo_postal,36207,36207-Teis,Vigo,36057,1403.0,9183.0,0.15278231514755528
+2024,codigo_postal,36208,36208-Bouzas-Coia,Vigo,36057,1232.0,7703.0,0.1599376866156043
+2024,codigo_postal,36209,36209-Coia,Vigo,36057,1951.0,11288.0,0.1728384124734231
+2024,codigo_postal,36210,36210-Coia-Freixeiro,Vigo,36057,1951.0,11722.0,0.16643917420235455
+2024,codigo_postal,36211,36211-Travesas-Pz Independencia-Camelias-Pi y Margall,Vigo,36057,1122.0,8558.0,0.13110539845758354
+2024,codigo_postal,36212,36212-Alcabre-Navia,Vigo,36057,1794.0,7395.0,0.24259634888438134
+2024,codigo_postal,36213,36213-Comesaña-Matamá,Vigo,36057,1066.0,6193.0,0.17212982399483287
+2024,codigo_postal,36214,36214-Sárdoma-Lavadores,Vigo,36057,823.0,4818.0,0.17081776670817767
+2024,codigo_postal,36215,36215-Cabral-Lavadores,Vigo,36057,660.0,3535.0,0.1867043847241867
+2024,codigo_postal,36216,36216-Teis,Vigo,36057,294.0,1832.0,0.16048034934497818
+2024,codigo_postal,36312,36312-Beade,Vigo,36057,385.0,2571.0,0.1497471800855698
+2024,codigo_postal,36313,36313-Bembrive,Vigo,36057,220.0,1203.0,0.1828761429758936
+2024,codigo_postal,36314,36314-Valadares zona Parque tecnológico y logístico,Vigo,36057,153.0,983.0,0.15564598168870802
+2024,codigo_postal,36315,36315-Valadares- A Piquela- Alba- San Juan- Sobreira,Vigo,36057,248.0,1618.0,0.15327564894932014
+2024,codigo_postal,36317,36317-Candeán,Vigo,36057,366.0,2075.0,0.1763855421686747
+2024,codigo_postal,36318,36318-Cabral,Vigo,36057,304.0,1700.0,0.17882352941176471
+2024,codigo_postal,36330,36330-Coruxo,Vigo,36057,198.0,1287.0,0.15384615384615385
+2024,codigo_postal,36331,36331-Coruxo,Vigo,36057,168.0,1291.0,0.13013168086754454
+2024,codigo_postal,36390,36390-Oya,Vigo,36057,269.0,1954.0,0.13766632548618218
+2024,codigo_postal,37001,37001-Gran Vía,Salamanca,37274,639.0,5183.0,0.1232876712328767
+2024,codigo_postal,37002,37002-Plaza Mayor,Salamanca,37274,517.0,3547.0,0.14575697772765717
+2024,codigo_postal,37003,37003-La Aldehuela-El Rollo,Salamanca,37274,2364.0,15621.0,0.15133474169387362
+2024,codigo_postal,37004,37004-Garrido,Salamanca,37274,1624.0,12627.0,0.12861328898392335
+2024,codigo_postal,37005,37005-La Glorieta,Salamanca,37274,1195.0,8607.0,0.13884047868014407
+2024,codigo_postal,37006,37006-Pizarrales,Salamanca,37274,2092.0,13853.0,0.15101422074640872
+2024,codigo_postal,37007,37007-Clínico_Huerta Otea,Salamanca,37274,1454.0,8527.0,0.17051718072006566
+2024,codigo_postal,37008,37008-Catedral_Tormes Sur,Salamanca,37274,1970.0,12974.0,0.1518421458301218
+2024,codigo_postal,37274-resto,Resto,Salamanca,37274,159.0,1159.0,0.1371872303710095
+2024,codigo_postal,38001,38001-Rambla de Santa Cruz-Puerto,Santa Cruz de Tenerife,38038,1208.0,6491.0,0.18610383608072717
+2024,codigo_postal,38002,38002-San Vicente Ferrer-Plaza de España,Santa Cruz de Tenerife,38038,588.0,3302.0,0.17807389460932768
+2024,codigo_postal,38003,38003-Av. Constitución-Palmetum,Santa Cruz de Tenerife,38038,1201.0,5753.0,0.20876064661915522
+2024,codigo_postal,38004,38004-Ifara-Parque García Sanabria,Santa Cruz de Tenerife,38038,1035.0,5619.0,0.18419647624132407
+2024,codigo_postal,38005,38005-Av Barranco de Santos-Tunel Juan Amigo de Lara,Santa Cruz de Tenerife,38038,1686.0,8057.0,0.20925902941541516
+2024,codigo_postal,38006,38006-Rambla de Santa Cruz-Av Barranco de Santos,Santa Cruz de Tenerife,38038,908.0,5128.0,0.17706708268330734
+2024,codigo_postal,38007,38007-Parque de La Granja,Santa Cruz de Tenerife,38038,1636.0,8570.0,0.1908984830805134
+2024,codigo_postal,38008,38008-Parque Las Indias-Barranco de Santos,Santa Cruz de Tenerife,38038,1217.0,7460.0,0.1631367292225201
+2024,codigo_postal,38009,38009-Universidad de La Laguna Campus Central,Santa Cruz de Tenerife,38038,1062.0,6431.0,0.1651376146788991
+2024,codigo_postal,38010,38010-Av. Principes de España,Santa Cruz de Tenerife,38038,1498.0,8615.0,0.1738827626233314
+2024,codigo_postal,38023-resto,Resto,San Cristóbal de la Laguna,38023,492.0,3054.0,0.16110019646365423
+2024,codigo_postal,38038-resto,Resto,Santa Cruz de Tenerife,38038,767.0,4591.0,0.16706599869309519
+2024,codigo_postal,38107,38107-El Sobradillo-La Gallega-El Pilar,Santa Cruz de Tenerife,38038,3411.0,15111.0,0.2257296009529482
+2024,codigo_postal,38108,38108-Guajara- El Cardona,San Cristóbal de la Laguna,38023,2420.0,13266.0,0.1824212271973466
+2024,codigo_postal,38111,38111-Santa María Del Mar-Añaza,Santa Cruz de Tenerife,38038,1779.0,7809.0,0.22781406069919324
+2024,codigo_postal,38120,38120-San Andrés-Barranco del Cercado,Santa Cruz de Tenerife,38038,203.0,1060.0,0.19150943396226416
+2024,codigo_postal,38150,38150-El Pozo-Cardonera-las Cuevas-Valleseco,Santa Cruz de Tenerife,38038,143.0,814.0,0.17567567567567569
+2024,codigo_postal,38180,38180-Cueva Bermeja-Valle Crispín-Los Catalanes,Santa Cruz de Tenerife,38038,295.0,1416.0,0.20833333333333334
+2024,codigo_postal,38201,38201-Pza. del Adelantado-Catedral-Real Santuario del Santísimo Cristo de La Laguna,San Cristóbal de la Laguna,38023,491.0,2354.0,0.20858113848768053
+2024,codigo_postal,38202,38202-Pza. 18 de julio,San Cristóbal de la Laguna,38023,504.0,2270.0,0.22202643171806166
+2024,codigo_postal,38203,38203-El Coromoto,San Cristóbal de la Laguna,38023,441.0,2263.0,0.1948740609809987
+2024,codigo_postal,38204,38204-Calle Barcelona- Avenida Trinidad,San Cristóbal de la Laguna,38023,490.0,2320.0,0.21120689655172414
+2024,codigo_postal,38205,38205-Barrio Nuevo- Finca España,San Cristóbal de la Laguna,38023,1576.0,7465.0,0.21111855324849296
+2024,codigo_postal,38206,38206-Las Gavias,San Cristóbal de la Laguna,38023,1207.0,5382.0,0.22426607209215904
+2024,codigo_postal,38207,38207-La Verdellada,San Cristóbal de la Laguna,38023,471.0,2108.0,0.22343453510436434
+2024,codigo_postal,38208,38208-Vega Lagunera,San Cristóbal de la Laguna,38023,763.0,3750.0,0.20346666666666666
+2024,codigo_postal,38240,38240-Punta del Hidalgo,San Cristóbal de la Laguna,38023,239.0,1178.0,0.2028862478777589
+2024,codigo_postal,38250,38250-Bajamar,San Cristóbal de la Laguna,38023,316.0,1593.0,0.19836785938480853
+2024,codigo_postal,38260,38260-Tejina,San Cristóbal de la Laguna,38023,613.0,3405.0,0.18002936857562407
+2024,codigo_postal,38270,38270-Valle Guerra,San Cristóbal de la Laguna,38023,422.0,2521.0,0.16739389131297105
+2024,codigo_postal,38291,38291-Mina- Los Baldíos,San Cristóbal de la Laguna,38023,219.0,1081.0,0.20259019426456984
+2024,codigo_postal,38293,38293-Las Mercedes,San Cristóbal de la Laguna,38023,295.0,1523.0,0.19369665134602757
+2024,codigo_postal,38296,38296-Geneto,San Cristóbal de la Laguna,38023,1035.0,4425.0,0.23389830508474577
+2024,codigo_postal,38297,38297-Los Rodeos,San Cristóbal de la Laguna,38023,201.0,1001.0,0.2007992007992008
+2024,codigo_postal,38320,38320-Barrio Nuevo de Ofra- Barrio de la Candelaria,San Cristóbal de la Laguna,38023,2428.0,12018.0,0.20203028790148111
+2024,codigo_postal,38330,38330-Guamasa- El Boquerón,San Cristóbal de la Laguna,38023,338.0,1881.0,0.1796916533758639
+2024,codigo_postal,39001,39001-Centro-Ayuntamiento,Santander,39075,873.0,5266.0,0.16578047854158753
+2024,codigo_postal,39002,39002-Centro-Ayuntamiento,Santander,39075,212.0,1570.0,0.13503184713375796
+2024,codigo_postal,39003,39003-Centro,Santander,39075,658.0,4270.0,0.1540983606557377
+2024,codigo_postal,39004,39004-Puerto Chico,Santander,39075,571.0,3964.0,0.14404641775983854
+2024,codigo_postal,39005,39005-El Sardinero-Los Pinares,Santander,39075,1055.0,7491.0,0.1408356694700307
+2024,codigo_postal,39006,39006-San Martín-San Roque,Santander,39075,1114.0,7092.0,0.15707839819514946
+2024,codigo_postal,39007,39007-San Fernando-General Dávila,Santander,39075,969.0,5851.0,0.1656127157750812
+2024,codigo_postal,39008,39008-Cuatro Caminos-Numancia-San Fernando,Santander,39075,1110.0,6263.0,0.1772313587737506
+2024,codigo_postal,39009,39009-Barrio Pesquero (Castilla-Hermida),Santander,39075,1112.0,7150.0,0.15552447552447551
+2024,codigo_postal,39010,39010-Cuatro Caminos-San Fernando,Santander,39075,845.0,5609.0,0.15065073988233196
+2024,codigo_postal,39011,39011-Peñacastillo-Alisal,Santander,39075,4011.0,19231.0,0.208569497166034
+2024,codigo_postal,39012,39012-La Pereda,Santander,39075,2819.0,14741.0,0.19123533003188387
+2024,codigo_postal,39075-resto,Resto,Santander,39075,551.0,3335.0,0.16521739130434782
+2024,codigo_postal,41001,41001-Casco Antiguo,Sevilla,41091,550.0,5121.0,0.10740089826205819
+2024,codigo_postal,41002,41002-Casco Antiguo,Sevilla,41091,1382.0,8680.0,0.15921658986175116
+2024,codigo_postal,41003,41003-Casco Antiguo-Cerro-Amate-Nervión-S.Pablo-Sta.Justa,Sevilla,41091,3013.0,17857.0,0.16872934983479868
+2024,codigo_postal,41004,41004-Casco Antiguo-Este-Nervión-Sur,Sevilla,41091,704.0,5841.0,0.12052730696798493
+2024,codigo_postal,41005,41005-Nervión-Sur,Sevilla,41091,2521.0,16303.0,0.15463411642029073
+2024,codigo_postal,41006,41006-Bellavista-La Palmera-Casco Antiguo-Cerro-Amate-Sur,Sevilla,41091,4065.0,33336.0,0.12194024478041757
+2024,codigo_postal,41007,41007-Nervión-Norte-S.Pablo-Sta.Justa,Sevilla,41091,2168.0,15674.0,0.13831823401811918
+2024,codigo_postal,41008,41008-Macarena-Norte-S.Pablo-Sta.Justa,Sevilla,41091,5569.0,32148.0,0.1732300609680229
+2024,codigo_postal,41009,41009-Casco Antiguo-Macarena-Norte,Sevilla,41091,2341.0,16956.0,0.1380632224581269
+2024,codigo_postal,41010,41010-Los Remedios-Triana,Sevilla,41091,3371.0,22551.0,0.1494833931976409
+2024,codigo_postal,41011,41011-Los Remedios-Triana,Sevilla,41091,1731.0,13701.0,0.12634114298226407
+2024,codigo_postal,41012,41012-Bellavista-La Palmera-Sur,Sevilla,41091,1728.0,10091.0,0.1712417005252205
+2024,codigo_postal,41013,41013-Bellavista-La Palmera-Casco Antiguo-Nervión-Sur,Sevilla,41091,3283.0,23634.0,0.1389100448506389
+2024,codigo_postal,41014,41014-Bellavista-La Palmera,Sevilla,41091,1324.0,7100.0,0.18647887323943663
+2024,codigo_postal,41015,41015-Este-Macarena-Norte,Sevilla,41091,4121.0,24530.0,0.16799836934366083
+2024,codigo_postal,41016,41016-Bellavista-La Palmera-Cerro-Amate-Este,Sevilla,41091,746.0,6206.0,0.12020625201417982
+2024,codigo_postal,41017,41017-Torreblanca,Sevilla,41091,43.0,1267.0,0.03393843725335438
+2024,codigo_postal,41018,41018-Nervión-Sur,Sevilla,41091,1768.0,10474.0,0.16879893068550697
+2024,codigo_postal,41019,41019-Este-Norte-S. Pablo-Sta.Justa,Sevilla,41091,1509.0,10162.0,0.1484943908679394
+2024,codigo_postal,41020,41020-Este-Norte,Sevilla,41091,6550.0,33829.0,0.19362085784386177
+2024,codigo_postal,41038-resto,Resto,Dos Hermanas,41038,512.0,4587.0,0.11161979507303248
+2024,codigo_postal,41089,41089-Montequinto- Urb. Fuentequintillo,Dos Hermanas,41038,3350.0,17892.0,0.18723451822043372
+2024,codigo_postal,41091-resto,Resto,Sevilla,41091,2462.0,21958.0,0.11212314418435194
+2024,codigo_postal,41701,41701-El Arenal- La Pólvora -Barriada Juan de la Cosa-La Moneda-El Palmarillo,Dos Hermanas,41038,1914.0,13623.0,0.1404976877339793
+2024,codigo_postal,41702,41702-Ciudad Blanca- Los Montecillos-Costa del Sol-El Chaparral-Cerro Blanco,Dos Hermanas,41038,1872.0,15173.0,0.12337705134119818
+2024,codigo_postal,41703,41703-Urb. Casquero- La Motilla,Dos Hermanas,41038,842.0,5569.0,0.1511941102531873
+2024,codigo_postal,41704,41704-Urb. San Federico Echaguy,Dos Hermanas,41038,1877.0,9664.0,0.19422599337748345
+2024,codigo_postal,43001,43001-Eixample-Nou Eixample Sud,Tarragona,43148,711.0,6531.0,0.10886541111621498
+2024,codigo_postal,43002,43002-Nou Eixample Nord,Tarragona,43148,992.0,7883.0,0.12584041608524674
+2024,codigo_postal,43003,43003-Part Alta-Ubarnització Bon Sol-Eixample,Tarragona,43148,439.0,3902.0,0.11250640697078422
+2024,codigo_postal,43004,43004-Barris Maritims-El Serrallo,Tarragona,43148,490.0,4214.0,0.11627906976744186
+2024,codigo_postal,43005,43005-Nou Eixample Sud-Centro Comercial Parc Central-Hospital Juan XXIII,Tarragona,43148,1977.0,11331.0,0.17447709822610538
+2024,codigo_postal,43006,43006-Torreforta-La Granja-Camp Clar-Polígono Industrial Rio Claro,Tarragona,43148,1033.0,10827.0,0.09540962408792833
+2024,codigo_postal,43007,43007 Sant Pere i Sant Pau-Urbanització Llevantina-Cala Romana,Tarragona,43148,2253.0,14951.0,0.15069226138719818
+2024,codigo_postal,43008,43008-Ferran-Tamarit-La Mora,Tarragona,43148,166.0,1070.0,0.15514018691588785
+2024,codigo_postal,43100,43100-Bonavista,Tarragona,43148,305.0,3687.0,0.0827230810957418
+2024,codigo_postal,43123-resto,Resto,Reus,43123,91.0,1148.0,0.07926829268292683
+2024,codigo_postal,43130,43130-Sant Salvador,Tarragona,43148,388.0,3077.0,0.12609684757881054
+2024,codigo_postal,43148-resto,Resto,Tarragona,43148,188.0,1967.0,0.09557702084392476
+2024,codigo_postal,43201,43201-Centre,Reus,43123,520.0,5759.0,0.09029345372460497
+2024,codigo_postal,43202,43202-Barri Ample-Mare Molas-Poniente,Reus,43123,864.0,9005.0,0.09594669627984453
+2024,codigo_postal,43203,43203-Urbanització Sant Joan-La Fira-Parc de Sant Jordi,Reus,43123,577.0,5690.0,0.10140597539543059
+2024,codigo_postal,43204,43204-Llevant-Aeropuerto,Reus,43123,1120.0,11689.0,0.09581657969030713
+2024,codigo_postal,43205,43205-Juncosa-Misericordia,Reus,43123,1299.0,14850.0,0.08747474747474747
+2024,codigo_postal,43206,43206-El Pinar-Barri Gaudí-Institut Pere Mata- Sol-I-Vista,Reus,43123,652.0,5927.0,0.11000506158258816
+2024,codigo_postal,46001,46001-El Pilar,Valencia,46250,767.0,5770.0,0.13292894280762566
+2024,codigo_postal,46002,46002-El Centro,Valencia,46250,233.0,2097.0,0.1111111111111111
+2024,codigo_postal,46003,46003-Carmen,Valencia,46250,760.0,5875.0,0.12936170212765957
+2024,codigo_postal,46004,46004-Pla de Remei,Valencia,46250,517.0,4901.0,0.10548867578045297
+2024,codigo_postal,46005,46005-Gran Vía,Valencia,46250,1363.0,10119.0,0.13469710445696215
+2024,codigo_postal,46006,46006-Ruzafa,Valencia,46250,3568.0,25295.0,0.1410555445740265
+2024,codigo_postal,46007,46007-Patraix,Valencia,46250,3650.0,23841.0,0.15309760496623465
+2024,codigo_postal,46008,46008-Extramurs,Valencia,46250,2439.0,16024.0,0.152209186220669
+2024,codigo_postal,46009,46009-Marchalenes,Valencia,46250,3368.0,23986.0,0.14041524222463103
+2024,codigo_postal,46010,46010-Mestalla,Valencia,46250,2050.0,14208.0,0.14428490990990991
+2024,codigo_postal,46011,46011-Poblet Maritims,Valencia,46250,2493.0,16590.0,0.15027124773960218
+2024,codigo_postal,46012,46012-La Albufera,Valencia,46250,500.0,3826.0,0.13068478829064298
+2024,codigo_postal,46013,46013-Quatre,Valencia,46250,1648.0,11021.0,0.14953271028037382
+2024,codigo_postal,46014,46014-Barrio de La Luz,Valencia,46250,3470.0,21788.0,0.15926197907104828
+2024,codigo_postal,46015,46015-Campanar,Valencia,46250,3962.0,24124.0,0.16423478693417343
+2024,codigo_postal,46016,46016-Tavernes Blanques,Valencia,46250,223.0,1722.0,0.1295005807200929
+2024,codigo_postal,46017,46017-La Cruz Cubierto,Valencia,46250,3478.0,23676.0,0.14689981415779693
+2024,codigo_postal,46018,46018-La Luz,Valencia,46250,3674.0,26456.0,0.13887208950710614
+2024,codigo_postal,46019,46019-Torrefiel,Valencia,46250,2636.0,20029.0,0.131609166708273
+2024,codigo_postal,46020,46020-Benimaclet,Valencia,46250,2966.0,18135.0,0.16355114419630548
+2024,codigo_postal,46021,46021-Algirós,Valencia,46250,2815.0,18921.0,0.14877649172876697
+2024,codigo_postal,46022,46022-Ayora,Valencia,46250,4310.0,27744.0,0.15534890426758938
+2024,codigo_postal,46023,46023-La Crus Del Grao,Valencia,46250,2675.0,16716.0,0.1600263220866236
+2024,codigo_postal,46024,46024-Nazaret,Valencia,46250,951.0,6474.0,0.1468952734012975
+2024,codigo_postal,46025,46025-Benicalap,Valencia,46250,3091.0,19313.0,0.16004763630715063
+2024,codigo_postal,46026,46026-Malilla,Valencia,46250,2150.0,13259.0,0.16215400859793347
+2024,codigo_postal,46035,46035-Sant Pau-Benimanet,Valencia,46250,759.0,6368.0,0.11918969849246232
+2024,codigo_postal,46112,46112-Massarrochos-Santa Bárbara,Valencia,46250,210.0,1375.0,0.15272727272727274
+2024,codigo_postal,46250-resto,Resto,Valencia,46250,1983.0,18506.0,0.10715443639900572
+2024,codigo_postal,47001,47001-Centro-Paseo Isabel La Católica-Plaza España,Valladolid,47186,386.0,2950.0,0.13084745762711864
+2024,codigo_postal,47002,47002-Centro-Universidad-Plaza San Juan,Valladolid,47186,661.0,4371.0,0.15122397620681766
+2024,codigo_postal,47003,47003-Las Moreras-Rondilla-Hospital-Centro San Miguel,Valladolid,47186,1140.0,7558.0,0.15083355385022493
+2024,codigo_postal,47004,47004-Recoletos-San Andrés-Caño Argales,Valladolid,47186,1096.0,6641.0,0.1650353862370125
+2024,codigo_postal,47005,47005-Plaza Circular-Las Batallas,Valladolid,47186,1741.0,10698.0,0.16274069919611142
+2024,codigo_postal,47006,47006-Paseo Zorrilla-Cuatro de Marzo,Valladolid,47186,1040.0,7664.0,0.13569937369519833
+2024,codigo_postal,47007,47007-Campo Grande-Arco Ladrillo,Valladolid,47186,1764.0,11481.0,0.15364515286124902
+2024,codigo_postal,47008,47008-Parque Alameda-Covaresa,Valladolid,47186,3808.0,19568.0,0.1946034341782502
+2024,codigo_postal,47009,47009-La Overuela-Navabuena,Valladolid,47186,2699.0,14096.0,0.19147275822928492
+2024,codigo_postal,47010,47010-Rondilla-Santa Clara-Barrio España,Valladolid,47186,1964.0,12382.0,0.1586173477628816
+2024,codigo_postal,47011,47011-San Pablo-Barrio España-Barrio Belén-Pilarica,Valladolid,47186,2088.0,9920.0,0.21048387096774193
+2024,codigo_postal,47012,47012-Arcas Reales-Pajarillos,Valladolid,47186,2882.0,15834.0,0.18201338890994062
+2024,codigo_postal,47013,47013-Delicias,Valladolid,47186,2665.0,16289.0,0.1636073423782921
+2024,codigo_postal,47014,47014-Parquesol-Huerta Del Rey,Valladolid,47186,3984.0,22395.0,0.17789685197588748
+2024,codigo_postal,47015,47015-Villa Del Prado,Valladolid,47186,1249.0,4539.0,0.2751707424542851
+2024,codigo_postal,47016,47016-Parquesol,Valladolid,47186,375.0,1413.0,0.2653927813163482
+2024,codigo_postal,47186-resto,Resto,Valladolid,47186,1633.0,11315.0,0.14432169686257182
+2024,codigo_postal,50001,50001-Casco Viejo,Zaragoza,50297,795.0,6560.0,0.1211890243902439
+2024,codigo_postal,50002,50002-Las Fuentes,Zaragoza,50297,2850.0,24149.0,0.11801730920535011
+2024,codigo_postal,50003,50003-La Almozara,Zaragoza,50297,2942.0,23100.0,0.12735930735930737
+2024,codigo_postal,50004,50004-Centro-Paseo de La Independencia,Zaragoza,50297,1406.0,11906.0,0.11809171846128003
+2024,codigo_postal,50005,50005-Centro-Cortes de Aragón,Zaragoza,50297,1467.0,11251.0,0.1303884099191183
+2024,codigo_postal,50006,50006-Centro,Zaragoza,50297,1963.0,15121.0,0.1298194563851597
+2024,codigo_postal,50007,50007-Torrero-La Paz-San José,Zaragoza,50297,4849.0,37259.0,0.13014305268525725
+2024,codigo_postal,50008,50008-Centro- Paseo Sagasta,Zaragoza,50297,2621.0,23148.0,0.11322792465871781
+2024,codigo_postal,50009,50009-Universidad-Romareda,Zaragoza,50297,3681.0,22311.0,0.16498588140379186
+2024,codigo_postal,50010,50010-Parque Roma,Zaragoza,50297,2489.0,21837.0,0.11398085817648944
+2024,codigo_postal,50011,50011-Miralbueno,Zaragoza,50297,2733.0,17169.0,0.15918224707321335
+2024,codigo_postal,50012,50012-Oliver-Valdefierro-Casablanca,Zaragoza,50297,3114.0,19551.0,0.15927574037133652
+2024,codigo_postal,50013,50013-Cartuja Baja,Zaragoza,50297,2078.0,14612.0,0.14221188064604434
+2024,codigo_postal,50014,50014-Rabal,Zaragoza,50297,3850.0,22699.0,0.16961099607912242
+2024,codigo_postal,50015,50015-Parque Goya 1,Zaragoza,50297,3799.0,23857.0,0.15924047449385925
+2024,codigo_postal,50016,50016-Santa Isabel,Zaragoza,50297,1304.0,7831.0,0.16651768611926956
+2024,codigo_postal,50017,50017-Delicias,Zaragoza,50297,2622.0,23760.0,0.11035353535353536
+2024,codigo_postal,50018,50018-Parque Goya 2,Zaragoza,50297,5413.0,31466.0,0.1720269497235111
+2024,codigo_postal,50019,50019-Casablanca,Zaragoza,50297,3546.0,13876.0,0.25554914961083885
+2024,codigo_postal,50021,50021-Torrero-La Paz-Parque Venecia,Zaragoza,50297,1431.0,5154.0,0.2776484284051222
+2024,codigo_postal,50022,50022-Arcosur,Zaragoza,50297,802.0,3356.0,0.23897497020262218
+2024,codigo_postal,50059,50059-Montañana-Barrio Del Saso,Zaragoza,50297,251.0,1713.0,0.14652656158785757
+2024,codigo_postal,50120,50120-Monzalbarba,Zaragoza,50297,145.0,1100.0,0.1318181818181818
+2024,codigo_postal,50190,50190-Garrapinillos,Zaragoza,50297,249.0,2736.0,0.09100877192982457
+2024,codigo_postal,50194,50194-Movera-Torre Larraz,Zaragoza,50297,124.0,1233.0,0.10056772100567721
+2024,codigo_postal,50297-resto,Resto,Zaragoza,50297,891.0,7897.0,0.11282765607192605
+2024,codigo_postal,50620,50620-Casetas,Zaragoza,50297,420.0,3605.0,0.11650485436893204
+2024,codigo_postal,50720,50720-Cartuja Baja,Zaragoza,50297,152.0,1138.0,0.1335676625659051
+2024,codigo_postal,50820,50820-San Juan de Mozarrifar,Zaragoza,50297,222.0,1562.0,0.14212548015364918
+2024,municipio,12040,Castellón de la Plana/Castelló de la Plana,Castellón de la Plana/Castelló de la Plana,12040,12687.0,92800.0,0.1367133620689655
+2024,municipio,02003,Albacete,Albacete,02003,20164.0,91526.0,0.22030898323973516
+2024,municipio,03014,Alicante/Alacant,Alicante/Alacant,03014,23006.0,155437.0,0.14800851792044364
+2024,municipio,08015,Badalona,Badalona,08015,12737.0,107935.0,0.11800620743966277
+2024,municipio,08019,Barcelona,Barcelona,08019,89605.0,888510.0,0.10084861172074597
+2024,municipio,08205,Sant Cugat del Vallès,Sant Cugat del Vallès,08205,4546.0,48492.0,0.09374742225521736
+2024,municipio,11004,Algeciras,Algeciras,11004,10852.0,50881.0,0.21328197165936205
+2024,municipio,11012,Cádiz,Cádiz,11012,9085.0,53451.0,0.16996875643112383
+2024,municipio,28005,Alcalá de Henares,Alcalá de Henares,28005,14337.0,105537.0,0.1358480911907672
+2024,municipio,28006,Alcobendas,Alcobendas,28006,5613.0,57537.0,0.09755461702904218
+2024,municipio,28007,Alcorcón,Alcorcón,28007,12355.0,91345.0,0.13525644534457276
+2024,municipio,28022,Boadilla del Monte,Boadilla del Monte,28022,3869.0,32074.0,0.1206272993702064
+2024,municipio,35016,Palmas de Gran Canaria Las,Palmas de Gran Canaria Las,35016,27159.0,177555.0,0.15296105432119625
+2024,municipio,03065,Elche/Elx,Elche/Elx,03065,11213.0,106089.0,0.1056942755610855
+2024,municipio,04013,Almería,Almería,04013,15724.0,98898.0,0.15899209286335417
+2024,municipio,04079,Roquetas de Mar,Roquetas de Mar,04079,4960.0,53259.0,0.09312979965827371
+2024,municipio,06015,Badajoz,Badajoz,06015,11969.0,73172.0,0.16357349805936697
+2024,municipio,07040,Palma de Mallorca,Palma de Mallorca,07040,30727.0,217997.0,0.14095148098368326
+2024,municipio,08101,Hospitalet de Llobregat,Hospitalet de Llobregat,08101,14705.0,126793.0,0.1159764340302698
+2024,municipio,08121,Mataró,Mataró,08121,5409.0,61059.0,0.08858644917211222
+2024,municipio,08187,Sabadell,Sabadell,08187,10164.0,110222.0,0.09221389559253143
+2024,municipio,08245,Santa Coloma de Gramenet,Santa Coloma de Gramenet,08245,6169.0,54065.0,0.1141033940627023
+2024,municipio,08279,Terrassa,Terrassa,08279,11209.0,116516.0,0.09620138006797349
+2024,municipio,09059,Burgos,Burgos,09059,23723.0,110257.0,0.2151609421624024
+2024,municipio,11020,Jerez de la Frontera,Jerez de la Frontera,11020,11965.0,91633.0,0.1305752294479063
+2024,municipio,14021,Córdoba,Córdoba,14021,26555.0,156257.0,0.1699443864914852
+2024,municipio,15030,Coruña A,Coruña A,15030,20005.0,140650.0,0.14223249200142196
+2024,municipio,15078,Santiago de Compostela,Santiago de Compostela,15078,9408.0,55432.0,0.16972146052821474
+2024,municipio,17079,Girona,Girona,17079,5701.0,55286.0,0.10311833013782874
+2024,municipio,18087,Granada,Granada,18087,19242.0,117139.0,0.16426638438094912
+2024,municipio,21041,Huelva,Huelva,21041,11158.0,71211.0,0.15668927553327436
+2024,municipio,23050,Jaén,Jaén,23050,11708.0,57984.0,0.20191777041942605
+2024,municipio,24089,León,León,24089,13094.0,74411.0,0.17596860679200657
+2024,municipio,25120,Lleida,Lleida,25120,9303.0,73916.0,0.12585908328372747
+2024,municipio,26089,Logroño,Logroño,26089,18579.0,88931.0,0.2089147766245741
+2024,municipio,27028,Lugo,Lugo,27028,10694.0,55497.0,0.19269510063607043
+2024,municipio,28058,Fuenlabrada,Fuenlabrada,28058,12793.0,94912.0,0.1347880141604855
+2024,municipio,28065,Getafe,Getafe,28065,16134.0,103087.0,0.15650858013134536
+2024,municipio,28074,Leganés,Leganés,28074,13581.0,97186.0,0.13974234972115326
+2024,municipio,28079,Madrid,Madrid,28079,213168.0,1869390.0,0.11403078009404137
+2024,municipio,28080,Majadahonda,Majadahonda,28080,3622.0,36382.0,0.0995547248639437
+2024,municipio,28092,Móstoles,Móstoles,28092,13396.0,105665.0,0.1267780248899825
+2024,municipio,28106,Parla,Parla,28106,7014.0,58326.0,0.12025511778623599
+2024,municipio,28115,Pozuelo de Alarcón,Pozuelo de Alarcón,28115,4114.0,44507.0,0.09243489788123217
+2024,municipio,28123,Rivas-Vaciamadrid,Rivas-Vaciamadrid,28123,9138.0,55908.0,0.16344709165056878
+2024,municipio,28127,Las Rozas,Las Rozas,28127,5571.0,51722.0,0.10771045203201732
+2024,municipio,28134,San Sebastián de los Reyes,San Sebastián de los Reyes,28134,5665.0,50985.0,0.1111111111111111
+2024,municipio,28148,Torrejón de Ardoz,Torrejón de Ardoz,28148,8923.0,71905.0,0.12409429107850636
+2024,municipio,29067,Málaga,Málaga,29067,40162.0,266743.0,0.15056440094023085
+2024,municipio,29069,Marbella,Marbella,29069,6313.0,59852.0,0.10547684287910178
+2024,municipio,30016,Cartagena,Cartagena,30016,14076.0,98988.0,0.1421990544308401
+2024,municipio,30030,Murcia,Murcia,30030,31488.0,221539.0,0.14213298787121004
+2024,municipio,32054,Ourense,Ourense,32054,9679.0,60643.0,0.15960622000890456
+2024,municipio,33024,Gijón,Gijón,33024,24263.0,142814.0,0.16989230747685802
+2024,municipio,33044,Oviedo,Oviedo,33044,21107.0,123804.0,0.1704872217375852
+2024,municipio,35026,Telde,Telde,35026,7221.0,48478.0,0.14895416477577458
+2024,municipio,36057,Vigo,Vigo,36057,24408.0,152148.0,0.16042274627336542
+2024,municipio,37274,Salamanca,Salamanca,37274,12014.0,82098.0,0.14633730419742258
+2024,municipio,38023,San Cristóbal de la Laguna,San Cristóbal de la Laguna,38023,14961.0,74858.0,0.19985839856795534
+2024,municipio,38038,Santa Cruz de Tenerife,Santa Cruz de Tenerife,38038,18989.0,98377.0,0.19302275938481556
+2024,municipio,39075,Santander,Santander,39075,15900.0,91833.0,0.1731403743752246
+2024,municipio,41038,Dos Hermanas,Dos Hermanas,41038,10367.0,66508.0,0.15587598484392856
+2024,municipio,41091,Sevilla,Sevilla,41091,50949.0,337419.0,0.15099623909738338
+2024,municipio,43123,Reus,Reus,43123,5123.0,54068.0,0.09475105422800917
+2024,municipio,43148,Tarragona,Tarragona,43148,8942.0,69440.0,0.12877304147465438
+2024,municipio,46250,Valencia,Valencia,46250,62709.0,428159.0,0.14646194521194228
+2024,municipio,47186,Valladolid,Valladolid,47186,31175.0,179114.0,0.17405116294650336
+2024,municipio,50297,Zaragoza,Zaragoza,50297,58209.0,400957.0,0.14517516840958009

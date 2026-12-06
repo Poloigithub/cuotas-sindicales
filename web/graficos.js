@@ -170,35 +170,106 @@
   }
 
   /* ---------------------------------------------------------------- coropleta */
+  /* Coropleta con zoom (rueda, arrastre, pellizco y botones).
+   * o.escala: valores para calcular los cortes (por defecto, los del mapa)
+   * o.ajustar: encuadra los polígonos dibujados (para subconjuntos de una geometría nacional)
+   * o.vb: viewBox propio; o.canarias / o.foral: recuadro de Canarias y gris foral (mapas de España) */
   function mapa(id, geo, valores, o = {}) {
     const M = window.DATOS.mapa;
-    const svg = lienzo(id, M.ancho, M.alto);
-    const vs = Object.values(valores).map((d) => d.v).filter((v) => v != null).sort((a, b) => a - b);
-    // cortes por cuantiles (7 clases) para la rampa secuencial
+    const vb0 = o.vb || [0, 0, M.ancho, M.alto];
+    const c = document.getElementById(id);
+    c.innerHTML = "";
+    c.style.position = "relative";
+    const svg = el("svg", { viewBox: vb0.join(" "), role: "img", style: "touch-action:none;cursor:grab;background:var(--fondo)" }, c);
+    const g = el("g", {}, svg);
+    const vs = (o.escala || Object.values(valores).map((d) => d.v)).filter((v) => v != null).sort((a, b) => a - b);
+    // cortes por cuantiles (7 clases): más oscuro = tasa más alta
     const cortes = [1, 2, 3, 4, 5, 6].map((k) => vs[Math.floor((k / 7) * (vs.length - 1))]);
-    const clase = (v) => cortes.filter((c) => v > c).length + 1;
+    const clase = (v) => cortes.filter((q) => v > q).length + 1;
     const f = o.fmt || ((v) => num(v, 1) + " %");
+    const foral = o.foral !== false && !o.vb;
     for (const cod in geo) {
+      if (o.filtro && !o.filtro(cod)) continue;
       const d = valores[cod];
-      const fuera = M.fuera.includes(cod.slice(0, 2));
+      const fuera = foral && M.fuera.includes(cod.slice(0, 2));
       const fill = fuera || !d || d.v == null ? css("--sin-dato") : css(`--seq-${clase(d.v)}`);
-      const p = el("path", { d: geo[cod], fill, stroke: css("--fondo"), "stroke-width": o.borde ?? 0.6 }, svg);
-      const h = (ev) => mostrar(ev, fuera ? `<b>${d?.nombre || cod}</b><br>Régimen foral: sin datos` :
-        d ? `<b>${d.nombre}</b><br>${f(d.v)}${d.extra ? "<br>" + d.extra : ""}` : `Sin dato (secreto estadístico)`);
+      const p = el("path", { d: geo[cod], fill, stroke: "#ffffff", "stroke-width": o.borde ?? 0.6,
+        "vector-effect": "non-scaling-stroke" }, g);
+      const h = (ev) => { if (!arrastrando) mostrar(ev, fuera ? `<b>${d?.nombre || cod}</b><br>Régimen foral: sin datos` :
+        d ? `<b>${d.nombre}</b><br>${f(d.v)}${d.extra ? "<br>" + d.extra : ""}` : (o.sinDato ? o.sinDato(cod) : `Sin dato (secreto estadístico)`)); };
       p.addEventListener("mousemove", h);
       p.addEventListener("touchstart", h, { passive: true });
       p.addEventListener("mouseleave", ocultar);
     }
-    const c = M.caja_canarias;
-    el("rect", { x: c[0], y: c[1], width: c[2] - c[0], height: c[3] - c[1], fill: "none", class: "eje" }, svg);
+    if (o.canarias !== false && !o.vb && !o.ajustar) {
+      const k = M.caja_canarias;
+      el("rect", { x: k[0], y: k[1], width: k[2] - k[0], height: k[3] - k[1], fill: "none", class: "eje",
+        "vector-effect": "non-scaling-stroke" }, g);
+    }
+    let vb = vb0.slice();
+    if (o.ajustar) {
+      const bb = g.getBBox(), m = Math.max(bb.width, bb.height) * 0.03;
+      vb = [bb.x - m, bb.y - m, bb.width + 2 * m, bb.height + 2 * m];
+    }
+    const base = vb.slice();
+    const pon = () => svg.setAttribute("viewBox", vb.join(" "));
+    pon();
+    // ----- zoom y arrastre
+    const aSvg = (cx, cy) => { const r = svg.getBoundingClientRect();
+      return [vb[0] + ((cx - r.left) / r.width) * vb[2], vb[1] + ((cy - r.top) / r.height) * vb[3]]; };
+    const zoom = (factor, cx, cy) => {
+      const nw = Math.min(Math.max(vb[2] * factor, base[2] / 40), base[2]);
+      const f2 = nw / vb[2];
+      const [px, py] = cx == null ? [vb[0] + vb[2] / 2, vb[1] + vb[3] / 2] : aSvg(cx, cy);
+      vb = [px - (px - vb[0]) * f2, py - (py - vb[1]) * f2, vb[2] * f2, vb[3] * f2];
+      if (nw === base[2]) vb = base.slice();
+      pon();
+    };
+    svg.addEventListener("wheel", (e) => { e.preventDefault(); zoom(e.deltaY > 0 ? 1.25 : 0.8, e.clientX, e.clientY); }, { passive: false });
+    let arrastrando = false, ini = null, pinch = null;
+    const punteros = new Map();
+    svg.addEventListener("pointerdown", (e) => { punteros.set(e.pointerId, [e.clientX, e.clientY]);
+      ini = { x: e.clientX, y: e.clientY, vb: vb.slice() }; svg.setPointerCapture(e.pointerId); });
+    svg.addEventListener("pointermove", (e) => {
+      if (!punteros.has(e.pointerId)) return;
+      punteros.set(e.pointerId, [e.clientX, e.clientY]);
+      const r = svg.getBoundingClientRect();
+      if (punteros.size === 2) {
+        const [a, b] = [...punteros.values()];
+        const dist = Math.hypot(a[0] - b[0], a[1] - b[1]);
+        if (pinch) zoom(pinch / dist, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
+        pinch = dist;
+        return;
+      }
+      const dx = e.clientX - ini.x, dy = e.clientY - ini.y;
+      if (!arrastrando && Math.hypot(dx, dy) < 4) return;
+      arrastrando = true; ocultar(); svg.style.cursor = "grabbing";
+      vb[0] = ini.vb[0] - (dx / r.width) * vb[2];
+      vb[1] = ini.vb[1] - (dy / r.height) * vb[3];
+      pon();
+    });
+    const fin = (e) => { punteros.delete(e.pointerId); pinch = null; svg.style.cursor = "grab";
+      setTimeout(() => (arrastrando = false), 0);
+      if (punteros.size === 1) { const [p] = punteros.values(); ini = { x: p[0], y: p[1], vb: vb.slice() }; } };
+    svg.addEventListener("pointerup", fin);
+    svg.addEventListener("pointercancel", fin);
+    svg.addEventListener("dblclick", (e) => zoom(0.5, e.clientX, e.clientY));
+    const bot = document.createElement("div");
+    bot.className = "zoom";
+    bot.innerHTML = '<button type="button" aria-label="Acercar">+</button><button type="button" aria-label="Alejar">−</button><button type="button" aria-label="Ver todo">⟲</button>';
+    const [bm, bmenos, br] = bot.querySelectorAll("button");
+    bm.onclick = () => zoom(0.6);
+    bmenos.onclick = () => zoom(1 / 0.6);
+    br.onclick = () => { vb = base.slice(); pon(); };
+    c.append(bot);
     // leyenda de clases
     const lg = document.createElement("div");
     lg.className = "leyenda";
     const lims = [vs[0], ...cortes, vs[vs.length - 1]];
     lg.innerHTML = lims.slice(0, 7).map((a, i) =>
       `<span><i style="background:${css(`--seq-${i + 1}`)}"></i>${num(a, 1)}–${num(lims[i + 1], 1)}</span>`).join("") +
-      `<span><i style="background:${css("--sin-dato")}"></i>sin dato / foral</span>`;
-    document.getElementById(id).append(lg);
+      `<span><i style="background:${css("--sin-dato")}"></i>${o.etqSinDato || "sin dato / foral"}</span>`;
+    c.append(lg);
   }
 
   // redibuja todo si cambia el ancho de la ventana
