@@ -12,9 +12,9 @@
   }));
   const alVer = (id, f) => new IntersectionObserver((e, obs) => {
     if (e[0].isIntersecting) { obs.disconnect(); f(); } }, { rootMargin: "500px" }).observe(document.getElementById(id));
-  const pct = (v, d = 1) => (v == null ? "—" : n(v * 100, d) + " %");
+  const pct = (v, d = 1) => (v == null ? "—" : n(v * 100, d) + "\u00a0%");
   const mill = (v) => n(v / 1e6, 2) + " M";
-  const ent = (v) => (v == null ? "—" : Math.round(v).toLocaleString("es-ES"));
+  const ent = (v) => (v == null ? "—" : Math.round(v).toLocaleString("es-ES", { useGrouping: "always" }));
   const serie = (rows, campo, f = (v) => v) => rows.map((r) => [r["año"], r[campo] == null ? null : f(r[campo])]);
 
   // 1. cuántos
@@ -192,6 +192,25 @@
       G.registrar(() => G.mapa("g-cs-mun", window.GEO_MUN, valsM, { filtro: (k) => k.startsWith("12"), ajustar: true,
         escala: escM, borde: 0.6, etqSinDato: "secreto estadístico" }));
     }));
+    // tabla de municipios de la provincia: buscador y orden por columna
+    {
+      const filas = (D.municipios_ultimo || []).filter((r) => r.codigo.startsWith("12") && r.tasa != null);
+      const t = document.getElementById("t-cs-mun"), tb = t.querySelector("tbody"), q = document.getElementById("buscar-cs-mun");
+      let clave = "tasa", asc = false;
+      const pintaT = () => {
+        const k = q.value.trim().toLowerCase();
+        const f = filas.filter((r) => !k || r.nombre.toLowerCase().includes(k)).sort((a, b) => {
+          const d = clave === "nombre" ? a.nombre.localeCompare(b.nombre, "es") : a[clave] - b[clave];
+          return asc ? d : -d; });
+        tb.innerHTML = f.map((r) => `<tr><td>${r.nombre}</td><td>${pct(r.tasa)}</td><td>${ent(r.declaraciones_cuota)}</td><td>${ent(r.declaraciones_trabajo)}</td><td>${r.media_cuota == null ? "—" : n(r.media_cuota, 0) + "\u00a0€"}</td></tr>`).join("");
+        t.querySelectorAll("th").forEach((th) => th.setAttribute("aria-sort", th.dataset.k === clave ? (asc ? "ascending" : "descending") : "none"));
+      };
+      t.querySelectorAll("th").forEach((th) => th.addEventListener("click", () => {
+        if (clave === th.dataset.k) asc = !asc; else { clave = th.dataset.k; asc = clave === "nombre"; }
+        pintaT(); }));
+      q.addEventListener("input", pintaT);
+      pintaT();
+    }
     const b = document.getElementById("buscar-cp");
     b.value = "Castelló";
     pinta(b.value);

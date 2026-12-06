@@ -91,3 +91,9 @@ footer { font-size: 13px; color: var(--texto-2); margin-top: 50px; }
 .mapa-ayuda { font-size: 12.5px; color: var(--texto-2); margin: 2px 0 0; }
 #t-modelo td .nota { display: block; margin: 0; white-space: nowrap; font-size: 12px; }
 .grafico svg.mapa { overflow: hidden; border: 1px solid var(--linea); border-radius: 6px; }
+table.ordenable th { cursor: pointer; user-select: none; }
+table.ordenable th[aria-sort="ascending"]::after { content: " ▲"; font-size: 10px; }
+table.ordenable th[aria-sort="descending"]::after { content: " ▼"; font-size: 10px; }
+#d-cs-mun table { font-variant-numeric: tabular-nums; }
+.tabla-scroll { overflow-x: auto; }
+#t-cs-mun td:not(:first-child), #t-cs-mun th:not(:first-child) { white-space: nowrap; }

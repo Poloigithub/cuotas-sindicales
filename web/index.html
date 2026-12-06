@@ -7,7 +7,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796587638">
+<link rel="stylesheet" href="estilos.css?v=1796587910">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -220,6 +220,16 @@
 <div class="grafico" id="g-cs-mun"></div>
 <p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
 <p class="nota">AEAT, IRPF por municipios, 2024 (solo sindicatos). Hay dato para 93 de los 135 municipios; en gris, secreto estadístico (municipios pequeños). Escala propia de la provincia.</p>
+<details id="d-cs-mun"><summary>Ver la tabla con los datos de los municipios</summary>
+<p><input class="buscador" id="buscar-cs-mun" type="search" placeholder="Buscar municipio…" aria-label="Buscar municipio de Castellón"></p>
+<div class="tabla-scroll">
+<table class="datos ordenable" id="t-cs-mun">
+<thead><tr><th data-k="nombre">Municipio</th><th data-k="tasa">% con cuota</th><th data-k="declaraciones_cuota">Con cuota</th><th data-k="declaraciones_trabajo">Con trabajo</th><th data-k="media_cuota">Cuota media</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<p class="nota">Pulsa una cabecera para ordenar. «Con cuota»: declaraciones que deducen cuota sindical; «con trabajo»: declaraciones con rentas del trabajo. Solo los municipios con dato; los demás están bajo secreto estadístico. AEAT, IRPF por municipios, 2024 (solo sindicatos).</p>
+</details>
 </section>
 
 <section id="explicacion">
@@ -312,9 +322,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796587638"></script>
-<script src="geo_provincias.js?v=1796587638"></script>
-<script src="graficos.js?v=1796587638"></script>
-<script src="app.js?v=1796587638"></script>
+<script src="datos.js?v=1796587910"></script>
+<script src="geo_provincias.js?v=1796587910"></script>
+<script src="graficos.js?v=1796587910"></script>
+<script src="app.js?v=1796587910"></script>
 </body>
 </html>
