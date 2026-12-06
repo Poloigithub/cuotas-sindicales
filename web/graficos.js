@@ -48,11 +48,11 @@
     for (let v = Math.ceil(min / m) * m; v <= max + 1e-9; v += m) out.push(+v.toFixed(10));
     return out;
   }
-  function leyenda(id, nombres) {
+  function leyenda(id, nombres, colores) {
     const c = document.getElementById(id);
     const l = document.createElement("div");
     l.className = "leyenda";
-    l.innerHTML = nombres.map((n, i) => `<span><i style="background:${color(i)}"></i>${n}</span>`).join("");
+    l.innerHTML = nombres.map((n, i) => `<span><i style="background:${color(colores ? colores[i] : i)}"></i>${n}</span>`).join("");
     c.prepend(l);
   }
 
@@ -71,17 +71,25 @@
       texto(svg, m.l - 6, Y(t) + 4, fy(t), { "text-anchor": "end" });
     }
     const paso = xs.length > 8 ? 2 : 1;
-    xs.forEach((x, i) => { if (i % paso === 0 || i === xs.length - 1) texto(svg, X(x), H - 8, x, { "text-anchor": "middle" }); });
+    xs.forEach((x, i) => { if ((xs.length - 1 - i) % paso === 0) texto(svg, X(x), H - 8, x, { "text-anchor": "middle" }); });
+    const finales = series.map((s) => { const p = s.puntos.filter((q) => q[1] != null); return p.length ? p[p.length - 1][1] : null; });
+    const auto = series.map((s, i) => {
+      if (s.dy != null || series.length !== 2 || finales[0] == null || finales[1] == null) return s.dy || 0;
+      const sep = Math.abs(Y(finales[0]) - Y(finales[1]));
+      if (sep >= 14) return 0;
+      const arriba = finales[i] >= finales[1 - i];
+      return arriba ? -(14 - sep) / 2 - 1 : (14 - sep) / 2 + 1;
+    });
     series.forEach((s, i) => {
       const pts = s.puntos.filter((p) => p[1] != null);
       el("path", { d: "M" + pts.map((p) => `${X(p[0])},${Y(p[1])}`).join("L"), fill: "none",
         stroke: color(s.color ?? i), "stroke-width": 2, "stroke-linejoin": "round" }, svg);
       const u = pts[pts.length - 1];
       if (u && o.etiquetaFinal !== false) {
-        texto(svg, X(u[0]) + 6, Y(u[1]) + 4 + (s.dy || 0), fy(u[1]), { class: "etq-valor" });
+        texto(svg, X(u[0]) + 6, Y(u[1]) + 4 + auto[i], (o.fmtFinal || fy)(u[1]), { class: "etq-valor" });
       }
     });
-    if (series.length > 1) leyenda(id, series.map((s) => s.nombre));
+    if (series.length > 1) leyenda(id, series.map((s) => s.nombre), series.map((s, i) => s.color ?? i));
     // capa de hover: línea vertical + puntos + tooltip
     const g = el("g", { opacity: 0 }, svg);
     const vl = el("line", { y1: m.t, y2: H - m.b, class: "eje" }, g);

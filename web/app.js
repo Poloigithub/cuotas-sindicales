@@ -85,7 +85,7 @@
     const sec = document.getElementById("municipios");
     const cargar = () => {
       const s = document.createElement("script");
-      s.src = "geo_municipios.js?v=1796576969";
+      s.src = "geo_municipios.js?v=1796579154";
       s.onload = () => {
         const vals = {};
         mun.forEach((r) => { vals[r.codigo] = { v: r.tasa == null ? null : r.tasa * 100, nombre: r.nombre,
@@ -106,6 +106,43 @@
     };
     pinta();
     document.getElementById("buscar-mun").addEventListener("input", (e) => pinta(e.target.value));
+  }
+
+  // 8b. serie por comunidad: una comunidad frente al régimen común
+  if (D.serie_ccaa) {
+    const sc = D.serie_ccaa;
+    const nombres = [...new Set(sc.filter((r) => r.codigo !== "00").map((r) => r.nombre))].sort((a, b) => a.localeCompare(b, "es"));
+    const pinta = (nom) => {
+      const s1 = sc.filter((r) => r.nombre === nom).map((r) => [r["año"], r.tasa * 100]);
+      const s0 = sc.filter((r) => r.codigo === "00").map((r) => [r["año"], r.tasa * 100]);
+      const max = Math.max(...sc.map((r) => r.tasa * 100)) * 1.05;
+      G.lineas("g-serie-ccaa", [{ nombre: nom, puntos: s1 }, { nombre: "Régimen común", puntos: s0, color: 2 }],
+        { ymin: 0, ymax: Math.min(max, 25), fmt: (v) => n(v, 0) + " %", fmtTip: (v) => n(v, 1) + " %", fmtFinal: (v) => n(v, 1) + " %" });
+    };
+    const sel = document.getElementById("s-ccaa");
+    sel.innerHTML = nombres.map((x) => `<option${x.startsWith("Comunitat") ? " selected" : ""}>${x}</option>`).join("");
+    sel.addEventListener("change", () => pinta(sel.value));
+    G.registrar(() => pinta(sel.value));
+  }
+
+  // 10. códigos postales (línea combinada)
+  if (D.cp_ultimo) {
+    const cps = D.cp_ultimo.filter((r) => r.tasa_combinada != null).sort((a, b) => a.codigo.localeCompare(b.codigo));
+    const tb = document.querySelector("#t-cp tbody");
+    const pinta = (q = "") => {
+      const k = q.trim().toLowerCase();
+      const f = cps.filter((r) => r.codigo.startsWith(k) || (r.municipio || "").toLowerCase().includes(k)).slice(0, 60);
+      tb.innerHTML = f.map((r) => `<tr><td>${r.codigo.replace("-resto", " (resto)")}</td><td>${(r.municipio || "").replace(/-\d{5}$/, "").replace(/^.*\//, "")}</td><td>${pct(r.tasa_combinada)}</td><td>${ent(r.declaraciones_cuotas)}</td><td>${ent(r.declaraciones_trabajo)}</td></tr>`).join("");
+    };
+    const cas = cps.filter((r) => r.codigo.startsWith("12") && /Castell/.test(r.municipio || ""));
+    G.registrar(() => G.columnas("g-castello", cas.map((r) => ({
+      etq: r.codigo.endsWith("-resto") ? "Resto" : r.codigo, v: r.tasa_combinada * 100,
+      tip: `<b>${r.codigo.replace("-resto", " (resto)")}</b><br>${pct(r.tasa_combinada)}<br>${ent(r.declaraciones_cuotas)} de ${ent(r.declaraciones_trabajo)} declaraciones` })),
+      { fmt: (v) => n(v, 1), alto: 240 }));
+    const b = document.getElementById("buscar-cp");
+    b.value = "Castelló";
+    pinta(b.value);
+    b.addEventListener("input", (e) => pinta(e.target.value));
   }
 
   function botones(id, valores, f) {

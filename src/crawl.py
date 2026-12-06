@@ -150,7 +150,8 @@ def _wanted_irpf(section: str, text: str) -> str | None:
     return None
 
 
-def crawl_irpf(y0: int, y1: int, solo_total: bool = False):
+def crawl_irpf(y0: int, y1: int, solo_total: bool = False, tags=None, variantes: int = 60):
+    """`tags` restringe las tablas; `variantes=1` descarga solo la página inicial (tipo «Total»)."""
     man = Manifest("irpf")
     for year in range(y0, y1 + 1):
         base = BASE + f"irpf/{year}/"
@@ -162,6 +163,8 @@ def crawl_irpf(y0: int, y1: int, solo_total: bool = False):
             if a["href"].startswith("mapa") and lab and not lab.isdigit():
                 ccaa.append((lab, base + a["href"]))
         ccaa = list(dict.fromkeys(ccaa))
+        if tags is not None:
+            ccaa = [c for c in ccaa if c[0] != "Total"]
         if solo_total:
             ccaa = [c for c in ccaa if c[0] == "Total"]
         for name, url in ccaa:
@@ -169,12 +172,12 @@ def crawl_irpf(y0: int, y1: int, solo_total: bool = False):
             found = {}
             for sec, text, href in _sections(m):
                 tag = _wanted_irpf(sec, text)
-                if tag:
+                if tag and (tags is None or tag in tags):
                     found.setdefault(tag, []).append((text, base + href))
             print(year, name, {k: len(v) for k, v in found.items()}, flush=True)
             for tag, links in found.items():
                 for text, href in links:
-                    for u, title in closure(href, base, limit=60):
+                    for u, title in closure(href, base, limit=variantes):
                         man.add(fuente="irpf", año=year, ambito=name, tabla=tag,
                                 enlace=text, url=u, titulo=title)
 
@@ -184,13 +187,13 @@ CP_TABLES = ["Datos económicos y tributarios", "Renta bruta y Renta disponible 
              "Composición Renta Bruta", "Situación familiar"]
 
 
-def crawl_codpostal(year: int, municipios: list[str] | None = None, tramos=True):
+def crawl_codpostal(year: int, municipios: list[str] | None = None, tramos=True, tablas=None):
     man = Manifest("codpostal")
     base = BASE + f"irpfCodPostal/{year}/"
     home = soup(base + "home.html")
     for a in home.find_all("a", href=True):
         text = a.get_text(" ", strip=True)
-        if text not in CP_TABLES:
+        if text not in (tablas or CP_TABLES):
             continue
         print(year, text, flush=True)
         start = base + a["href"]
@@ -257,6 +260,11 @@ if __name__ == "__main__":
         crawl_irpf(int(sys.argv[2]), int(sys.argv[3]), solo_total=True)
     elif cmd == "codpostal":
         crawl_codpostal(int(sys.argv[2]))
+    elif cmd == "irpf_ccaa":  # serie por comunidad: solo cuota sindical y denominador
+        crawl_irpf(int(sys.argv[2]), int(sys.argv[3]),
+                   tags={"tramos_sindicatos", "tramos_ingresos_computables"}, variantes=1)
+    elif cmd == "codpostal_total":  # último año, sin tramos, solo la tabla principal
+        crawl_codpostal(int(sys.argv[2]), tramos=False, tablas=["Datos económicos y tributarios"])
     elif cmd == "castello2023":
         crawl_codpostal(2023, municipios=["Castelló de la Plana"], tramos=False)
     elif cmd == "municipios":

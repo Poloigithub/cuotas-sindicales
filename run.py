@@ -13,10 +13,10 @@ PY = sys.executable
 
 DESCARGA = [
     ["src/contexto.py"],
-    ["src/crawl.py", "irpf", "2013", "2024"],
+    ["src/crawl.py", "irpf_total", "2013", "2024"],
+    ["src/crawl.py", "irpf_ccaa", "2013", "2024"],
     ["src/crawl.py", "castello2023"],
-    ["src/crawl.py", "codpostal", "2024"],
-    ["src/crawl.py", "municipios", "2024"],
+    ["src/crawl.py", "codpostal_total", "2024"],
     ["src/crawl.py", "mercado", "2013", "2024"],
 ]
 PROCESADO = [

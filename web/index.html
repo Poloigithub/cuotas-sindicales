@@ -6,7 +6,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796576969">
+<link rel="stylesheet" href="estilos.css?v=1796579154">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -19,6 +19,7 @@
   <a href="#nacionalidad">7. Nacionalidad</a>
   <a href="#territorio">8. Comunidades y provincias</a>
   <a href="#municipios">9. Municipios</a>
+  <a href="#cp">10. Códigos postales</a>
   <a href="#metodo">Metodología</a>
 </nav>
 <main>
@@ -34,6 +35,7 @@
   <li><b>Las mujeres la deducen tanto o más que los hombres.</b> En 2013 los hombres iban dos puntos por delante; en 2021 se igualan y desde 2022 las mujeres están por encima (10,7 % frente a 10,3 % en 2024), aunque pagan una cuota media más baja.</li>
   <li><b>Las personas extranjeras casi no aparecen:</b> el 2,5 % de sus declaraciones deduce cuota, frente al 10,8 % de las de nacionalidad española.</li>
   <li><b>Norte alto, Mediterráneo y Madrid bajos.</b> Cantabria, La Rioja, Asturias y Castilla y León están en el 14 % o más; Cataluña (7,7 %) y Madrid (8,9 %) son las comunidades más bajas. Burgos (17,1 %) y Palencia (16,5 %) encabezan las provincias; Girona (5,5 %) es la última.</li>
+  <li><b>El mapa es estable desde 2013.</b> Solo Asturias y Aragón bajan más de un punto, y Castilla y León es la única comunidad que sube claramente.</li>
   <li><b>La cuota media es de 148 € al año</b>, y en euros constantes es más baja que hace diez años (156 € en 2013, a precios de 2024).</li>
 </ul>
 <div class="nota-metodo"><b>Cómo leer los datos.</b> La unidad es la <b>declaración</b>, no la persona: una declaración conjunta puede incluir dos cuotas. Solo cubre el <b>régimen fiscal común</b>: no incluye el País Vasco ni Navarra, que tienen Hacienda propia. Es un <b>mínimo</b>: no cuenta a quien no declara ni a quien no anota la cuota. «Tasa» = declaraciones con cuota sindical / declaraciones con rentas del trabajo, salvo que se diga otra cosa.</div>
@@ -143,6 +145,12 @@
 <p>Las provincias más altas son <b>Burgos (17,1 %), Palencia (16,5 %), La Rioja, Cantabria, Asturias y Valladolid</b>. Coinciden con territorios donde pesan la industria y el empleo público, aunque estos datos no permiten comprobar que esa sea la causa. Las más bajas son las <b>cuatro provincias catalanas</b> (Girona, 5,5 %; Barcelona, 8,0 %), Almería, Huesca, Alicante, Huelva y Madrid.</p>
 <p>La cuota media es más alta donde la tasa es más baja: 156 € en Cataluña y 154 € en Madrid y Murcia, frente a 142-146 € en Asturias, Cantabria, La Rioja y Castilla y León.</p>
 <div class="nota-metodo"><b>Cuidado con Cataluña.</b> Una tasa baja no implica por sí sola menos afiliación: puede influir también cómo se declara (asesorías, borrador) o el tipo de empleo. Las diferencias territoriales son asociaciones, no causas.</div>
+
+<h3 id="serie-ccaa">Evolución por comunidad</h3>
+<p id="txt-serie-ccaa">El mapa apenas cambia en doce años: las comunidades que estaban arriba en 2013 siguen arriba en 2024. Casi todas siguen la misma curva que el total (bajada hasta 2020 y recuperación después). Las excepciones: <b>Asturias</b> (del 16,7 % al 15,0 %) y <b>Aragón</b> (del 11,9 % al 10,5 %) pierden más de un punto, y <b>Castilla y León</b> es la única que sube claramente (del 12,8 % al 14,0 %). En número de declaraciones, <b>Canarias (+44 %) y Baleares (+43 %)</b> son las que más crecen, al ritmo de su empleo; Asturias apenas varía (+2 %).</p>
+<p><select class="buscador" id="s-ccaa" aria-label="Comunidad"></select></p>
+<div class="grafico" id="g-serie-ccaa"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF, tablas por comunidad, 2013-2024. Denominador: declaraciones con ingresos computables del trabajo. Ceuta y Melilla no tienen tablas propias en esta estadística (son el 0,5 % del total).</p>
 </section>
 
 <section id="municipios">
@@ -154,6 +162,23 @@
 <p><input class="buscador" id="buscar-mun" type="search" placeholder="Buscar municipio…" aria-label="Buscar municipio"></p>
 <table class="datos" id="t-mun">
 <thead><tr><th>Municipio (más de 5.000 declaraciones)</th><th>Tasa</th><th>Declaraciones con cuota</th><th>Cuota media</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+<section id="cp">
+<h2><span class="num">10.</span>Códigos postales</h2>
+<p class="entradilla" id="txt-cp">Foto fija de 2024: 879 códigos postales de los 68 municipios más grandes del régimen común. Busca el tuyo en la tabla.</p>
+<div class="nota-metodo"><b>Ojo: no es lo mismo.</b> En la estadística por código postal, la AEAT suma en una sola línea las cuotas a <b>sindicatos y a colegios profesionales</b>. Por eso esta tasa es más alta que la de las secciones anteriores y no se puede leer como afiliación sindical. Solo hay datos de los municipios grandes.</div>
+<p>Entre los municipios grandes, la línea combinada va del <b>8,9 % de Mataró</b> y el 9,2 % de Sabadell y Pozuelo de Alarcón al <b>22,0 % de Albacete</b>, el 21,5 % de Burgos y el 21,3 % de Algeciras. Dentro de una ciudad las diferencias son aún mayores: en Barcelona, los códigos del centro (08001, 08002) se quedan en el 5-6 %; en Logroño, Zaragoza, Valladolid o Albacete hay códigos postales por encima del 26 %.</p>
+<h3>Castelló de la Plana</h3>
+<p>En Castelló, el 13,7 % de las declaraciones con rentas del trabajo deduce cuota sindical o de colegio (12.687 declaraciones). La tasa solo sindical del municipio, con los Excel de la AEAT, es del 11,6 %: <b>los colegios añaden unos dos puntos</b>. El centro (12001) queda en el 10,2 %; los barrios de los códigos 12003, 12005 y 12006, en torno al 14,5 %; el Grau (12100), en el 12,4 %. Respecto a 2023 los valores apenas cambian.</p>
+<p class="titulo-graf">Castelló de la Plana: % con cuota sindical o de colegio, por código postal, 2024</p>
+<div class="grafico" id="g-castello"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF por código postal, 2024. «Resto»: declaraciones del municipio sin código postal asignado a los anteriores.</p>
+<p><input class="buscador" id="buscar-cp" type="search" placeholder="Código postal o municipio…" aria-label="Buscar código postal o municipio"></p>
+<table class="datos" id="t-cp">
+<thead><tr><th>CP</th><th>Municipio</th><th>% con cuota</th><th>Con cuota</th><th>Con trabajo</th></tr></thead>
 <tbody></tbody>
 </table>
 </section>
@@ -182,9 +207,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796576969"></script>
-<script src="geo_provincias.js?v=1796576969"></script>
-<script src="graficos.js?v=1796576969"></script>
-<script src="app.js?v=1796576969"></script>
+<script src="datos.js?v=1796579154"></script>
+<script src="geo_provincias.js?v=1796579154"></script>
+<script src="graficos.js?v=1796579154"></script>
+<script src="app.js?v=1796579154"></script>
 </body>
 </html>

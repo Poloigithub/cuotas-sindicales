@@ -40,13 +40,16 @@ def _proyectar(g: gpd.GeoDataFrame, tol: float):
         out = []
         for p in polys:
             for ring in [p.exterior, *p.interiors]:
+                if len(ring.coords) < 3:
+                    continue
                 pts = [f"{(x - x0) * k * esc:.1f},{(y1 - y) * esc:.1f}" for x, y in ring.coords]
                 out.append("M" + "L".join(pts) + "Z")
         return "".join(out)
 
     caja = [(-18.3 + DX - x0) * k * esc, (y1 - (29.5 + DY)) * esc,
             (-13.2 + DX - x0) * k * esc, (y1 - (27.5 + DY)) * esc]
-    return {r.id: path(r.geometry) for r in g.itertuples() if r.geometry is not None}, alto, caja
+    out = {r.id: path(r.geometry) for r in g.itertuples() if r.geometry is not None and not r.geometry.is_empty}
+    return {k: v for k, v in out.items() if v}, alto, caja
 
 
 def main():

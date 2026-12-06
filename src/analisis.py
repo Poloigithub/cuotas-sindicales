@@ -21,7 +21,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent))
 import estilo  # noqa: E402
-from territorio import ccaa_codigo, provincia_codigo  # noqa: E402
+from territorio import CCAA, ccaa_codigo, provincia_codigo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / "data" / "processed"
@@ -242,7 +242,7 @@ def _j(df: pd.DataFrame, cols) -> list[dict]:
     return json.loads(df[cols].to_json(orient="records", force_ascii=False))
 
 
-def exportar_web(e, t_tramo, sexo, nac, terr):
+def exportar_web(e, t_tramo, sexo, nac, terr, sc=None, cp=None):
     m = pd.read_csv(T / "marco_nacional.csv", index_col=0)
     datos = {
         "evolucion": _j(e.reset_index().rename(columns={"index": "año"}),
@@ -262,6 +262,13 @@ def exportar_web(e, t_tramo, sexo, nac, terr):
         datos["provincias"] = _j(terr[terr.nivel_territorial == "provincia"], k)
         y = int(terr.año.max())
         datos["municipios_ultimo"] = _j(terr[(terr.nivel_territorial == "municipio") & (terr.año == y)], k)
+    if sc is not None:
+        datos["serie_ccaa"] = _j(sc, ["año", "codigo", "nombre", "tasa", "media_cuota", "declaraciones_cuota"])
+    if cp is not None:
+        y = int(cp.año.max())
+        datos["cp_ultimo"] = _j(cp[(cp.año == y) & (cp.nivel_territorial == "codigo_postal")],
+                                ["año", "codigo", "nombre", "municipio", "tasa_combinada",
+                                 "declaraciones_cuotas", "declaraciones_trabajo"])
     W.mkdir(parents=True, exist_ok=True)
     (W / "datos.json").write_text(json.dumps(datos, ensure_ascii=False, allow_nan=False,
                                              default=lambda o: None).replace("NaN", "null"))
@@ -286,8 +293,94 @@ def main():
         terr = tasas_territoriales(x)
         fig_ccaa(terr)
         mapas(terr)
-    exportar_web(e, t, sexo, nac, terr)
+    sc = serie_ccaa(d)
+    if sc is not None:
+        fig_serie_ccaa(sc)
+    cp = codigos_postales()
+    if cp is not None:
+        fig_castello(cp)
+    exportar_web(e, t, sexo, nac, terr, sc, cp)
     print(e.round(3).to_string())
+
+
+# ------------------------------------------------- serie por comunidad (web)
+def serie_ccaa(d: pd.DataFrame) -> pd.DataFrame | None:
+    """Tasa por comunidad 2013–2024 desde las tablas web por CCAA (tramo «Total»)."""
+    q = d[(d.nivel_territorial.isin(["ccaa", "nacional"])) & (d.categoria == "Total")
+          & (d.desagregacion == "tramo_rendimiento|tipo_declaracion=Total")
+          & d.variable.isin(["cuota_sindical", "ingresos_computables_trabajo"])]
+    if (q.nivel_territorial == "ccaa").sum() == 0:
+        return None
+    p = q.pivot_table(index=["año", "nivel_territorial", "codigo", "nombre"], columns="variable",
+                      values="numero", aggfunc="first").reset_index()
+    imp = q[q.variable == "cuota_sindical"].set_index(["año", "codigo"]).importe
+    p["importe_cuota"] = p.set_index(["año", "codigo"]).index.map(imp)
+    p = p.rename(columns={"cuota_sindical": "declaraciones_cuota",
+                          "ingresos_computables_trabajo": "declaraciones_trabajo"})
+    p["tasa"] = p.declaraciones_cuota / p.declaraciones_trabajo
+    p["media_cuota"] = p.importe_cuota / p.declaraciones_cuota
+    p["nombre"] = p.codigo.map(CCAA).fillna(p.nombre)  # el nombre publicado cambia entre años
+    p.loc[p.nivel_territorial == "nacional", "nombre"] = "Régimen común"
+    p.to_csv(T / "serie_ccaa.csv", index=False)
+    return p
+
+
+def fig_serie_ccaa(p: pd.DataFrame):
+    y0, y1 = int(p.año.min()), int(p.año.max())
+    a = p[p.nivel_territorial == "ccaa"].pivot_table(index="nombre", columns="año", values="tasa") * 100
+    a = a[[y0, y1]].dropna().sort_values(y1)
+    fig, ax = plt.subplots(figsize=(8, 5.2))
+    for i, (n, r) in enumerate(a.iterrows()):
+        ax.plot([r[y0], r[y1]], [i, i], color=estilo.GRID, lw=2, zorder=1)
+    ax.scatter(a[y0], range(len(a)), color=estilo.SERIES[1], s=36, zorder=2, label=str(y0),
+               edgecolor="white", linewidth=1.5)
+    ax.scatter(a[y1], range(len(a)), color=estilo.SERIES[0], s=36, zorder=3, label=str(y1),
+               edgecolor="white", linewidth=1.5)
+    ax.set_yticks(range(len(a)), a.index)
+    ax.grid(axis="y", visible=False)
+    ax.legend(loc="lower right")
+    ax.set_title(f"% que deduce cuota sindical por comunidad, {y0} y {y1}")
+    estilo.pie(fig, f"{FUENTE_IRPF} (tablas por comunidad), {y0}–{y1}. {estilo.NOTA_RC} "
+               "Denominador: declaraciones con ingresos computables del trabajo.")
+    fig.subplots_adjust(bottom=0.13)
+    estilo.guardar(fig, F / "f10_ccaa_2013_2024")
+
+
+# ---------------------------------------------------------- códigos postales
+def codigos_postales() -> pd.DataFrame | None:
+    """Línea combinada sindicatos + colegios por código postal (no es afiliación)."""
+    f = P / "codpostal_largo.parquet"
+    if not f.exists():
+        return None
+    c = pd.read_parquet(f)
+    c = c[(c.categoria == "Total") & c.variable.isin(["cuota_sindical_y_colegios", "ingresos_integros_trabajo"])
+          & c.nivel_territorial.isin(["codigo_postal", "municipio"])]
+    p = c.pivot_table(index=["año", "nivel_territorial", "codigo", "nombre", "municipio"], columns="variable",
+                      values="numero", aggfunc="first").reset_index()
+    p = p.rename(columns={"cuota_sindical_y_colegios": "declaraciones_cuotas",
+                          "ingresos_integros_trabajo": "declaraciones_trabajo"})
+    p["tasa_combinada"] = p.declaraciones_cuotas / p.declaraciones_trabajo
+    p.to_csv(T / "codigos_postales.csv", index=False)
+    return p
+
+
+def fig_castello(cp: pd.DataFrame):
+    y = int(cp.año.max())
+    q = cp[(cp.año == y) & (cp.nivel_territorial == "codigo_postal")
+           & cp.municipio.str.contains("Castell") & cp.codigo.str.startswith("12")].sort_values("codigo")
+    if q.empty:
+        return
+    fig, ax = plt.subplots(figsize=(8, 3.6))
+    ax.bar(range(len(q)), q.tasa_combinada * 100, color=estilo.SERIES[0], width=0.6)
+    for i, v in enumerate(q.tasa_combinada * 100):
+        ax.text(i, v + 0.3, f"{v:.1f}", ha="center", fontsize=8.5)
+    ax.set_xticks(range(len(q)), ["Resto" if c.endswith("-resto") else c for c in q.codigo], fontsize=8.5)
+    ax.grid(axis="x", visible=False)
+    ax.set_title(f"Castelló de la Plana: % con cuota sindical o de colegio, por código postal, {y}")
+    estilo.pie(fig, f"Fuente: AEAT, Estadística por código postal, {y}. Sindicatos y colegios profesionales "
+               "sumados: no equivale a afiliación sindical.")
+    fig.subplots_adjust(bottom=0.2)
+    estilo.guardar(fig, F / "f11_castello_cp")
 
 
 # ---------------------------------------------------------------------- mapas

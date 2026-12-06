@@ -17,7 +17,8 @@ Fuentes: AEAT (Estadística de los declarantes del IRPF; estadística por munici
 9. **Colegios profesionales crecen más deprisa**: +40 % entre 2013 y 2024 (796.008 declaraciones), frente al +23 % de las cuotas sindicales.
 
 10. **Norte alto, Mediterráneo y Madrid bajos (2024).** Por comunidades, la tasa va del 7,7 % de Cataluña y el 8,9 % de Madrid al 15,8 % de La Rioja (Ceuta, 20,9 %). Por provincias, de Girona (5,5 %) a Burgos (17,1 %). Donde la tasa es baja, la cuota media es más alta (156 € en Cataluña).
-11. **Municipios: ciudades industriales arriba, coronas ricas abajo.** Entre los municipios con más de 20.000 declaraciones, Avilés (20,3 %), Algeciras (19,8 %) y Burgos (19,1 %) encabezan; Olot (3,5 %), Vic (3,9 %) y Pozuelo de Alarcón (4,1 %) cierran. Madrid capital, 7,8 %; Barcelona, 6,5 %.
+11. **El mapa es estable desde 2013.** Solo Asturias (−1,7 puntos) y Aragón (−1,4) bajan más de un punto; Castilla y León es la única que sube claramente (+1,2).
+12. **Municipios: ciudades industriales arriba, coronas ricas abajo.** Entre los municipios con más de 20.000 declaraciones, Avilés (20,3 %), Algeciras (19,8 %) y Burgos (19,1 %) encabezan; Olot (3,5 %), Vic (3,9 %) y Pozuelo de Alarcón (4,1 %) cierran. Madrid capital, 7,8 %; Barcelona, 6,5 %.
 
 ## 1. Marco: empleo, declaraciones y afiliación
 
@@ -193,7 +194,66 @@ Mapa interactivo: [outputs/mapas/municipios_2024.html](outputs/mapas/municipios_
 
 Grandes ciudades: Valladolid 14,5 %; Málaga 12,9 %; Sevilla 12,2 %; Zaragoza 11,7 %; Castelló de la Plana 11,6 %; Madrid 7,8 %; Barcelona 6,5 %. La mediana municipal es el 7,5 % (los municipios pequeños pesan igual que los grandes).
 
-**Pendiente:** la serie territorial 2013–2022 (tablas web de la AEAT por comunidad, en descarga) y los códigos postales de 2024.
+### Evolución por comunidad, 2013–2024
+
+Fuente distinta: tablas web de la Estadística de los declarantes del IRPF por comunidad (tramo «Total»). Denominador: declaraciones con ingresos computables del trabajo. Ceuta y Melilla no tienen tablas propias; las 15 comunidades suman el 99,5 % del total del régimen común en todos los años. La Comunitat Valenciana 2023 reproduce el dato de control (242.531).
+
+![Comunidades 2013 y 2024](outputs/figuras/f10_ccaa_2013_2024.png)
+
+*Fuente: AEAT, Estadística de los declarantes del IRPF, 2013–2024. Régimen común.*
+
+| Comunidad | 2013 | 2016 | 2020 | 2024 | Cambio (puntos) | Declaraciones con cuota, 2024/2013 |
+|---|---:|---:|---:|---:|---:|---:|
+| Asturias | 16,7 % | 15,9 % | 14,7 % | 15,0 % | −1,7 | +2 % |
+| Aragón | 11,9 % | 10,9 % | 10,5 % | 10,5 % | −1,4 | +6 % |
+| Madrid | 9,8 % | 9,0 % | 8,8 % | 8,9 % | −0,9 | +19 % |
+| Cataluña | 8,3 % | 7,9 % | 7,3 % | 7,7 % | −0,6 | +18 % |
+| Comunitat Valenciana | 10,4 % | 9,8 % | 9,4 % | 9,8 % | −0,6 | +25 % |
+| Murcia | 9,9 % | 9,0 % | 8,8 % | 9,4 % | −0,6 | +31 % |
+| Andalucía | 10,9 % | 10,2 % | 9,8 % | 10,4 % | −0,5 | +31 % |
+| Galicia | 11,8 % | 11,0 % | 10,6 % | 11,3 % | −0,5 | +16 % |
+| Cantabria | 15,6 % | 14,9 % | 14,7 % | 15,4 % | −0,2 | +22 % |
+| Canarias | 12,4 % | 11,6 % | 10,8 % | 12,2 % | −0,1 | +44 % |
+| Extremadura | 9,8 % | 9,4 % | 9,3 % | 9,8 % | 0,0 | +21 % |
+| La Rioja | 15,8 % | 14,3 % | 13,9 % | 15,8 % | 0,0 | +24 % |
+| Illes Balears | 9,4 % | 8,8 % | 8,8 % | 9,6 % | +0,1 | +43 % |
+| Castilla-La Mancha | 11,4 % | 10,8 % | 10,7 % | 11,6 % | +0,2 | +30 % |
+| Castilla y León | 12,8 % | 12,8 % | 13,1 % | 14,0 % | +1,2 | +27 % |
+| **Régimen común** | **10,7 %** | **10,1 %** | **9,7 %** | **10,2 %** | **−0,5** | **+23 %** |
+
+- **El mapa es estable:** el orden de 2013 y el de 2024 casi coinciden. La geografía de la cuota deducida es estructural.
+- **Casi todas siguen la curva del total**: bajada hasta 2020 y recuperación desde 2021.
+- **Asturias y Aragón** pierden más de un punto; **Castilla y León** es la única que sube claramente. Con estos datos no se puede saber si es por la afiliación o por el comportamiento declarativo.
+- En número, **Canarias y Baleares** crecen más del 40 %, en línea con su empleo.
+
+### Códigos postales (2024)
+
+Fuente: AEAT, Estadística de los declarantes del IRPF por código postal, 2024: 879 códigos postales de los 68 municipios más grandes. **Atención:** en esta estadística la AEAT suma en una sola línea las cuotas a sindicatos **y a colegios profesionales**, así que la tasa es más alta que la solo sindical y **no equivale a afiliación**. Tabla completa: `outputs/tablas/codigos_postales.csv`.
+
+- **Municipios grandes:** de Mataró (8,9 %), Sabadell y Pozuelo de Alarcón (9,2 %) a Albacete (22,0 %), Burgos (21,5 %) y Algeciras (21,3 %). Madrid, 11,4 %; Barcelona, 10,1 %.
+- **Dentro de las ciudades:** el centro de Barcelona (08002, 5,1 %; 08001, 5,5 %) frente a códigos de Zaragoza (50021, 27,8 %), Albacete (02008, 27,6 %) o Valladolid (47015, 27,5 %).
+
+### Castelló de la Plana
+
+![Castelló por código postal](outputs/figuras/f11_castello_cp.png)
+
+*Fuente: AEAT, IRPF por código postal, 2024. Sindicatos y colegios sumados.*
+
+| Código postal | 2023 | 2024 | Declaraciones con cuota (2024) | Con rentas del trabajo (2024) |
+|---|---:|---:|---:|---:|
+| 12001 | 10,4 % | 10,2 % | 401 | 3.937 |
+| 12002 | 10,9 % | 11,4 % | 639 | 5.586 |
+| 12003 | 14,2 % | 14,4 % | 1.693 | 11.742 |
+| 12004 | 13,7 % | 13,5 % | 2.481 | 18.419 |
+| 12005 | 14,3 % | 14,6 % | 2.493 | 17.070 |
+| 12006 | 14,3 % | 14,5 % | 3.601 | 24.794 |
+| 12100 (Grau) | 12,5 % | 12,4 % | 1.200 | 9.664 |
+| Resto | 9,5 % | 11,3 % | 179 | 1.588 |
+| **Municipio** | **13,5 %** | **13,7 %** | **12.687** | **92.800** |
+
+- Los datos de control de 2023 (Castelló 12.666 / 94.097 y los siete códigos postales) se reproducen exactamente (`tests/test_control.py`).
+- Solo sindicatos (Excel municipal), Castelló está en el 11,6 % en 2024: **los colegios profesionales añaden unos dos puntos**.
+- El centro (12001) es el código más bajo; 12003, 12005 y 12006 los más altos, en torno al 14,5 %.
 
 ## Métodos
 
