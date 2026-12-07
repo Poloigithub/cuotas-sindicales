@@ -60,7 +60,7 @@ Todos los ficheros están en `data/processed/`, en Parquet y CSV con el mismo co
 | `contexto_censo_municipios` | INE, Censo anual de población (tabla 69999) | último año (2024) | Ocupados por municipio (≥500 habitantes), actividad (agricultura, industria, construcción, servicios) y nacionalidad |
 | `data/manual/delegados_ccaa.csv` | Ministerio de Trabajo vía Portal de Transparencia, publicado por The Objective (20/04/2025) | mandatos 2021–2024 | Delegados sindicales por comunidad: recuento (7 comunidades) o índice delegados/población (4 más). Incompleto: faltan Asturias, Baleares, Castilla y León y Galicia |
 
-Tablas de resultados nuevas en `outputs/tablas/`: `denominador_190_ccaa`, `delegados_ccaa`, `descomposicion_ccaa` (tasa real y esperada por tramo y por nacionalidad), `municipios_explicativo`, `modelo_municipal`, `lisa_municipios`, `convergencia_ccaa`, `profundizar_resumen.json` y `cifras_clave.json` (las cifras que se insertan en la web).
+Tablas de resultados nuevas en `outputs/tablas/`: `denominador_190_ccaa`, `delegados_ccaa`, `descomposicion_ccaa` (tasa real y esperada por tramo y por nacionalidad), `municipios_explicativo`, `modelo_municipal`, `lisa_municipios`, `convergencia_ccaa`, `profundizar_resumen.json`, `concentracion_grupos`, `concentracion_distancia`, `concentracion_capital_provincia`, `concentracion_modelo`, `concentracion_resumen.json` (capitales, ciudades, entorno y resto; `src/concentracion.py`) y `cifras_clave.json` (las cifras que se insertan en la web).
 
 ## Avisos
 - **Régimen fiscal común**: no incluye el País Vasco ni Navarra.

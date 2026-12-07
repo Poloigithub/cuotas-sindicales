@@ -37,6 +37,7 @@ PROCESADO = [
     ["src/marco.py"],
     ["src/analisis.py"],
     ["src/profundizar.py"],
+    ["src/concentracion.py"],
     ["src/cifras.py"],
     ["src/web.py"],
     ["src/geo_cp.py"],

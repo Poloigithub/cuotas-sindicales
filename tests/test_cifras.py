@@ -18,7 +18,8 @@ P = ROOT / "data" / "processed"
 EN_INFORME = ["tasa_rc", "tasa_madrid", "tasa_cataluña", "tasa_rioja", "tasa_burgos", "tasa_girona",
               "tasa_30_60", "tasa_mujer", "tasa_hombre", "tasa_extranjero", "tasa_nacional",
               "asal_tasa_madrid", "asal_tasa_cataluña", "esp_tramo_madrid", "esp_tramo_cataluña",
-              "e20_t20_den19", "del_cataluña", "moran_eb", "se_pct_decl"]
+              "e20_t20_den19", "del_cataluña", "moran_eb", "se_pct_decl",
+              "conc_cap_cuota", "conc_g6_cuota", "conc_mod_capital", "conc_cs_cuota"]
 
 
 @pytest.fixture(scope="module")
@@ -79,3 +80,12 @@ def test_descomposicion_suma_nacional():
 def test_secreto_como_ausente():
     r = json.loads((T / "profundizar_resumen.json").read_text())["secreto"]
     assert 0 < r["pct_declaraciones_trabajo_en_se"] < 2
+
+
+def test_concentracion_reparto():
+    """Los grupos más el secreto suman el total, y cada municipio está en un solo grupo."""
+    r = json.loads((T / "concentracion_resumen.json").read_text())
+    g = pd.DataFrame(r["grupos"])
+    assert g.municipios.sum() == r["resumen"]["municipios"]
+    assert abs(g.pct_cuota.sum() + r["resumen"]["pct_cuota_secreto"] - 1) < 1e-4
+    assert abs(g.pct_trabajo.sum() - 1) < 1e-4

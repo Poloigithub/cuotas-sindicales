@@ -235,6 +235,43 @@
   }
 
   // 12-14. profundización: denominadores, composición, delegados, municipios, 2020, convergencia
+  // 15. concentración: capitales, ciudades y resto
+  const CO = D.concentracion;
+  if (CO) {
+    const gr = CO.grupos;
+    G.registrar(() => G.pares("g-conc-grupos", gr.map((r) => ({ etq: r.grupo, a: r.pct_trabajo * 100, b: r.pct_cuota * 100,
+      tip: `<b>${r.grupo}</b> (${ent(r.municipios)} municipios)<br>Declaraciones con rentas del trabajo: <b>${pct(r.pct_trabajo)}</b><br>Declaraciones con cuota: <b>${pct(r.pct_cuota)}</b> (${ent(r.cuota)})<br>Tasa: ${pct(r.tasa)}` })),
+      { margen: 200, min: 0, fmt: (v) => n(v, 1) + " %", ejeX: "% del total del régimen común",
+        nombres: ["Declaraciones con rentas del trabajo", "Declaraciones con cuota sindical"] }));
+    G.registrar(() => G.columnas("g-conc-dist", CO.distancia.map((r) => ({ etq: r.banda_km, v: r.tasa * 100,
+      tip: `<b>${r.banda_km}</b><br>${pct(r.tasa)}<br>${ent(r.municipios)} municipios, ${ent(r.cuota)} declaraciones con cuota` })),
+      { fmt: (v) => n(v, 1) + " %" }));
+    const cap = CO.capitales;
+    G.registrar(() => G.pares("g-conc-cap", cap.map((r) => ({ etq: r.provincia.replace(/\/.*$/, "").replace(/^(.*), (La|El|Las|Los|A|Illes)$/, "$2 $1"), a: r.tasa_resto * 100, b: r.tasa_capital * 100,
+      resalta: r.codigo === "12",
+      tip: `<b>${r.capital}</b><br>Capital: <b>${pct(r.tasa_capital)}</b><br>Resto de la provincia: <b>${pct(r.tasa_resto)}</b><br>La capital tiene el ${pct(r.pct_trabajo_en_capital, 0)} de las declaraciones con rentas del trabajo de la provincia y el ${pct(r.pct_cuota_en_capital, 0)} de las que deducen cuota` })),
+      { min: 0, fmt: (v) => n(v, 1) + " %", ejeX: "%", nombres: ["Resto de la provincia", "Capital"] }));
+    const NOMC = { d_grandes6: "Seis mayores ciudades", d_capital: "Otras capitales de provincia", d_ciudad: "Otras ciudades grandes",
+      d_0_10: "A menos de 10 km de una ciudad", d_10_25: "Entre 10 y 25 km", d_25_50: "Entre 25 y 50 km" };
+    const n0 = (v) => n(Math.abs(v) < 0.05 ? 0 : v, 1);
+    const cm = CO.modelo.coef, cel = (r) => `${n0(r.coef_pp)} <span class="nota">[${n0(r.ic95_inf)}; ${n0(r.ic95_sup)}]</span>`;
+    document.querySelector("#t-conc-modelo tbody").innerHTML = Object.keys(NOMC).map((v) =>
+      `<tr><td>${NOMC[v]}</td><td>${cel(cm.find((r) => r.variable === v && r.modelo === "solo_provincia"))}</td><td>${cel(cm.find((r) => r.variable === v && r.modelo === "con_controles"))}</td></tr>`).join("") +
+      `<tr><td>Municipios</td><td>${ent(CO.modelo.info.solo_provincia.n)}</td><td>${ent(CO.modelo.info.con_controles.n)}</td></tr>`;
+    const COLG = [...["--seq-7", "--seq-6", "--seq-4", "--seq-2"].map(css), "#f5f4f0"];
+    const cats = Object.fromEntries(gr.map((r, i) => [i, { color: COLG[i], etq: r.grupo }]));
+    alVer("concentracion", () => cargar("geo_municipios.js").then(() => {
+      const tasa = Object.fromEntries((D.municipios_ultimo || []).map((r) => [r.codigo, r]));
+      const vals = {};
+      for (const [k, [g, km, ci]] of Object.entries(CO.mun)) {
+        const t = tasa[k];
+        vals[k] = { v: g, nombre: t?.nombre || k,
+          extra: `${g >= 3 && ci != null ? `${km} km de ${CO.ciudades[ci]}<br>` : ""}Tasa: ${t ? pct(t.tasa) : "secreto estadístico"}` };
+      }
+      G.registrar(() => G.mapa("g-conc-mapa", window.GEO_MUN, vals, { categorias: cats, borde: 0.15, fmt: (v) => gr[v].grupo, etqSinDato: "foral" }));
+    }));
+  }
+
   const PR = D.profundizar;
   if (PR) {
     const den = PR.denominador.filas, rc = den.find((r) => r.codigo === "00");

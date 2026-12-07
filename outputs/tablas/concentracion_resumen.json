@@ -1,0 +1,919 @@
+{
+ "año": 2024,
+ "umbral_ciudad": 50000,
+ "umbral_grandes6": 250000,
+ "radio_corona": 25,
+ "resumen": {
+  "total_cuota": 2277763,
+  "total_trabajo": 22386687,
+  "cuota_secreto": 6492,
+  "pct_cuota_secreto": 0.00285016483277672,
+  "municipios": 7603,
+  "n_mitad_cuota": 80,
+  "n_mitad_trabajo": 103,
+  "n_75_cuota": 370,
+  "n_75_trabajo": 486,
+  "ciudades": 76,
+  "pct_cuota_ciudades": 0.4827486441741305,
+  "pct_trabajo_ciudades": 0.45126485218648027,
+  "tasa_ciudades": 0.10884494410940056,
+  "tasa_no_ciudades": 0.09592338478525775,
+  "pct_cuota_capitales": 0.36253815695487196,
+  "pct_trabajo_capitales": 0.33837231029316667,
+  "tasa_capitales": 0.10901282964369141,
+  "tasa_no_capitales": 0.09803005093557424,
+  "top10": [
+   {
+    "nombre": "Madrid",
+    "cuota_declarantes": 145244.0,
+    "trabajo_declarantes": 1869539.0,
+    "tasa": 0.0777
+   },
+   {
+    "nombre": "Barcelona",
+    "cuota_declarantes": 57949.0,
+    "trabajo_declarantes": 888599.0,
+    "tasa": 0.0652
+   },
+   {
+    "nombre": "Zaragoza",
+    "cuota_declarantes": 46762.0,
+    "trabajo_declarantes": 400969.0,
+    "tasa": 0.1166
+   },
+   {
+    "nombre": "València",
+    "cuota_declarantes": 46740.0,
+    "trabajo_declarantes": 428167.0,
+    "tasa": 0.1092
+   },
+   {
+    "nombre": "Sevilla",
+    "cuota_declarantes": 41124.0,
+    "trabajo_declarantes": 337432.0,
+    "tasa": 0.1219
+   },
+   {
+    "nombre": "Málaga",
+    "cuota_declarantes": 34442.0,
+    "trabajo_declarantes": 266751.0,
+    "tasa": 0.1291
+   },
+   {
+    "nombre": "Valladolid",
+    "cuota_declarantes": 25914.0,
+    "trabajo_declarantes": 179126.0,
+    "tasa": 0.1447
+   },
+   {
+    "nombre": "Palma",
+    "cuota_declarantes": 24799.0,
+    "trabajo_declarantes": 218004.0,
+    "tasa": 0.1138
+   },
+   {
+    "nombre": "Murcia",
+    "cuota_declarantes": 24087.0,
+    "trabajo_declarantes": 221543.0,
+    "tasa": 0.1087
+   },
+   {
+    "nombre": "Córdoba",
+    "cuota_declarantes": 22859.0,
+    "trabajo_declarantes": 156266.0,
+    "tasa": 0.1463
+   }
+  ],
+  "pct_cuota_top10": 0.20630767994738697
+ },
+ "grupos": [
+  {
+   "grupo": "Seis mayores ciudades",
+   "municipios": 6,
+   "cuota": 372261.0,
+   "trabajo": 4191457.0,
+   "trabajo_con_dato": 4191457.0,
+   "tasa": 0.08881,
+   "pct_cuota": 0.16343,
+   "pct_trabajo": 0.18723,
+   "indice": 0.8729
+  },
+  {
+   "grupo": "Otras capitales de provincia",
+   "municipios": 40,
+   "cuota": 453515.0,
+   "trabajo": 3383578.0,
+   "trabajo_con_dato": 3383578.0,
+   "tasa": 0.13403,
+   "pct_cuota": 0.19911,
+   "pct_trabajo": 0.15114,
+   "indice": 1.31734
+  },
+  {
+   "grupo": "Otras ciudades grandes",
+   "municipios": 30,
+   "cuota": 273811.0,
+   "trabajo": 2527290.0,
+   "trabajo_con_dato": 2527290.0,
+   "tasa": 0.10834,
+   "pct_cuota": 0.12021,
+   "pct_trabajo": 0.11289,
+   "indice": 1.06482
+  },
+  {
+   "grupo": "Entorno (< 25 km)",
+   "municipios": 1796,
+   "cuota": 655562.0,
+   "trabajo": 6240418.0,
+   "trabajo_con_dato": 6225369.0,
+   "tasa": 0.1053,
+   "pct_cuota": 0.28781,
+   "pct_trabajo": 0.27876,
+   "indice": 1.03498
+  },
+  {
+   "grupo": "Resto del territorio",
+   "municipios": 5731,
+   "cuota": 516122.0,
+   "trabajo": 6042051.0,
+   "trabajo_con_dato": 5926137.0,
+   "tasa": 0.08709,
+   "pct_cuota": 0.22659,
+   "pct_trabajo": 0.26989,
+   "indice": 0.85598
+  }
+ ],
+ "distancia": [
+  {
+   "banda_km": "La ciudad",
+   "municipios": 76,
+   "cuota": 1099587.0,
+   "trabajo": 10102325.0,
+   "tasa": 0.10884
+  },
+  {
+   "banda_km": "0–10 km",
+   "municipios": 321,
+   "cuota": 234530.0,
+   "trabajo": 2162907.0,
+   "tasa": 0.10843
+  },
+  {
+   "banda_km": "10–25 km",
+   "municipios": 1197,
+   "cuota": 421032.0,
+   "trabajo": 4062462.0,
+   "tasa": 0.10364
+  },
+  {
+   "banda_km": "25–50 km",
+   "municipios": 1895,
+   "cuota": 289939.0,
+   "trabajo": 3383127.0,
+   "tasa": 0.0857
+  },
+  {
+   "banda_km": "Más de 50 km",
+   "municipios": 1795,
+   "cuota": 226183.0,
+   "trabajo": 2543010.0,
+   "tasa": 0.08894
+  }
+ ],
+ "capitales": [
+  {
+   "codigo": "05",
+   "provincia": "Ávila",
+   "capital": "Ávila",
+   "tasa_capital": 0.1867,
+   "tasa_resto": 0.0763,
+   "pct_cuota_en_capital": 0.6658,
+   "pct_trabajo_en_capital": 0.4487,
+   "cuota_declarantes": 6359.0,
+   "declaraciones_cuota": 9551.0
+  },
+  {
+   "codigo": "16",
+   "provincia": "Cuenca",
+   "capital": "Cuenca",
+   "tasa_capital": 0.1726,
+   "tasa_resto": 0.0797,
+   "pct_cuota_en_capital": 0.4812,
+   "pct_trabajo_en_capital": 0.2998,
+   "cuota_declarantes": 4867.0,
+   "declaraciones_cuota": 10114.0
+  },
+  {
+   "codigo": "23",
+   "provincia": "Jaén",
+   "capital": "Jaén",
+   "tasa_capital": 0.1792,
+   "tasa_resto": 0.0882,
+   "pct_cuota_en_capital": 0.3201,
+   "pct_trabajo_en_capital": 0.1881,
+   "cuota_declarantes": 10391.0,
+   "declaraciones_cuota": 32460.0
+  },
+  {
+   "codigo": "02",
+   "provincia": "Albacete",
+   "capital": "Albacete",
+   "tasa_capital": 0.1901,
+   "tasa_resto": 0.1055,
+   "pct_cuota_en_capital": 0.6238,
+   "pct_trabajo_en_capital": 0.4792,
+   "cuota_declarantes": 17398.0,
+   "declaraciones_cuota": 27891.0
+  },
+  {
+   "codigo": "04",
+   "provincia": "Almería",
+   "capital": "Almería",
+   "tasa_capital": 0.134,
+   "tasa_resto": 0.0604,
+   "pct_cuota_en_capital": 0.4594,
+   "pct_trabajo_en_capital": 0.277,
+   "cuota_declarantes": 13248.0,
+   "declaraciones_cuota": 28840.0
+  },
+  {
+   "codigo": "14",
+   "provincia": "Córdoba",
+   "capital": "Córdoba",
+   "tasa_capital": 0.1463,
+   "tasa_resto": 0.0739,
+   "pct_cuota_en_capital": 0.59,
+   "pct_trabajo_en_capital": 0.421,
+   "cuota_declarantes": 22859.0,
+   "declaraciones_cuota": 38741.0
+  },
+  {
+   "codigo": "21",
+   "provincia": "Huelva",
+   "capital": "Huelva",
+   "tasa_capital": 0.1332,
+   "tasa_resto": 0.0708,
+   "pct_cuota_en_capital": 0.4069,
+   "pct_trabajo_en_capital": 0.267,
+   "cuota_declarantes": 9488.0,
+   "declaraciones_cuota": 23320.0
+  },
+  {
+   "codigo": "10",
+   "provincia": "Cáceres",
+   "capital": "Cáceres",
+   "tasa_capital": 0.1527,
+   "tasa_resto": 0.0944,
+   "pct_cuota_en_capital": 0.3975,
+   "pct_trabajo_en_capital": 0.2896,
+   "cuota_declarantes": 8538.0,
+   "declaraciones_cuota": 21480.0
+  },
+  {
+   "codigo": "42",
+   "provincia": "Soria",
+   "capital": "Soria",
+   "tasa_capital": 0.17,
+   "tasa_resto": 0.1124,
+   "pct_cuota_en_capital": 0.6284,
+   "pct_trabajo_en_capital": 0.5279,
+   "cuota_declarantes": 4489.0,
+   "declaraciones_cuota": 7144.0
+  },
+  {
+   "codigo": "49",
+   "provincia": "Zamora",
+   "capital": "Zamora",
+   "tasa_capital": 0.1579,
+   "tasa_resto": 0.1006,
+   "pct_cuota_en_capital": 0.5478,
+   "pct_trabajo_en_capital": 0.4354,
+   "cuota_declarantes": 5620.0,
+   "declaraciones_cuota": 10260.0
+  },
+  {
+   "codigo": "13",
+   "provincia": "Ciudad Real",
+   "capital": "Ciudad Real",
+   "tasa_capital": 0.1567,
+   "tasa_resto": 0.1,
+   "pct_cuota_en_capital": 0.2494,
+   "pct_trabajo_en_capital": 0.1749,
+   "cuota_declarantes": 6116.0,
+   "declaraciones_cuota": 24527.0
+  },
+  {
+   "codigo": "34",
+   "provincia": "Palencia",
+   "capital": "Palencia",
+   "tasa_capital": 0.1881,
+   "tasa_resto": 0.1378,
+   "pct_cuota_en_capital": 0.6089,
+   "pct_trabajo_en_capital": 0.5328,
+   "cuota_declarantes": 8460.0,
+   "declaraciones_cuota": 13894.0
+  },
+  {
+   "codigo": "44",
+   "provincia": "Teruel",
+   "capital": "Teruel",
+   "tasa_capital": 0.1369,
+   "tasa_resto": 0.0886,
+   "pct_cuota_en_capital": 0.429,
+   "pct_trabajo_en_capital": 0.3272,
+   "cuota_declarantes": 3133.0,
+   "declaraciones_cuota": 7303.0
+  },
+  {
+   "codigo": "26",
+   "provincia": "Rioja, La",
+   "capital": "Logroño",
+   "tasa_capital": 0.1809,
+   "tasa_resto": 0.134,
+   "pct_cuota_en_capital": 0.5769,
+   "pct_trabajo_en_capital": 0.5024,
+   "cuota_declarantes": 16089.0,
+   "declaraciones_cuota": 27891.0
+  },
+  {
+   "codigo": "22",
+   "provincia": "Huesca",
+   "capital": "Huesca",
+   "tasa_capital": 0.1165,
+   "tasa_resto": 0.0719,
+   "pct_cuota_en_capital": 0.3715,
+   "pct_trabajo_en_capital": 0.2671,
+   "cuota_declarantes": 3718.0,
+   "declaraciones_cuota": 10008.0
+  },
+  {
+   "codigo": "09",
+   "provincia": "Burgos",
+   "capital": "Burgos",
+   "tasa_capital": 0.1908,
+   "tasa_resto": 0.1464,
+   "pct_cuota_en_capital": 0.6146,
+   "pct_trabajo_en_capital": 0.5502,
+   "cuota_declarantes": 21036.0,
+   "declaraciones_cuota": 34228.0
+  },
+  {
+   "codigo": "27",
+   "provincia": "Lugo",
+   "capital": "Lugo",
+   "tasa_capital": 0.1481,
+   "tasa_resto": 0.1048,
+   "pct_cuota_en_capital": 0.4285,
+   "pct_trabajo_en_capital": 0.3467,
+   "cuota_declarantes": 8219.0,
+   "declaraciones_cuota": 19183.0
+  },
+  {
+   "codigo": "03",
+   "provincia": "Alicante/Alacant",
+   "capital": "Alicante/Alacant",
+   "tasa_capital": 0.1193,
+   "tasa_resto": 0.0766,
+   "pct_cuota_en_capital": 0.257,
+   "pct_trabajo_en_capital": 0.1818,
+   "cuota_declarantes": 18543.0,
+   "declaraciones_cuota": 72145.0
+  },
+  {
+   "codigo": "29",
+   "provincia": "Málaga",
+   "capital": "Málaga",
+   "tasa_capital": 0.1291,
+   "tasa_resto": 0.089,
+   "pct_cuota_en_capital": 0.4408,
+   "pct_trabajo_en_capital": 0.3521,
+   "cuota_declarantes": 34442.0,
+   "declaraciones_cuota": 78136.0
+  },
+  {
+   "codigo": "45",
+   "provincia": "Toledo",
+   "capital": "Toledo",
+   "tasa_capital": 0.1297,
+   "tasa_resto": 0.091,
+   "pct_cuota_en_capital": 0.2091,
+   "pct_trabajo_en_capital": 0.1565,
+   "cuota_declarantes": 7109.0,
+   "declaraciones_cuota": 33990.0
+  },
+  {
+   "codigo": "18",
+   "provincia": "Granada",
+   "capital": "Granada",
+   "tasa_capital": 0.1319,
+   "tasa_resto": 0.095,
+   "pct_cuota_en_capital": 0.3394,
+   "pct_trabajo_en_capital": 0.27,
+   "cuota_declarantes": 15449.0,
+   "declaraciones_cuota": 45523.0
+  },
+  {
+   "codigo": "06",
+   "provincia": "Badajoz",
+   "capital": "Badajoz",
+   "tasa_capital": 0.1178,
+   "tasa_resto": 0.0818,
+   "pct_cuota_en_capital": 0.3049,
+   "pct_trabajo_en_capital": 0.2334,
+   "cuota_declarantes": 8623.0,
+   "declaraciones_cuota": 28285.0
+  },
+  {
+   "codigo": "25",
+   "provincia": "Lleida",
+   "capital": "Lleida",
+   "tasa_capital": 0.0929,
+   "tasa_resto": 0.0579,
+   "pct_cuota_en_capital": 0.4487,
+   "pct_trabajo_en_capital": 0.3363,
+   "cuota_declarantes": 6870.0,
+   "declaraciones_cuota": 15310.0
+  },
+  {
+   "codigo": "12",
+   "provincia": "Castellón/Castelló",
+   "capital": "Castelló de la Plana",
+   "tasa_capital": 0.1159,
+   "tasa_resto": 0.0845,
+   "pct_cuota_en_capital": 0.3668,
+   "pct_trabajo_en_capital": 0.2971,
+   "cuota_declarantes": 10752.0,
+   "declaraciones_cuota": 29312.0
+  },
+  {
+   "codigo": "32",
+   "provincia": "Ourense",
+   "capital": "Ourense",
+   "tasa_capital": 0.127,
+   "tasa_resto": 0.0971,
+   "pct_cuota_en_capital": 0.4778,
+   "pct_trabajo_en_capital": 0.4116,
+   "cuota_declarantes": 7703.0,
+   "declaraciones_cuota": 16121.0
+  },
+  {
+   "codigo": "07",
+   "provincia": "Balears, Illes",
+   "capital": "Palma",
+   "tasa_capital": 0.1138,
+   "tasa_resto": 0.0849,
+   "pct_cuota_en_capital": 0.4383,
+   "pct_trabajo_en_capital": 0.368,
+   "cuota_declarantes": 24799.0,
+   "declaraciones_cuota": 56580.0
+  },
+  {
+   "codigo": "11",
+   "provincia": "Cádiz",
+   "capital": "Cádiz",
+   "tasa_capital": 0.1416,
+   "tasa_resto": 0.1145,
+   "pct_cuota_en_capital": 0.1191,
+   "pct_trabajo_en_capital": 0.0986,
+   "cuota_declarantes": 7570.0,
+   "declaraciones_cuota": 63549.0
+  },
+  {
+   "codigo": "38",
+   "provincia": "Santa Cruz de Tenerife",
+   "capital": "Santa Cruz de Tenerife",
+   "tasa_capital": 0.1558,
+   "tasa_resto": 0.129,
+   "pct_cuota_en_capital": 0.2416,
+   "pct_trabajo_en_capital": 0.2088,
+   "cuota_declarantes": 15326.0,
+   "declaraciones_cuota": 63424.0
+  },
+  {
+   "codigo": "50",
+   "provincia": "Zaragoza",
+   "capital": "Zaragoza",
+   "tasa_capital": 0.1166,
+   "tasa_resto": 0.0911,
+   "pct_cuota_en_capital": 0.7733,
+   "pct_trabajo_en_capital": 0.7272,
+   "cuota_declarantes": 46762.0,
+   "declaraciones_cuota": 60469.0
+  },
+  {
+   "codigo": "19",
+   "provincia": "Guadalajara",
+   "capital": "Guadalajara",
+   "tasa_capital": 0.1536,
+   "tasa_resto": 0.1296,
+   "pct_cuota_en_capital": 0.3823,
+   "pct_trabajo_en_capital": 0.3432,
+   "cuota_declarantes": 7466.0,
+   "declaraciones_cuota": 19527.0
+  },
+  {
+   "codigo": "37",
+   "provincia": "Salamanca",
+   "capital": "Salamanca",
+   "tasa_capital": 0.1151,
+   "tasa_resto": 0.0926,
+   "pct_cuota_en_capital": 0.5479,
+   "pct_trabajo_en_capital": 0.4937,
+   "cuota_declarantes": 9451.0,
+   "declaraciones_cuota": 17250.0
+  },
+  {
+   "codigo": "30",
+   "provincia": "Murcia",
+   "capital": "Murcia",
+   "tasa_capital": 0.1087,
+   "tasa_resto": 0.0868,
+   "pct_cuota_en_capital": 0.361,
+   "pct_trabajo_en_capital": 0.3108,
+   "cuota_declarantes": 24087.0,
+   "declaraciones_cuota": 66718.0
+  },
+  {
+   "codigo": "43",
+   "provincia": "Tarragona",
+   "capital": "Tarragona",
+   "tasa_capital": 0.0965,
+   "tasa_resto": 0.0756,
+   "pct_cuota_en_capital": 0.2062,
+   "pct_trabajo_en_capital": 0.1691,
+   "cuota_declarantes": 6699.0,
+   "declaraciones_cuota": 32490.0
+  },
+  {
+   "codigo": "40",
+   "provincia": "Segovia",
+   "capital": "Segovia",
+   "tasa_capital": 0.1259,
+   "tasa_resto": 0.1051,
+   "pct_cuota_en_capital": 0.3927,
+   "pct_trabajo_en_capital": 0.3506,
+   "cuota_declarantes": 3473.0,
+   "declaraciones_cuota": 8845.0
+  },
+  {
+   "codigo": "41",
+   "provincia": "Sevilla",
+   "capital": "Sevilla",
+   "tasa_capital": 0.1219,
+   "tasa_resto": 0.1027,
+   "pct_cuota_en_capital": 0.4102,
+   "pct_trabajo_en_capital": 0.3696,
+   "cuota_declarantes": 41124.0,
+   "declaraciones_cuota": 100255.0
+  },
+  {
+   "codigo": "17",
+   "provincia": "Girona",
+   "capital": "Girona",
+   "tasa_capital": 0.0669,
+   "tasa_resto": 0.053,
+   "pct_cuota_en_capital": 0.174,
+   "pct_trabajo_en_capital": 0.1432,
+   "cuota_declarantes": 3697.0,
+   "declaraciones_cuota": 21245.0
+  },
+  {
+   "codigo": "24",
+   "provincia": "León",
+   "capital": "León",
+   "tasa_capital": 0.1448,
+   "tasa_resto": 0.1343,
+   "pct_cuota_en_capital": 0.336,
+   "pct_trabajo_en_capital": 0.3194,
+   "cuota_declarantes": 10777.0,
+   "declaraciones_cuota": 32075.0
+  },
+  {
+   "codigo": "35",
+   "provincia": "Palmas, Las",
+   "capital": "Palmas de Gran Canaria, Las",
+   "tasa_capital": 0.1162,
+   "tasa_resto": 0.1084,
+   "pct_cuota_en_capital": 0.3549,
+   "pct_trabajo_en_capital": 0.3392,
+   "cuota_declarantes": 20636.0,
+   "declaraciones_cuota": 58141.0
+  },
+  {
+   "codigo": "46",
+   "provincia": "Valencia/València",
+   "capital": "València",
+   "tasa_capital": 0.1092,
+   "tasa_resto": 0.1075,
+   "pct_cuota_en_capital": 0.3183,
+   "pct_trabajo_en_capital": 0.3149,
+   "cuota_declarantes": 46740.0,
+   "declaraciones_cuota": 146842.0
+  },
+  {
+   "codigo": "36",
+   "provincia": "Pontevedra",
+   "capital": "Pontevedra",
+   "tasa_capital": 0.1092,
+   "tasa_resto": 0.1146,
+   "pct_cuota_en_capital": 0.0909,
+   "pct_trabajo_en_capital": 0.095,
+   "cuota_declarantes": 4837.0,
+   "declaraciones_cuota": 53219.0
+  },
+  {
+   "codigo": "15",
+   "provincia": "Coruña, A",
+   "capital": "Coruña, A",
+   "tasa_capital": 0.105,
+   "tasa_resto": 0.1132,
+   "pct_cuota_en_capital": 0.2256,
+   "pct_trabajo_en_capital": 0.2391,
+   "cuota_declarantes": 14766.0,
+   "declaraciones_cuota": 65443.0
+  },
+  {
+   "codigo": "47",
+   "provincia": "Valladolid",
+   "capital": "Valladolid",
+   "tasa_capital": 0.1447,
+   "tasa_resto": 0.1555,
+   "pct_cuota_en_capital": 0.5933,
+   "pct_trabajo_en_capital": 0.6105,
+   "cuota_declarantes": 25914.0,
+   "declaraciones_cuota": 43680.0
+  },
+  {
+   "codigo": "08",
+   "provincia": "Barcelona",
+   "capital": "Barcelona",
+   "tasa_capital": 0.0652,
+   "tasa_resto": 0.0856,
+   "pct_cuota_en_capital": 0.2453,
+   "pct_trabajo_en_capital": 0.2991,
+   "cuota_declarantes": 57949.0,
+   "declaraciones_cuota": 236221.0
+  },
+  {
+   "codigo": "33",
+   "provincia": "Asturias",
+   "capital": "Oviedo",
+   "tasa_capital": 0.1345,
+   "tasa_resto": 0.1553,
+   "pct_cuota_en_capital": 0.2124,
+   "pct_trabajo_en_capital": 0.2374,
+   "cuota_declarantes": 16649.0,
+   "declaraciones_cuota": 78393.0
+  },
+  {
+   "codigo": "28",
+   "provincia": "Madrid",
+   "capital": "Madrid",
+   "tasa_capital": 0.0777,
+   "tasa_resto": 0.1015,
+   "pct_cuota_en_capital": 0.441,
+   "pct_trabajo_en_capital": 0.5076,
+   "cuota_declarantes": 145244.0,
+   "declaraciones_cuota": 329354.0
+  },
+  {
+   "codigo": "39",
+   "provincia": "Cantabria",
+   "capital": "Santander",
+   "tasa_capital": 0.1338,
+   "tasa_resto": 0.1623,
+   "pct_cuota_en_capital": 0.2665,
+   "pct_trabajo_en_capital": 0.3058,
+   "cuota_declarantes": 12291.0,
+   "declaraciones_cuota": 46127.0
+  }
+ ],
+ "modelo": {
+  "info": {
+   "solo_provincia": {
+    "n": 5271,
+    "r2": 0.524
+   },
+   "con_controles": {
+    "n": 3774,
+    "r2": 0.648
+   }
+  },
+  "coef": [
+   {
+    "modelo": "solo_provincia",
+    "variable": "d_grandes6",
+    "coef_pp": 1.9789,
+    "ic95_inf": 1.1172,
+    "ic95_sup": 2.8406,
+    "p": 0.0
+   },
+   {
+    "modelo": "solo_provincia",
+    "variable": "d_capital",
+    "coef_pp": 4.548,
+    "ic95_inf": 3.8647,
+    "ic95_sup": 5.2313,
+    "p": 0.0
+   },
+   {
+    "modelo": "solo_provincia",
+    "variable": "d_ciudad",
+    "coef_pp": 3.9747,
+    "ic95_inf": 3.1199,
+    "ic95_sup": 4.8295,
+    "p": 0.0
+   },
+   {
+    "modelo": "solo_provincia",
+    "variable": "d_0_10",
+    "coef_pp": 3.9094,
+    "ic95_inf": 3.2283,
+    "ic95_sup": 4.5905,
+    "p": 0.0
+   },
+   {
+    "modelo": "solo_provincia",
+    "variable": "d_10_25",
+    "coef_pp": 2.6251,
+    "ic95_inf": 2.1091,
+    "ic95_sup": 3.141,
+    "p": 0.0
+   },
+   {
+    "modelo": "solo_provincia",
+    "variable": "d_25_50",
+    "coef_pp": 0.6953,
+    "ic95_inf": 0.1799,
+    "ic95_sup": 1.2107,
+    "p": 0.0082
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "d_grandes6",
+    "coef_pp": 0.9617,
+    "ic95_inf": -0.004,
+    "ic95_sup": 1.9273,
+    "p": 0.051
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "d_capital",
+    "coef_pp": 2.3534,
+    "ic95_inf": 1.6294,
+    "ic95_sup": 3.0774,
+    "p": 0.0
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "d_ciudad",
+    "coef_pp": 2.5604,
+    "ic95_inf": 1.7059,
+    "ic95_sup": 3.4148,
+    "p": 0.0
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "d_0_10",
+    "coef_pp": 2.1572,
+    "ic95_inf": 1.5052,
+    "ic95_sup": 2.8093,
+    "p": 0.0
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "d_10_25",
+    "coef_pp": 1.5008,
+    "ic95_inf": 1.0024,
+    "ic95_sup": 1.9991,
+    "p": 0.0
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "d_25_50",
+    "coef_pp": 0.3999,
+    "ic95_inf": -0.0653,
+    "ic95_sup": 0.865,
+    "p": 0.092
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "log_ingreso",
+    "coef_pp": -0.0029,
+    "ic95_inf": -0.556,
+    "ic95_sup": 0.5503,
+    "p": 0.9919
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "pct_extranjeros",
+    "coef_pp": -0.6852,
+    "ic95_inf": -0.8677,
+    "ic95_sup": -0.5026,
+    "p": 0.0
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "pct_industria",
+    "coef_pp": 0.0242,
+    "ic95_inf": -0.1852,
+    "ic95_sup": 0.2337,
+    "p": 0.8205
+   },
+   {
+    "modelo": "con_controles",
+    "variable": "pct_agricultura",
+    "coef_pp": -2.3383,
+    "ic95_inf": -2.7384,
+    "ic95_sup": -1.9382,
+    "p": 0.0
+   }
+  ]
+ },
+ "grandes6": [
+  "Málaga",
+  "Sevilla",
+  "Zaragoza",
+  "Barcelona",
+  "Madrid",
+  "València"
+ ],
+ "ciudades": [
+  "Albacete",
+  "Alcalá de Henares",
+  "Alcobendas",
+  "Alcorcón",
+  "Algeciras",
+  "Alicante/Alacant",
+  "Almería",
+  "Badajoz",
+  "Badalona",
+  "Barcelona",
+  "Burgos",
+  "Cartagena",
+  "Castelló de la Plana",
+  "Ciudad Real",
+  "Coruña, A",
+  "Cuenca",
+  "Cáceres",
+  "Cádiz",
+  "Córdoba",
+  "Dos Hermanas",
+  "Elche/Elx",
+  "Fuenlabrada",
+  "Getafe",
+  "Gijón",
+  "Girona",
+  "Granada",
+  "Guadalajara",
+  "Hospitalet de Llobregat, L'",
+  "Huelva",
+  "Huesca",
+  "Jaén",
+  "Jerez de la Frontera",
+  "Leganés",
+  "León",
+  "Lleida",
+  "Logroño",
+  "Lugo",
+  "Madrid",
+  "Marbella",
+  "Mataró",
+  "Murcia",
+  "Málaga",
+  "Móstoles",
+  "Ourense",
+  "Oviedo",
+  "Palencia",
+  "Palma",
+  "Palmas de Gran Canaria, Las",
+  "Parla",
+  "Pontevedra",
+  "Reus",
+  "Rivas-Vaciamadrid",
+  "Roquetas de Mar",
+  "Rozas de Madrid, Las",
+  "Sabadell",
+  "Salamanca",
+  "San Cristóbal de La Laguna",
+  "San Sebastián de los Reyes",
+  "Santa Coloma de Gramenet",
+  "Santa Cruz de Tenerife",
+  "Santander",
+  "Santiago de Compostela",
+  "Segovia",
+  "Sevilla",
+  "Soria",
+  "Tarragona",
+  "Terrassa",
+  "Teruel",
+  "Toledo",
+  "Torrejón de Ardoz",
+  "Valladolid",
+  "València",
+  "Vigo",
+  "Zamora",
+  "Zaragoza",
+  "Ávila"
+ ]
+}

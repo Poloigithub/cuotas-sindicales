@@ -23,6 +23,7 @@ Fuentes: AEAT (Estadística de los declarantes del IRPF; estadística por munici
 14. **Cataluña tiene representación, pero poca cuota deducida**: 15,7 delegados sindicales por 1.000 asalariados, más que Madrid (13,1) o Andalucía (12,4). El empleo público acompaña algo a la tasa (correlación de rangos 0,52), pero tampoco lo explica.
 15. **En los municipios, la tasa forma manchas** (I de Moran 0,58) y baja donde hay más ocupados extranjeros y más empleo agrario. Lo que el modelo no explica sigue agrupado en el mapa (I = 0,51).
 16. **La caída de 2020 es un efecto del denominador** (ERTE: más gente obligada a declarar). Con el denominador de 2019, la tasa de 2020 habría sido del 10,2 %. Las diferencias entre comunidades no se reducen desde 2013 (desviación típica de 2,5 puntos).
+17. **Las cuotas se concentran en las capitales medianas, no en las metrópolis.** El 48,3 % de las declaraciones con cuota está en 76 ciudades (capitales y municipios con 50.000 declaraciones del trabajo o más), que tienen el 45,1 % de las declaraciones con rentas del trabajo. Las 40 capitales que no son una de las seis mayores ciudades reúnen el 19,9 % de las cuotas con el 15,1 % de las declaraciones (tasa del 13,4 %); las seis mayores ciudades, el 16,3 % con el 18,7 %. En 39 de 46 provincias la capital supera al resto de su provincia; dentro de cada provincia y con controles, ser capital va con 2,4 puntos más y estar a menos de 10 km de una ciudad, con 2,2; a más de 25 km la ventaja desaparece.
 
 ## 1. Marco: empleo, declaraciones y afiliación
 
@@ -362,6 +363,40 @@ Cataluña (14,3 %) y Madrid (16,7 %) son las comunidades con menos asalariados p
 - Dentro de cada comunidad, más **ocupados extranjeros** (−1,0 puntos por desviación típica) y más **empleo agrario** (−2,0) van con tasas más bajas. La renta va con tasas más bajas entre municipios de toda España (−0,9), pero no dentro de cada comunidad. La industria no se asocia una vez tenido en cuenta lo demás.
 - **Autocorrelación espacial.** I de Moran (vecindad reina, 5.229 municipios con vecinos): 0,52 con la tasa bruta y **0,58** con la tasa suavizada por Bayes empírico (p = 0,001). El residuo del modelo con efectos de comunidad también está agrupado (I = 0,51): hay un componente territorial que las variables no recogen.
 - **LISA** (p < 0,05, sin corregir por comparaciones múltiples): 686 municipios en agrupaciones altas (Cantabria, Burgos, La Rioja, León, Valencia, Valladolid, Asturias) y 726 en bajas (Girona, Lleida, Granada, Alicante, Barcelona, Badajoz, Almería, Málaga). Mapa en la web.
+
+### Capitales, grandes ciudades y resto del territorio
+
+Código en `src/concentracion.py`. Cada municipio se clasifica en: las **seis mayores ciudades** (más de 250.000 declaraciones con rentas del trabajo: Málaga, Sevilla, Zaragoza, Barcelona, Madrid, València), las **otras capitales de provincia**, las **otras ciudades grandes** (50.000 declaraciones del trabajo o más, unos 100.000 habitantes), su **entorno** (a menos de 25 km en línea recta de una capital o ciudad grande) y el **resto**. Distancias entre puntos interiores de cada municipio (es-atlas).
+
+![Concentración](outputs/figuras/f19_concentracion.png)
+
+| Grupo | Municipios | % declaraciones con rentas del trabajo | % declaraciones con cuota | Tasa |
+|---|---:|---:|---:|---:|
+| Seis mayores ciudades | 6 | 18,7 % | 16,3 % | 8,9 % |
+| Otras capitales de provincia | 40 | 15,1 % | 19,9 % | 13,4 % |
+| Otras ciudades grandes | 30 | 11,3 % | 12,0 % | 10,8 % |
+| Entorno (< 25 km) | 1.796 | 27,9 % | 28,8 % | 10,5 % |
+| Resto del territorio | 5.731 | 27,0 % | 22,7 % | 8,7 % |
+
+*Las declaraciones con cuota de los municipios con secreto estadístico (0,3 % del total) no se asignan a ningún grupo. Tasa calculada con los municipios con dato.*
+
+- **Números absolutos.** Madrid y Barcelona suman 203.193 declaraciones con cuota (8,9 % del total); las diez ciudades con más cuotas, el 20,6 %. La mitad de las declaraciones con cuota está en 80 municipios; la mitad de las de rentas del trabajo, en 103: la cuota está algo más concentrada que el empleo que declara.
+- **Distancia.** Tasa del 10,9 % en las ciudades, 10,8 % a menos de 10 km, 10,4 % entre 10 y 25 km, 8,6 % entre 25 y 50 km y 8,9 % a más de 50 km.
+- **Capital frente al resto de su provincia** (el resto se calcula con el total provincial, incluye el secreto). La capital tiene más tasa en 39 de 46 provincias; la ventaja es máxima en Ávila (18,7 % frente a 7,6 %), Cuenca, Jaén, Albacete y Almería. Al revés en Madrid, Barcelona, Asturias, Cantabria, Valladolid, A Coruña y Pontevedra, donde el cinturón industrial o metropolitano tiene tasas más altas que la capital. Castelló de la Plana: 30 % de las declaraciones con rentas del trabajo de la provincia y 37 % de las que deducen cuota (11,6 % frente al 8,5 %).
+
+Modelo: mínimos cuadrados ponderados con efectos fijos de provincia (cada municipio se compara con los de su provincia), errores HC1. Referencia: municipios a más de 50 km de cualquier capital o ciudad grande. Controles estandarizados del modelo municipal (renta, % extranjeros, industria y agricultura; municipios de más de 500 habitantes).
+
+| Frente a municipios de la provincia a más de 50 km | Solo provincia | Con controles |
+|---|---:|---:|
+| Seis mayores ciudades | 2,0 [1,1; 2,8] | 1,0 [0,0; 1,9] |
+| Otras capitales de provincia | 4,5 [3,9; 5,2] | 2,4 [1,6; 3,1] |
+| Otras ciudades grandes | 4,0 [3,1; 4,8] | 2,6 [1,7; 3,4] |
+| A menos de 10 km de una ciudad | 3,9 [3,2; 4,6] | 2,2 [1,5; 2,8] |
+| Entre 10 y 25 km | 2,6 [2,1; 3,1] | 1,5 [1,0; 2,0] |
+| Entre 25 y 50 km | 0,7 [0,2; 1,2] | 0,4 [−0,1; 0,9] |
+| Municipios | 5.271 | 3.774 |
+
+*Puntos de tasa, IC 95 %. Asociaciones: en las capitales se concentran la administración, la sanidad y la enseñanza públicas, que el modelo no separa.*
 
 ### El bache de 2020 es del denominador
 

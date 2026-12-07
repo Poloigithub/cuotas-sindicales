@@ -7,7 +7,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796587910">
+<link rel="stylesheet" href="estilos.css?v=1796635369">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -25,6 +25,7 @@
   <a href="#explicacion">12. Por qué Madrid y Cataluña</a>
   <a href="#municipal">13. Qué acompaña a la tasa</a>
   <a href="#serie">14. 2020 y convergencia</a>
+  <a href="#concentracion">15. Capitales y ciudades</a>
   <a href="#metodo">Metodología</a>
 </nav>
 <main>
@@ -42,6 +43,7 @@
   <li><b>Norte alto, Mediterráneo y Madrid bajos.</b> Cantabria, La Rioja, Asturias y Castilla y León están en el 14 % o más; Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) y Madrid (<span data-c="tasa_madrid">8,9 %</span>) son las comunidades más bajas. Burgos (<span data-c="tasa_burgos">17,1 %</span>) y Palencia (16,5 %) encabezan las provincias; Girona (<span data-c="tasa_girona">5,5 %</span>) es la última.</li>
   <li><b>Madrid y Cataluña no están abajo por declarar menos, ni por su renta, ni por su población extranjera</b>: con su mezcla de rentas deberían estar por encima de la media, y entre las declaraciones españolas también están abajo. Cataluña tiene más delegados sindicales por asalariado que Madrid o Andalucía. <a href="#explicacion">Ver sección 12</a>.</li>
   <li><b>La caída de 2020 no fue una pérdida de cuotas</b>: los ERTE obligaron a declarar a más gente. Con el denominador de 2019, la tasa habría subido al <span data-c="e20_t20_den19">10,2 %</span>. <a href="#serie">Sección 14</a>.</li>
+  <li><b>Las cuotas se concentran en las capitales medianas, no en las metrópolis.</b> Las 40 capitales de provincia que no son una de las seis mayores ciudades reúnen el <span data-c="conc_cap_cuota">19,9 %</span> de las declaraciones con cuota con solo el <span data-c="conc_cap_trab">15,1 %</span> de las declaraciones con rentas del trabajo. Madrid, Barcelona y las otras cuatro mayores ciudades quedan por debajo de su peso. <a href="#concentracion">Sección 15</a>.</li>
   <li><b>El mapa es estable desde 2013.</b> Solo Asturias y Aragón bajan más de un punto, y Castilla y León es la única comunidad que sube claramente.</li>
   <li><b>La cuota media es de 148 € al año</b>, y en euros constantes es más baja que hace diez años (156 € en 2013, a precios de 2024).</li>
 </ul>
@@ -295,6 +297,37 @@
 <p class="nota">Desviación típica sin ponderar de la tasa de las 15 comunidades de régimen común (sin Ceuta y Melilla), tablas por comunidad de la AEAT.</p>
 </section>
 
+<section id="concentracion">
+<h2><span class="num">15.</span>Dónde se concentran: capitales, ciudades y resto del territorio</h2>
+<p class="entradilla">Casi la mitad de las declaraciones con cuota sindical (<span data-c="conc_ciudades_cuota">48,3 %</span>) está en <span data-c="conc_ciudades_n">76</span> ciudades: las capitales de provincia y los municipios con más de 50.000 declaraciones con rentas del trabajo. Esas ciudades tienen el <span data-c="conc_ciudades_trab">45,1 %</span> de las declaraciones con rentas del trabajo: concentran algo más cuota de la que les tocaría por tamaño.</p>
+<p>Pero la concentración <b>no está en las metrópolis</b>. Las seis mayores ciudades (Madrid, Barcelona, València, Zaragoza, Sevilla y Málaga) reúnen el <span data-c="conc_g6_cuota">16,3 %</span> de las declaraciones con cuota, menos que su peso en declaraciones con rentas del trabajo (<span data-c="conc_g6_trab">18,7 %</span>); su tasa conjunta es del <span data-c="conc_g6_tasa">8,9 %</span>. Las otras <span data-c="conc_cap_n">40</span> capitales de provincia reúnen el <span data-c="conc_cap_cuota">19,9 %</span> de las cuotas con el <span data-c="conc_cap_trab">15,1 %</span> de las declaraciones, y tienen la tasa más alta de todos los grupos: <span data-c="conc_cap_tasa">13,4 %</span>. El territorio alejado de las ciudades queda por debajo: <span data-c="conc_resto_cuota">22,7 %</span> de las cuotas con el <span data-c="conc_resto_trab">27,0 %</span> de las declaraciones.</p>
+<p class="titulo-graf">Peso de cada tipo de municipio en las declaraciones con rentas del trabajo y en las que deducen cuota, <span data-c="año">2024</span></p>
+<div class="grafico" id="g-conc-grupos"></div>
+<p class="nota">AEAT, IRPF por municipios (solo sindicatos), régimen común. Ciudad grande: 50.000 declaraciones con rentas del trabajo o más (unos 100.000 habitantes). Seis mayores ciudades: más de 250.000. Entorno: a menos de <span data-c="conc_radio">25</span> km en línea recta de una capital o ciudad grande. Las declaraciones con cuota de los municipios con secreto estadístico (un 0,3 % del total) no se pueden asignar a ningún grupo.</p>
+<p>En números absolutos, Madrid y Barcelona suman <span data-c="conc_cuota_madrid_bcn">203.193</span> declaraciones con cuota (<span data-c="conc_mad_bcn_pct">8,9 %</span> del total), y las diez ciudades con más cuotas, el <span data-c="conc_top10">20,6 %</span>. La mitad de todas las declaraciones con cuota está en <span data-c="conc_mitad_cuota">80</span> municipios; la mitad de las declaraciones con rentas del trabajo, en <span data-c="conc_mitad_trab">103</span>. La cuota sindical está, por tanto, algo más concentrada que el empleo que declara.</p>
+<p class="titulo-graf">Tipo de municipio</p>
+<div class="grafico" id="g-conc-mapa"></div>
+<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte. Pasa por encima para ver la ciudad más cercana y la tasa.</p>
+
+<h3>Cuanto más lejos de una ciudad, menos cuota</h3>
+<p>La tasa es del <span data-c="conc_dist_ciudad">10,9 %</span> en las ciudades, del <span data-c="conc_dist_0_10">10,8 %</span> a menos de 10 km y del <span data-c="conc_dist_10_25">10,4 %</span> entre 10 y 25 km. A partir de 25 km cae a la zona del <span data-c="conc_dist_25_50">8,6 %</span>–<span data-c="conc_dist_50">8,9 %</span>.</p>
+<p class="titulo-graf">% con cuota sindical según la distancia a la capital o ciudad grande más cercana, <span data-c="año">2024</span></p>
+<div class="grafico" id="g-conc-dist"></div>
+<p class="nota">Distancia en línea recta entre puntos interiores de cada municipio. Solo municipios con dato (los que tienen secreto estadístico son pequeños y casi todos están lejos de las ciudades).</p>
+
+<h3>El efecto capital, dentro de cada provincia</h3>
+<p>En <span data-c="conc_cap_mas">39</span> de las <span data-c="conc_cap_total">46</span> provincias, la capital tiene una tasa más alta que el resto de su provincia. La diferencia es máxima en provincias del interior con capital administrativa y de servicios: Ávila (18,7 % frente a 7,6 %), Cuenca, Jaén, Albacete o Almería. Las excepciones son las provincias donde el cinturón industrial o metropolitano pesa más que la capital: Madrid, Barcelona, Asturias, Cantabria, Valladolid, A Coruña y Pontevedra. En la provincia de Castellón, Castelló de la Plana tiene el <span data-c="conc_cs_trab">30 %</span> de las declaraciones con rentas del trabajo y el <span data-c="conc_cs_cuota">37 %</span> de las que deducen cuota (<span data-c="conc_cs_tasa_cap">11,6 %</span> frente al <span data-c="conc_cs_tasa_resto">8,5 %</span> del resto de la provincia).</p>
+<p class="titulo-graf">% con cuota sindical: capital de provincia frente al resto de la provincia, <span data-c="año">2024</span></p>
+<div class="grafico" id="g-conc-cap"></div>
+<p class="nota">Ordenado de más a menos ventaja de la capital. El resto de la provincia se calcula con el total provincial menos la capital, así que incluye los municipios con secreto estadístico. Sin Ceuta y Melilla (no hay datos municipales) ni las provincias forales.</p>
+<p>¿Es por ser capital o porque las capitales tienen otra renta, otra población y otros sectores? Un modelo compara cada municipio solo con los de su provincia y añade los mismos rasgos que el modelo de la sección 13 (renta, extranjeros, industria y agricultura). Con esos controles, <b>ser capital de provincia va con <span data-c="conc_mod_capital">2,4</span> puntos más de tasa</b> que un municipio de la misma provincia a más de 50 km de cualquier ciudad; estar a menos de 10 km de una ciudad, con <span data-c="conc_mod_0_10">2,2</span> puntos más, y entre 10 y 25 km, con <span data-c="conc_mod_10_25">1,5</span>. Más allá de 25 km el efecto desaparece (<span data-c="conc_mod_25_50">0,4</span>). Las seis mayores ciudades apenas se separan del resto de su provincia (<span data-c="conc_mod_grandes6">1,0</span> punto, en el límite de la significación).</p>
+<table class="datos" id="t-conc-modelo">
+<thead><tr><th>Frente a municipios de la misma provincia a más de 50 km</th><th>Solo la provincia</th><th>Con controles</th></tr></thead>
+<tbody></tbody>
+</table>
+<p class="nota">Puntos porcentuales de tasa, con intervalo de confianza del 95 %. Mínimos cuadrados ponderados por declaraciones con rentas del trabajo, efectos fijos de provincia y errores robustos. Los controles van estandarizados, como en la sección 13; el modelo con controles solo incluye municipios de más de 500 habitantes (censo). Son asociaciones, no efectos causales: en las capitales se concentran la administración pública, la sanidad y la enseñanza, que el modelo no separa.</p>
+</section>
+
 <section id="metodo">
 <h2>Metodología</h2>
 <h3>Fuentes</h3>
@@ -322,9 +355,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796587910"></script>
-<script src="geo_provincias.js?v=1796587910"></script>
-<script src="graficos.js?v=1796587910"></script>
-<script src="app.js?v=1796587910"></script>
+<script src="datos.js?v=1796635369"></script>
+<script src="geo_provincias.js?v=1796635369"></script>
+<script src="graficos.js?v=1796635369"></script>
+<script src="app.js?v=1796635369"></script>
 </body>
 </html>

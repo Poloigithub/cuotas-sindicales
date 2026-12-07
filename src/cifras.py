@@ -146,6 +146,40 @@ def calcular() -> dict[str, str]:
     c["moran_eb"], c["moran_res"] = num(es["moran_i_tasa_eb"], 2), num(es["moran_i_residuo"], 2)
     c["lisa_aa"], c["lisa_bb"] = ent(es["lisa"].get("AA", 0)), ent(es["lisa"].get("BB", 0))
 
+    # concentración: capitales, grandes ciudades y resto (src/concentracion.py)
+    k = json.loads((T / "concentracion_resumen.json").read_text())
+    gr = {g["grupo"]: g for g in k["grupos"]}
+    for clave, g in {"g6": "Seis mayores ciudades", "cap": "Otras capitales de provincia",
+                     "ciu": "Otras ciudades grandes", "ent": next(x for x in gr if x.startswith("Entorno")),
+                     "resto": "Resto del territorio"}.items():
+        c[f"conc_{clave}_cuota"] = pct(gr[g]["pct_cuota"])
+        c[f"conc_{clave}_trab"] = pct(gr[g]["pct_trabajo"])
+        c[f"conc_{clave}_tasa"] = pct(gr[g]["tasa"])
+        c[f"conc_{clave}_n"] = ent(gr[g]["municipios"])
+    r = k["resumen"]
+    c["conc_mitad_cuota"], c["conc_mitad_trab"] = ent(r["n_mitad_cuota"]), ent(r["n_mitad_trabajo"])
+    c["conc_ciudades_n"] = ent(r["ciudades"])
+    c["conc_ciudades_cuota"], c["conc_ciudades_trab"] = pct(r["pct_cuota_ciudades"]), pct(r["pct_trabajo_ciudades"])
+    c["conc_top10"] = pct(r["pct_cuota_top10"])
+    c["conc_cuota_madrid_bcn"] = ent(sum(t["cuota_declarantes"] for t in r["top10"] if t["nombre"] in ("Madrid", "Barcelona")))
+    c["conc_mad_bcn_pct"] = pct(sum(t["cuota_declarantes"] for t in r["top10"] if t["nombre"] in ("Madrid", "Barcelona"))
+                                / r["total_cuota"])
+    c["conc_radio"] = str(k["radio_corona"])
+    ds = {d["banda_km"]: d for d in k["distancia"]}
+    for clave, bnd in {"ciudad": "La ciudad", "0_10": "0–10 km", "10_25": "10–25 km", "25_50": "25–50 km",
+                       "50": "Más de 50 km"}.items():
+        c[f"conc_dist_{clave}"] = pct(ds[bnd]["tasa"])
+    mo = {(x["modelo"], x["variable"]): x for x in k["modelo"]["coef"]}
+    for v in ["d_grandes6", "d_capital", "d_ciudad", "d_0_10", "d_10_25", "d_25_50"]:
+        c[f"conc_mod_{v[2:]}"] = num(mo[("con_controles", v)]["coef_pp"], 1)
+        c[f"conc_mod0_{v[2:]}"] = num(mo[("solo_provincia", v)]["coef_pp"], 1)
+    cap = k["capitales"]
+    c["conc_cap_total"] = ent(len(cap))
+    c["conc_cap_mas"] = ent(sum(x["tasa_capital"] > x["tasa_resto"] for x in cap))
+    cs = next(x for x in cap if x["codigo"] == "12")
+    c["conc_cs_tasa_cap"], c["conc_cs_tasa_resto"] = pct(cs["tasa_capital"]), pct(cs["tasa_resto"])
+    c["conc_cs_cuota"], c["conc_cs_trab"] = pct(cs["pct_cuota_en_capital"], 0), pct(cs["pct_trabajo_en_capital"], 0)
+
     se = p["secreto"]
     c["mun_total"] = ent(se["municipios"])
     c["se_pct_mun"] = num(se["pct_municipios_se"], 0) + " %"
