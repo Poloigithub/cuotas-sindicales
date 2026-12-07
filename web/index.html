@@ -7,7 +7,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796677534">
+<link rel="stylesheet" href="estilos.css?v=1796677850">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -163,7 +163,7 @@
   <button type="button" data-m="num" aria-pressed="false">Número de declaraciones con cuota</button>
 </div>
 <div class="grafico" id="g-mapa-ccaa"></div>
-<p class="nota" id="nota-mapa-ccaa">Rampa por cuantiles: más oscuro = valor más alto. En gris, País Vasco y Navarra (régimen foral, sin datos). El número absoluto depende sobre todo del tamaño de cada comunidad: para comparar, mejor el porcentaje.</p>
+<p class="nota" id="nota-mapa-ccaa"><span id="nota-ccaa-escala">Rampa por cuantiles: más oscuro = valor más alto.</span> En gris, País Vasco y Navarra (régimen foral, sin datos). El número absoluto depende sobre todo del tamaño de cada comunidad: para comparar, mejor el porcentaje.</p>
 <p class="titulo-graf">Por provincias</p>
 <div class="grafico" id="g-mapa-prov"></div>
 <p class="nota">Rampa por cuantiles. En gris, País Vasco y Navarra (régimen foral, sin datos).</p>
@@ -189,7 +189,7 @@
 </div>
 <div class="grafico" id="g-mapa-mun"></div>
 <p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
-<p class="nota">AEAT, Estadística de los declarantes del IRPF por municipios, 2024 (datos base en Excel, sindicatos separados de colegios). Hay dato para <span data-c="mun_con_dato">5.284</span> de <span data-c="mun_total">7.603</span> municipios. En gris, municipios sin dato (secreto estadístico, la AEAT no publica valores pequeños) y régimen foral. En número de declaraciones, el mapa refleja sobre todo el tamaño de cada municipio; para comparar municipios entre sí, mejor el %.</p>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF por municipios, 2024 (datos base en Excel, sindicatos separados de colegios). Hay dato para <span data-c="mun_con_dato">5.284</span> de <span data-c="mun_total">7.603</span> municipios. En gris, municipios sin dato (secreto estadístico, la AEAT no publica valores pequeños) y régimen foral. En número de declaraciones, cada círculo tiene un área proporcional al número de declaraciones con cuota del municipio; refleja sobre todo su tamaño: para comparar municipios entre sí, mejor el %.</p>
 <p><input class="buscador" id="buscar-mun" type="search" placeholder="Buscar municipio…" aria-label="Buscar municipio"></p>
 <table class="datos" id="t-mun">
 <thead><tr><th>Municipio (más de 5.000 declaraciones)</th><th>Tasa</th><th>Declaraciones con cuota</th><th>Cuota media</th></tr></thead>
@@ -230,7 +230,7 @@
 </div>
 <div class="grafico" id="g-cs-mun"></div>
 <p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
-<p class="nota">AEAT, IRPF por municipios, 2024 (solo sindicatos). Hay dato para 93 de los 135 municipios; en gris, secreto estadístico (municipios pequeños). Escala propia de la provincia. En número de declaraciones, pesa sobre todo el tamaño del municipio.</p>
+<p class="nota">AEAT, IRPF por municipios, 2024 (solo sindicatos). Hay dato para 93 de los 135 municipios; en gris, secreto estadístico (municipios pequeños). Escala propia de la provincia. En número de declaraciones, círculos de área proporcional; pesa sobre todo el tamaño del municipio.</p>
 <details id="d-cs-mun"><summary>Ver la tabla con los datos de los municipios</summary>
 <p><input class="buscador" id="buscar-cs-mun" type="search" placeholder="Buscar municipio…" aria-label="Buscar municipio de Castellón"></p>
 <div class="tabla-scroll">
@@ -364,9 +364,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796677534"></script>
-<script src="geo_provincias.js?v=1796677534"></script>
-<script src="graficos.js?v=1796677534"></script>
-<script src="app.js?v=1796677534"></script>
+<script src="datos.js?v=1796677850"></script>
+<script src="geo_provincias.js?v=1796677850"></script>
+<script src="graficos.js?v=1796677850"></script>
+<script src="app.js?v=1796677850"></script>
 </body>
 </html>

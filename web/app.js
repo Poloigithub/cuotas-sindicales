@@ -99,7 +99,8 @@
       });
       const fmt = medida === "tasa" ? (v) => n(v, 1) + " %" : (v) => ent(v) + " declaraciones";
       const fmtLeg = medida === "tasa" ? (v) => n(v, 1) : (v) => (v >= 1e5 ? n(v / 1000, 0) + " mil" : n(v / 1000, 1) + " mil");
-      G.mapa("g-mapa-ccaa", window.GEO_CCAA, vals, { fmt, fmtLeg, fuera: ["15", "16"] });
+      G.mapa("g-mapa-ccaa", window.GEO_CCAA, vals, { fmt, fmtLeg, fuera: ["15", "16"], circulos: medida === "num", rmax: 0.06 });
+      document.getElementById("nota-ccaa-escala").textContent = medida === "tasa" ? "Rampa por cuantiles: más oscuro = valor más alto." : "Círculos de área proporcional al número de declaraciones con cuota.";
       document.getElementById("tit-mapa-ccaa").textContent = (medida === "tasa" ?
         "% de declaraciones con rentas del trabajo que deducen cuota sindical, por comunidad, " :
         "Declaraciones con cuota sindical, por comunidad, ") + añoTerr;
@@ -129,7 +130,7 @@
       });
       const fmt = medida === "tasa" ? (v) => n(v, 1) + "\u00a0%" : (v) => ent(v) + " declaraciones con cuota";
       const fmtLeg = medida === "tasa" ? (v) => n(v, 1) : (v) => (v >= 1e5 ? n(v / 1000, 0) + " mil" : v >= 1000 ? n(v / 1000, 1) + " mil" : ent(v));
-      G.mapa(idMapa, window.GEO_MUN, vals, { ...opc, escala: esc, fmt, fmtLeg });
+      G.mapa(idMapa, window.GEO_MUN, vals, { ...opc, escala: esc, fmt, fmtLeg, circulos: medida === "num" });
       document.getElementById(idTitulo).textContent = (medida === "tasa" ? "% que deduce cuota sindical" :
         "Declaraciones con cuota sindical") + sufijo;
     };

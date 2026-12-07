@@ -193,11 +193,12 @@
     const clase = (v) => cortes.filter((q) => v > q).length + 1;
     const f = o.fmt || ((v) => num(v, 1) + " %");
     const foral = o.foral !== false && !o.vb;
+    const puntos = [];
     for (const cod in geo) {
       if (o.filtro && !o.filtro(cod)) continue;
       const d = valores[cod];
       const fuera = foral && (o.fuera || M.fuera).includes(cod.slice(0, 2));
-      const fill = fuera || !d || d.v == null ? css("--sin-dato") :
+      const fill = fuera || !d || d.v == null ? css("--sin-dato") : o.circulos ? "#eeece6" :
         o.categorias ? (o.categorias[d.v]?.color || css("--sin-dato")) : css(`--seq-${clase(d.v)}`);
       const p = el("path", { d: geo[cod], fill, stroke: "#ffffff", "stroke-width": o.borde ?? 0.6,
         "vector-effect": "non-scaling-stroke" }, g);
@@ -206,6 +207,36 @@
       p.addEventListener("mousemove", h);
       p.addEventListener("touchstart", h, { passive: true });
       p.addEventListener("mouseleave", ocultar);
+      if (o.circulos && d && d.v != null && !fuera) puntos.push({ p, d, h });
+    }
+    // círculos proporcionales (área proporcional al valor), los grandes debajo
+    let rad = null;
+    if (o.circulos) {
+      const vmax = Math.max(...puntos.map((q) => q.d.v));
+      const bbG = g.getBBox();
+      const rmax = Math.max(bbG.width, bbG.height) * (o.rmax || 0.035);
+      rad = (v) => rmax * Math.sqrt(v / vmax);
+      const gc = el("g", {}, svg);
+      // centro del trozo más grande del polígono (islas y piezas sueltas no lo desplazan)
+      const centro = (dstr) => {
+        let mejor = null;
+        for (const parte of dstr.split(/(?=M)/)) {
+          const n = parte.match(/-?\d+(\.\d+)?/g)?.map(Number) || [];
+          let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+          for (let i = 0; i + 1 < n.length; i += 2) { x0 = Math.min(x0, n[i]); x1 = Math.max(x1, n[i]); y0 = Math.min(y0, n[i + 1]); y1 = Math.max(y1, n[i + 1]); }
+          const area = (x1 - x0) * (y1 - y0);
+          if (!mejor || area > mejor[0]) mejor = [area, (x0 + x1) / 2, (y0 + y1) / 2];
+        }
+        return mejor;
+      };
+      puntos.sort((a, b) => b.d.v - a.d.v).forEach(({ p, d, h }) => {
+        const [, cx, cy] = centro(p.getAttribute("d"));
+        const ci = el("circle", { cx, cy, r: Math.max(rad(d.v), rmax * 0.012),
+          fill: css("--seq-5"), "fill-opacity": 0.75, stroke: "#ffffff", "stroke-width": 0.6, "vector-effect": "non-scaling-stroke" }, gc);
+        ci.addEventListener("mousemove", h);
+        ci.addEventListener("touchstart", h, { passive: true });
+        ci.addEventListener("mouseleave", ocultar);
+      });
     }
     if (o.canarias !== false && !o.vb && !o.ajustar) {
       const k = M.caja_canarias;
@@ -277,6 +308,22 @@
     const lg = document.createElement("div");
     lg.className = "leyenda";
     const lims = [vs[0], ...cortes, vs[vs.length - 1]];
+    if (o.circulos && rad) {
+      // tamaños de referencia, a la escala de la vista inicial
+      const vmax = vs[vs.length - 1], px = svg.getBoundingClientRect().width / base[2];
+      const refs = [1, 2, 5].flatMap((m) => [1, 10, 100, 1e3, 1e4, 1e5, 1e6].map((e) => m * e))
+        .filter((v) => v <= vmax).sort((a, b) => a - b);
+      const sel = [refs[refs.length - 1], refs[Math.max(0, refs.length - 4)], refs[Math.max(0, refs.length - 7)]]
+        .filter((v, i, a) => a.indexOf(v) === i);
+      const R = (v) => Math.max(rad(v) * px, 1.5), H = 2 * R(sel[0]) + 4;
+      lg.innerHTML = sel.map((v) => `<span style="display:inline-flex;align-items:center;gap:5px"><svg width="${2 * R(v) + 2}" height="${H}" style="vertical-align:middle">` +
+        `<circle cx="${R(v) + 1}" cy="${H / 2}" r="${R(v)}" fill="${css("--seq-5")}" fill-opacity="0.75" stroke="#fff"/></svg>` +
+        `${Math.round(v).toLocaleString("es-ES", { useGrouping: "always" })}</span>`).join("") +
+        `<span style="display:inline-flex;align-items:center"><i style="background:${css("--sin-dato")}"></i>${o.etqSinDato || "sin dato / foral"}</span>`;
+      lg.style.alignItems = "center";
+      c.append(lg);
+      return;
+    }
     if (o.categorias) {
       lg.innerHTML = Object.values(o.categorias).map((k) => `<span><i style="background:${k.color}"></i>${k.etq}</span>`).join("") +
         `<span><i style="background:${css("--sin-dato")}"></i>${o.etqSinDato || "sin dato"}</span>`;
