@@ -114,15 +114,39 @@
     botones("b-terr", añosC, pintaTerr);
   }
 
+  // mapa municipal con botón % / número de declaraciones con cuota
+  function mapaMunicipal(idMapa, idBotones, idTitulo, filas, opc, sufijo) {
+    let medida = "tasa";
+    const pinta = () => {
+      const vals = {}, esc = [];
+      filas.forEach((r) => {
+        const v = r.tasa == null ? null : (medida === "tasa" ? r.tasa * 100 : r.declaraciones_cuota);
+        vals[r.codigo] = { v, nombre: r.nombre,
+          extra: r.declaraciones_cuota == null ? "secreto estadístico" : (medida === "tasa"
+            ? `${ent(r.declaraciones_cuota)} de ${ent(r.declaraciones_trabajo)} declaraciones`
+            : `${pct(r.tasa)} de ${ent(r.declaraciones_trabajo)} declaraciones con rentas del trabajo`) };
+        if (v != null) esc.push(v);
+      });
+      const fmt = medida === "tasa" ? (v) => n(v, 1) + "\u00a0%" : (v) => ent(v) + " declaraciones con cuota";
+      const fmtLeg = medida === "tasa" ? (v) => n(v, 1) : (v) => (v >= 1e5 ? n(v / 1000, 0) + " mil" : v >= 1000 ? n(v / 1000, 1) + " mil" : ent(v));
+      G.mapa(idMapa, window.GEO_MUN, vals, { ...opc, escala: esc, fmt, fmtLeg });
+      document.getElementById(idTitulo).textContent = (medida === "tasa" ? "% que deduce cuota sindical" :
+        "Declaraciones con cuota sindical") + sufijo;
+    };
+    document.getElementById(idBotones).addEventListener("click", (e) => {
+      if (!e.target.dataset.m) return;
+      medida = e.target.dataset.m;
+      document.querySelectorAll(`#${idBotones} button`).forEach((b) => b.setAttribute("aria-pressed", b === e.target));
+      pinta();
+    });
+    G.registrar(pinta);
+  }
+
   // 9. municipios (geometría con carga diferida)
   if (D.municipios_ultimo) {
     const mun = D.municipios_ultimo;
-    alVer("municipios", () => cargar("geo_municipios.js").then(() => {
-      const vals = {};
-      mun.forEach((r) => { vals[r.codigo] = { v: r.tasa == null ? null : r.tasa * 100, nombre: r.nombre,
-        extra: r.declaraciones_cuota == null ? "secreto estadístico" : `${ent(r.declaraciones_cuota)} de ${ent(r.declaraciones_trabajo)} declaraciones` }; });
-      G.registrar(() => G.mapa("g-mapa-mun", window.GEO_MUN, vals, { borde: 0.15 }));
-    }));
+    alVer("municipios", () => cargar("geo_municipios.js").then(() =>
+      mapaMunicipal("g-mapa-mun", "b-mun-medida", "tit-mapa-mun", mun, { borde: 0.15 }, `, por municipio, ${mun[0]["año"]}`)));
     // tabla con buscador: municipios de más de 5.000 declaraciones
     const grandes = mun.filter((r) => r.tasa != null && r.declaraciones_trabajo >= 5000).sort((a, b) => b.tasa - a.tasa);
     const tb = document.querySelector("#t-mun tbody");
@@ -183,14 +207,10 @@
       G.registrar(pinta);
     }));
     alVer("castellon", () => cargar("geo_municipios.js").then(() => {
-      const valsM = {}, escM = [];
-      (D.municipios_ultimo || []).filter((r) => r.codigo.startsWith("12")).forEach((r) => {
-        valsM[r.codigo] = { v: r.tasa == null ? null : r.tasa * 100, nombre: r.nombre,
-          extra: r.declaraciones_cuota == null ? "secreto estadístico" : `${ent(r.declaraciones_cuota)} de ${ent(r.declaraciones_trabajo)} declaraciones` };
-        if (r.tasa != null) escM.push(r.tasa * 100);
-      });
-      G.registrar(() => G.mapa("g-cs-mun", window.GEO_MUN, valsM, { filtro: (k) => k.startsWith("12"), ajustar: true,
-        escala: escM, borde: 0.6, etqSinDato: "secreto estadístico" }));
+      const cs = (D.municipios_ultimo || []).filter((r) => r.codigo.startsWith("12"));
+      mapaMunicipal("g-cs-mun", "b-cs-medida", "tit-cs-mun", cs,
+        { filtro: (k) => k.startsWith("12"), ajustar: true, borde: 0.6, etqSinDato: "secreto estadístico" },
+        `, por municipio, ${cs[0]["año"]}`);
     }));
     // tabla de municipios de la provincia: buscador y orden por columna
     {
