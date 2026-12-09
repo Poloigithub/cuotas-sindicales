@@ -111,3 +111,11 @@ def test_sexo_ccaa_cuadra_con_nacional():
         nac = q[(q.nivel_territorial == "nacional") & (q.desagregacion == "sexo") & (q.año == y)].numero.iloc[0]
         cc = q[(q.nivel_territorial == "ccaa") & (q.tabla == "genero") & (q.año == y)].groupby("codigo").numero.first()
         assert len(cc) == 15 and 0.98 < cc.sum() / nac <= 1.0
+
+
+def test_datos_web_tienen_todos_los_bloques():
+    """Los gráficos de la web leen estos bloques de datos.json; si falta uno, el gráfico sale vacío sin error."""
+    d = json.loads((ROOT / "web" / "datos.json").read_text())
+    for k in ["evolucion", "tramos", "sexo", "nacionalidad", "ccaa", "provincias", "serie_ccaa", "marco",
+              "profundizar", "concentracion", "perfil", "evolucion_ccaa"]:
+        assert k in d, k

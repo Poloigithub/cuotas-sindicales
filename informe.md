@@ -466,6 +466,26 @@ Código en `src/evolucion_ccaa.py`; figura f20. La ratio sobre asalariados EPA (
 
 - **Sexo** (declaraciones individuales): la tasa de los hombres baja en las 15 comunidades y la de las mujeres sube en 13 (baja solo en Aragón y Madrid). Las mujeres superan a los hombres en 10 comunidades en 2024 (en 1 en 2013). El cambio total sigue sobre todo al de los hombres (correlación 0,91): Asturias, hombres del 19,3 % al 16,3 %; Aragón, −2,6 puntos. Donde sube, la subida es femenina: Castilla y León, mujeres del 12,6 % al 15,4 %; La Rioja, +2,2. Hipótesis (no comprobable con estos datos, que no tienen sector): retroceso de la afiliación masculina industrial y peso creciente de las mujeres en los servicios públicos.
 
+## 7. Qué significa para la acción sindical
+
+Conclusiones a partir de asociaciones, no de causas; las cifras son un mínimo y no hay datos de edad ni de sector.
+
+**Dónde hay margen**
+
+- **Empleo precario y mal pagado**: el 33 % de las declaraciones con rentas del trabajo está por debajo de 12.000 €, frente al 10 % de las que deducen cuota.
+- **Población extranjera**: 7,8 % de las declaraciones con trabajo, 1,9 % de las que tienen cuota (tasa 2,5 % frente a 10,8 %).
+- **Grandes áreas metropolitanas**: las seis mayores ciudades tienen una tasa del 8,9 %, frente al 13,4 % de las demás capitales; Madrid (8,9 %) y Cataluña (7,7 %) están abajo sin que lo expliquen renta ni nacionalidad.
+- **Territorio a más de 25 km de una ciudad**: tasa de 8,6 %–8,9 %.
+- **Hombres del norte industrial**: la tasa de los hombres baja en las 15 comunidades (Asturias, −3,1 puntos).
+
+**Lo que crece**: la afiliación declarada de las mujeres (sube en 13 comunidades; superan a los hombres en 10), el interior y las islas. Hipótesis: servicios públicos.
+
+**Una medida sencilla**: recordar a la afiliación, en cada campaña de la renta, que anote la cuota (el borrador no la trae). Ahorra impuestos y acerca la estadística a la afiliación real.
+
+**Castellón**: tasa provincial 9,4 % (régimen común, 10,2 %); capital 11,6 % frente a 8,5 % del resto. Márgenes en las ciudades del azulejo (Vila-real 8,3 %, Onda 8,9 %) y el litoral turístico del norte (Peníscola, Alcalà de Xivert, Orpesa, en torno al 5 %).
+
+**Para ir más allá**: temporalidad y tamaño de empresa por comunidad (EPA); delegados por provincia y sindicato (Portal de Transparencia); afiliación de los propios sindicatos.
+
 ## Métodos
 
 - **Descarga**: tablas web de la AEAT recorriendo todas las variantes (tipo de declaración, sexo, nacionalidad, tramo) y Excel de datos base municipales. Una petición cada 1–2 s, caché en disco, reintentos. Detalle en [proceso.md](docs/proceso.md).

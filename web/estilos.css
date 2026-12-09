@@ -97,3 +97,19 @@ table.ordenable th[aria-sort="descending"]::after { content: " ▼"; font-size: 
 #d-cs-mun table { font-variant-numeric: tabular-nums; }
 .tabla-scroll { overflow-x: auto; }
 #t-cs-mun td:not(:first-child), #t-cs-mun th:not(:first-child) { white-space: nowrap; }
+
+/* Bloques y resumen agrupado */
+nav.indice .grupo { font-weight: 600; color: var(--texto); margin-left: 6px; }
+nav.indice .grupo:first-child { margin-left: 0; }
+nav.indice a.destacado { color: var(--acento); font-weight: 600; }
+header.bloque { margin: 72px 0 8px; padding: 14px 0 10px; border-top: 3px solid var(--texto); }
+header.bloque .bloque-num { display: block; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--acento); }
+header.bloque .bloque-tit { display: block; font-size: 30px; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; }
+#bloque-anexo { border-top-color: var(--linea); }
+#bloque-anexo .bloque-num { color: var(--texto-2); }
+.claves-etq { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--acento); margin: 20px 0 4px; }
+.claves-concl { font-weight: 600; margin: 12px 0 24px; }
+#conclusiones { background: var(--fondo-2); border-radius: 8px; padding: 24px 24px 8px; margin-top: 56px; }
+ul.conclusiones li { margin-bottom: 10px; }
+header.bloque + section { border-top: 0; margin-top: 0; padding-top: 16px; }
+#conclusiones { border-top: 0; }

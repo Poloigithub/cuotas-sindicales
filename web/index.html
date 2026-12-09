@@ -7,51 +7,63 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796807368">
+<link rel="stylesheet" href="estilos.css?v=1796811635">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
+  <span class="grupo">Quién</span>
   <a href="#cuantos">1. Cuántos</a>
-  <a href="#marco">2. EPA y OCDE</a>
-  <a href="#normativa">3. Normativa</a>
-  <a href="#cuanto">4. Cuánto se paga</a>
-  <a href="#renta">5. Renta</a>
-  <a href="#sexo">6. Mujeres y hombres</a>
-  <a href="#nacionalidad">7. Nacionalidad</a>
-  <a href="#territorio">8. Comunidades y provincias</a>
+  <a href="#radiografia">2. Radiografía</a>
+  <a href="#renta">3. Renta</a>
+  <a href="#sexo">4. Mujeres y hombres</a>
+  <a href="#nacionalidad">5. Nacionalidad</a>
+  <a href="#cuanto">6. Cuánto se paga</a>
+  <span class="grupo">Dónde</span>
+  <a href="#territorio">7. Comunidades y provincias</a>
+  <a href="#concentracion">8. Capitales y ciudades</a>
   <a href="#municipios">9. Municipios</a>
-  <a href="#cp">10. Códigos postales</a>
-  <a href="#castellon">11. Provincia de Castellón</a>
-  <a href="#explicacion">12. Por qué Madrid y Cataluña</a>
-  <a href="#municipal">13. Qué acompaña a la tasa</a>
-  <a href="#serie">14. 2020 y convergencia</a>
-  <a href="#concentracion">15. Capitales y ciudades</a>
-  <a href="#radiografia">16. Radiografía</a>
-  <a href="#evolucion-ccaa">17. Quién sube y quién baja</a>
+  <a href="#castellon">10. Castellón</a>
+  <a href="#explicacion">11. Madrid y Cataluña</a>
+  <span class="grupo">Evolución</span>
+  <a href="#evolucion-ccaa">12. Quién sube y quién baja</a>
+  <a href="#serie">13. 2020</a>
+  <a href="#conclusiones" class="destacado">14. Conclusiones</a>
+  <span class="grupo">Anexo</span>
+  <a href="#marco">A1. EPA y OCDE</a>
+  <a href="#normativa">A2. Normativa</a>
+  <a href="#municipal">A3. Modelo municipal</a>
+  <a href="#cp">A4. Códigos postales</a>
   <a href="#metodo">Metodología</a>
 </nav>
 <main>
 <p class="cabecera">Elaborado por <b>@poloi</b> · usando Claude Opus 5.5 · 6 de diciembre de 2026 · <a href="https://github.com/Poloigithub/cuotas-sindicales">datos y código</a></p>
 <h1>¿Quién se desgrava la cuota sindical en España?</h1>
 <p>La cuota sindical es un gasto deducible en el IRPF. La Agencia Tributaria publica cuántas declaraciones la deducen y por cuánto dinero, por nivel de renta, sexo, nacionalidad y territorio. Este análisis reúne esos datos de <b>2013 a 2024</b> y los compara con la Encuesta de Población Activa (EPA) y con la tasa de afiliación sindical de la OCDE.</p>
+<p class="claves-etq">Quién</p>
 <ul class="claves">
-  <li><b><span data-c="decl_cuota_mill">2,28</span> millones de declaraciones dedujeron cuota sindical en <span data-c="año">2024</span></b>, por <span data-c="importe_mill">337</span> millones de euros. Es el <span data-c="tasa_rc">10,2 %</span> de las declaraciones con rentas del trabajo.</li>
-  <li><b>Bajó hasta 2016 y desde entonces sube.</b> Entre 2013 y 2016 cayó un 3 %; entre 2016 y 2024 creció un 27 %, algo más que el empleo asalariado (22 %). La proporción sobre las declaraciones con rentas del trabajo apenas se mueve: entre el 9,7 % y el 10,7 %.</li>
-  <li><b>La cifra fiscal es parecida a la de la OCDE.</b> Las declaraciones con cuota equivalen al 13,1 % de los asalariados de la EPA; la OCDE da una afiliación del 12,5 % en 2023. Pero no miden lo mismo: el IRPF también recoge a pensionistas y parados que pagan cuota, y deja fuera a quien no declara o no la anota.</li>
-  <li><b>Hacienda no sabe quién paga cuota.</b> La empresa no la comunica en el modelo 190 y el borrador no la incluye: hay que anotarla a mano. Los datos son un <b>mínimo</b>.</li>
+  <li><b><span data-c="decl_cuota_mill">2,28</span> millones de declaraciones dedujeron cuota sindical en <span data-c="año">2024</span></b>, por <span data-c="importe_mill">337</span> millones de euros.</li>
+  <li><b>La cifra de referencia es la tasa: el <span data-c="tasa_rc">10,2 %</span> de las declaraciones con rentas del trabajo.</b> Hacienda no sabe quién paga cuota: la empresa no la comunica y el borrador no la incluye, así que hay que anotarla a mano. Los datos son un <b>mínimo</b>. (Sobre los asalariados de la EPA saldría un <span data-c="ev_ratio_asal_fin">13,1 %</span>, cerca de la afiliación de la OCDE, pero mezcla fuentes distintas: <a href="#marco">anexo A1</a>.)</li>
+  <li><b>La declaración tipo con cuota</b> tiene rentas del trabajo de entre 21.000 y 60.000 € (<span data-c="pf_21_60_cuota_fin">67 %</span>), es individual, de nacionalidad española y de una ciudad o su entorno; ya es tan a menudo de una mujer como de un hombre. Paga <span data-c="pf_cuota_media_fin">148</span> € al año, menos que en 2013 en euros constantes. <a href="#radiografia">Sección 2</a>.</li>
   <li><b>Deducen cuota sobre todo las rentas medias.</b> El <span data-c="tasa_30_60">17,7 %</span> de las declaraciones de entre 30.000 y 60.000 € la deducen; por debajo de 12.000 €, menos del 6 %.</li>
   <li><b>Las mujeres la deducen tanto o más que los hombres.</b> En 2013 los hombres iban dos puntos por delante; en 2021 se igualan y desde 2022 las mujeres están por encima (<span data-c="tasa_mujer">10,7 %</span> frente a <span data-c="tasa_hombre">10,3 %</span> en <span data-c="año">2024</span>), aunque pagan una cuota media más baja.</li>
   <li><b>Las personas extranjeras casi no aparecen:</b> el <span data-c="tasa_extranjero">2,5 %</span> de sus declaraciones deduce cuota, frente al <span data-c="tasa_nacional">10,8 %</span> de las de nacionalidad española.</li>
-  <li><b>Norte alto, Mediterráneo y Madrid bajos.</b> Cantabria, La Rioja, Asturias y Castilla y León están en el 14 % o más; Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) y Madrid (<span data-c="tasa_madrid">8,9 %</span>) son las comunidades más bajas. Burgos (<span data-c="tasa_burgos">17,1 %</span>) y Palencia (16,5 %) encabezan las provincias; Girona (<span data-c="tasa_girona">5,5 %</span>) es la última.</li>
-  <li><b>Madrid y Cataluña no están abajo por declarar menos, ni por su renta, ni por su población extranjera</b>: con su mezcla de rentas deberían estar por encima de la media, y entre las declaraciones españolas también están abajo. Cataluña tiene más delegados sindicales por asalariado que Madrid o Andalucía. <a href="#explicacion">Ver sección 12</a>.</li>
-  <li><b>La caída de 2020 no fue una pérdida de cuotas</b>: los ERTE obligaron a declarar a más gente. Con el denominador de 2019, la tasa habría subido al <span data-c="e20_t20_den19">10,2 %</span>. <a href="#serie">Sección 14</a>.</li>
-  <li><b>Las cuotas se concentran en las capitales medianas, no en las metrópolis.</b> Las 40 capitales de provincia que no son una de las seis mayores ciudades reúnen el <span data-c="conc_cap_cuota">19,9 %</span> de las declaraciones con cuota con solo el <span data-c="conc_cap_trab">15,1 %</span> de las declaraciones con rentas del trabajo. Madrid, Barcelona y las otras cuatro mayores ciudades quedan por debajo de su peso. <a href="#concentracion">Sección 15</a>.</li>
-  <li><b>La declaración tipo con cuota</b> tiene rentas del trabajo de entre 21.000 y 60.000 € (<span data-c="pf_21_60_cuota_fin">67 %</span>), es individual, de nacionalidad española y de una ciudad o su entorno; ya es tan a menudo de una mujer como de un hombre. <a href="#radiografia">Sección 16</a>.</li>
-  <li><b>El mapa es estable desde 2013, pero no inmóvil.</b> Desde 2016 la tasa sube en <span data-c="ev_n_suben16">11</span> de <span data-c="ev_n_ccaa">15</span> comunidades; bajan Asturias, Aragón, Cataluña y Madrid. No va con la subida de los salarios. <a href="#evolucion-ccaa">Sección 17</a>.</li>
-  <li><b>La cuota media es de 148 € al año</b>, y en euros constantes es más baja que hace diez años (156 € en 2013, a precios de 2024).</li>
 </ul>
+<p class="claves-etq">Dónde</p>
+<ul class="claves">
+  <li><b>Norte alto, Mediterráneo y Madrid bajos.</b> Cantabria, La Rioja, Asturias y Castilla y León están en el 14 % o más; Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) y Madrid (<span data-c="tasa_madrid">8,9 %</span>) son las comunidades más bajas. Burgos (<span data-c="tasa_burgos">17,1 %</span>) y Palencia (16,5 %) encabezan las provincias; Girona (<span data-c="tasa_girona">5,5 %</span>) es la última.</li>
+  <li><b>Las cuotas se concentran en las capitales medianas, no en las metrópolis.</b> Las 40 capitales de provincia que no son una de las seis mayores ciudades reúnen el <span data-c="conc_cap_cuota">19,9 %</span> de las declaraciones con cuota con solo el <span data-c="conc_cap_trab">15,1 %</span> de las declaraciones con rentas del trabajo. Madrid, Barcelona y las otras cuatro mayores ciudades quedan por debajo de su peso. <a href="#concentracion">Sección 8</a>.</li>
+  <li><b>Madrid y Cataluña no están abajo por declarar menos, ni por su renta, ni por su población extranjera</b>: con su mezcla de rentas deberían estar por encima de la media, y entre las declaraciones españolas también están abajo. Cataluña tiene más delegados sindicales por asalariado que Madrid o Andalucía. <a href="#explicacion">Ver sección 11</a>.</li>
+</ul>
+<p class="claves-etq">Cómo evoluciona</p>
+<ul class="claves">
+  <li><b>Bajó hasta 2016 y desde entonces sube.</b> Entre 2013 y 2016 cayó un 3 %; entre 2016 y 2024 creció un 27 %, algo más que el empleo asalariado (22 %). La proporción sobre las declaraciones con rentas del trabajo apenas se mueve: entre el 9,7 % y el 10,7 %.</li>
+  <li><b>El mapa es estable desde 2013, pero no inmóvil.</b> Desde 2016 la tasa sube en <span data-c="ev_n_suben16">11</span> de <span data-c="ev_n_ccaa">15</span> comunidades; bajan Asturias, Aragón, Cataluña y Madrid. No va con la subida de los salarios. <b>La tasa de los hombres baja en las <span data-c="ev_sx_varon_baja">15</span> comunidades y la de las mujeres sube en <span data-c="ev_sx_mujer_sube">13</span></b>. <a href="#evolucion-ccaa">Sección 12</a>.</li>
+  <li><b>La caída de 2020 no fue una pérdida de cuotas</b>: los ERTE obligaron a declarar a más gente. Con el denominador de 2019, la tasa habría subido al <span data-c="e20_t20_den19">10,2 %</span>. <a href="#serie">Sección 13</a>.</li>
+</ul>
+<p class="claves-concl"><a href="#conclusiones">Qué significa para la acción sindical →</a></p>
 <div class="nota-metodo"><b>Cómo leer los datos.</b> La unidad es la <b>declaración</b>, no la persona: una declaración conjunta puede incluir dos cuotas. Solo cubre el <b>régimen fiscal común</b>: no incluye el País Vasco ni Navarra, que tienen Hacienda propia. Es un <b>mínimo</b>: no cuenta a quien no declara ni a quien no anota la cuota. «Tasa» = declaraciones con cuota sindical / declaraciones con rentas del trabajo, salvo que se diga otra cosa.</div>
 
+<header class="bloque" id="bloque-quien"><span class="bloque-num">Bloque I</span><span class="bloque-tit">Quién deduce la cuota sindical</span></header>
 <section id="cuantos">
 <h2><span class="num">1.</span>2,28 millones de declaraciones deducen cuota sindical</h2>
 <p class="entradilla">Tras tres años de caída (2013-2016), la cifra sube cada año salvo en 2019, y en 2024 alcanza su máximo de la serie.</p>
@@ -66,57 +78,32 @@
 <p>La subida desde 2016 acompaña al crecimiento del empleo y del número de declaraciones. Por eso la proporción de declaraciones con rentas del trabajo que deducen cuota se mantiene entre el 9,7 % (2020) y el 10,7 % (2013): <b>más gente deduce cuota, pero en la misma proporción que antes</b>.</p>
 </section>
 
-<section id="marco">
-<h2><span class="num">2.</span>Del empleo a la cuota deducida</h2>
-<p class="entradilla">Para entender la cifra hay que situarla: cuánta gente trabaja (EPA), cuánta declara la renta y cuánta está afiliada según la OCDE.</p>
-<p class="titulo-graf">Del empleo a la cuota deducida, <span id="año-embudo"></span> (millones)</p>
-<div class="grafico" id="g-embudo"></div>
-<p class="nota">AEAT; INE, EPA (medias anuales, sin País Vasco ni Navarra); OCDE/AIAS ICTWSS. Las declaraciones con rentas del trabajo superan a los asalariados porque incluyen pensiones y prestaciones por desempleo, que fiscalmente son rentas del trabajo.</p>
-<p>Hay más declaraciones con rentas del trabajo (21,9 millones en 2023) que personas asalariadas (16,8 millones en la EPA, en el mismo territorio). La razón es que <b>pensiones y paro cuentan como rentas del trabajo</b> en el IRPF. Así que la tasa sobre declaraciones con rentas del trabajo mezcla asalariados, pensionistas y parados.</p>
-<p class="titulo-graf">Dos medidas de la afiliación (% de asalariados)</p>
-<div class="grafico" id="g-ocde"></div>
-<p class="nota">IRPF: declaraciones con cuota sindical / asalariados de la EPA (régimen común). OCDE: afiliados / asalariados, España (indicador <i>trade union density</i>).</p>
-<p>Las dos series se parecen en el nivel (12-14 %) pero no en la tendencia: la OCDE baja del 16,1 % (2013) al 12,5 % (2023), mientras que la serie fiscal se queda estable. Desde 2021, <b>hay más declaraciones con cuota que afiliados estimados por la OCDE</b> (un 6 % más en 2023).</p>
-<div class="nota-metodo"><b>¿Por qué no cuadran?</b> Empujan hacia arriba: pensionistas y parados afiliados que deducen la cuota (la OCDE solo cuenta asalariados) y personas con dos afiliaciones. Empujan hacia abajo: afiliados que no declaran (están por debajo del límite de 22.000 €), que declaran sin anotar la cuota o que viven en el País Vasco o Navarra. No se puede saber cuánto pesa cada efecto con estos datos.</div>
-</section>
-
-<section id="normativa">
-<h2><span class="num">3.</span>Qué dice la ley, y por qué mucha gente no la deduce</h2>
-<p class="entradilla">La cuota sindical es deducible sin límite, pero Hacienda no la conoce: hay que anotarla a mano.</p>
-<h3>Un gasto deducible del trabajo, sin límite</h3>
-<p>El <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a19">artículo 19.2.d de la Ley del IRPF</a> considera gasto deducible de los rendimientos del trabajo «las cuotas satisfechas a sindicatos». No tiene límite (las de colegios profesionales, sí: 500 € al año, y solo si la colegiación es obligatoria). Se anota en la casilla 0014 de la declaración (en años anteriores, 011, 012 o 013).</p>
-<p>La deducción reduce la base imponible, no el impuesto. El ahorro real es la cuota por el tipo marginal: con la cuota media de 148 €, entre <b>28 y 44 € al año</b> para quien tributa al 19-30 %, y <b>nada</b> para quien no llega a pagar IRPF.</p>
-<h3>El borrador no la incluye</h3>
-<p>Las empresas informan a Hacienda de lo que pagan y retienen en el <b>modelo 190</b>. Ese modelo recoge las cotizaciones a la Seguridad Social, pero <b>no las cuotas sindicales</b>, aunque se descuenten en nómina (Orden EHA/3127/2009). Los sindicatos tampoco tienen que informar. Por eso, los datos fiscales no las traen y la persona tiene que añadirlas en Renta WEB.</p>
-<h3>Por qué una persona afiliada puede no aparecer</h3>
-<table class="datos">
-<thead><tr><th>Motivo</th><th>Tipo</th></tr></thead>
+<section id="radiografia">
+<h2><span class="num">2.</span>Radiografía: cómo es la declaración que deduce cuota</h2>
+<p class="entradilla">La declaración tipo que deduce cuota sindical es la de una persona con rentas del trabajo de entre 21.000 y 60.000 € (<span data-c="pf_21_60_cuota_fin">67 %</span> de las declaraciones con cuota), que declara de forma individual, de nacionalidad española y que vive en una capital, en una ciudad grande o a menos de 25 km de una. Ya es tan a menudo una mujer como un hombre, y paga <span data-c="pf_cuota_media_fin">148</span> € al año.</p>
+<table class="datos" id="t-perfil">
+<thead><tr><th>Rasgo</th><th>Con cuota, <span data-c="pf_desde">2013</span></th><th>Con cuota, <span data-c="año">2024</span></th><th>Todas las declaraciones con rentas del trabajo, <span data-c="año">2024</span></th></tr></thead>
 <tbody>
-<tr><td>No está obligada a declarar (un pagador y menos de 22.000 €) y no declara</td><td>Normativo</td></tr>
-<tr><td>Declara, pero no añade la cuota al borrador</td><td>Administrativo</td></tr>
-<tr><td>No le compensa: su base liquidable es cero y la cuota no le ahorra nada</td><td>Económico</td></tr>
-<tr><td>Vive en el País Vasco o Navarra (régimen foral)</td><td>Territorial</td></tr>
-<tr><td>Declaración conjunta: dos cuotas en una sola declaración</td><td>Estadístico</td></tr>
+<tr><td>Mujeres (entre las declaraciones individuales)</td><td><span data-c="pf_mujer_cuota_ini">47 %</span></td><td><b><span data-c="pf_mujer_cuota_fin">51 %</span></b></td><td><span data-c="pf_mujer_trabajo_fin">50 %</span></td></tr>
+<tr><td>Declaración conjunta</td><td><span data-c="pf_conjunta_cuota_ini">16 %</span></td><td><span data-c="pf_conjunta_cuota_fin">7 %</span></td><td><span data-c="pf_conjunta_trabajo_fin">9 %</span></td></tr>
+<tr><td>Nacionalidad extranjera</td><td><span data-c="pf_extranjero_cuota_ini">1,2 %</span></td><td><span data-c="pf_extranjero_cuota_fin">1,9 %</span></td><td><span data-c="pf_extranjero_trabajo_fin">7,8 %</span></td></tr>
+<tr><td>Rentas de menos de 12.000 €</td><td><span data-c="pf_menos_12_cuota_ini">12 %</span></td><td><span data-c="pf_menos_12_cuota_fin">10 %</span></td><td><span data-c="pf_menos_12_trabajo_fin">33 %</span></td></tr>
+<tr><td>Rentas de 21.000 a 60.000 €</td><td><span data-c="pf_21_60_cuota_ini">56 %</span></td><td><b><span data-c="pf_21_60_cuota_fin">67 %</span></b></td><td><span data-c="pf_21_60_trabajo_fin">44 %</span></td></tr>
+<tr><td>Rentas de más de 60.000 €</td><td><span data-c="pf_mas_60_cuota_ini">4 %</span></td><td><span data-c="pf_mas_60_cuota_fin">9 %</span></td><td><span data-c="pf_mas_60_trabajo_fin">6 %</span></td></tr>
+<tr><td>Tramo de rentas mediano</td><td><span data-c="pf_tramo_mediano_ini">21.000–30.000 €</span></td><td><span data-c="pf_tramo_mediano_fin">30.000–60.000 €</span></td><td>—</td></tr>
+<tr><td>Vive en una capital o ciudad grande</td><td>—</td><td><span data-c="conc_ciudades_cuota">48,3 %</span></td><td><span data-c="conc_ciudades_trab">45,1 %</span></td></tr>
+<tr><td>Vive a más de 25 km de una ciudad</td><td>—</td><td><span data-c="conc_resto_cuota">22,7 %</span></td><td><span data-c="conc_resto_trab">27,0 %</span></td></tr>
+<tr><td>Cuota media al año</td><td><span data-c="pf_cuota_media_ini">127</span> €</td><td><span data-c="pf_cuota_media_fin">148</span> € (mujeres <span data-c="pf_cuota_mujer">141</span> €, hombres <span data-c="pf_cuota_varon">154</span> €)</td><td>—</td></tr>
 </tbody>
 </table>
-<p class="nota">Son explicaciones posibles: la AEAT no publica el motivo de cada caso. Más detalle en el <a href="https://github.com/Poloigithub/cuotas-sindicales/blob/main/docs/marco_normativo.md">marco normativo</a>.</p>
-</section>
-
-<section id="cuanto">
-<h2><span class="num">4.</span><span data-c="cuota_media">148</span> € al año de cuota media, y bajando en términos reales</h2>
-<p class="entradilla">La cuota media sube en euros corrientes, pero menos que los precios: en euros de 2024, en 2013 era de 156 €.</p>
-<p class="titulo-graf">Cuota sindical media deducida por declaración (€)</p>
-<div class="grafico" id="g-media"></div>
-<p class="nota">AEAT; INE, IPC (media anual). Importe deducido / declaraciones con cuota.</p>
-<p>La cuota real se mantuvo hasta 2021 y cayó con la inflación de 2022-2023: las cuotas sindicales no se actualizaron al ritmo de los precios. El importe total deducido (337 millones en 2024) sí crece en términos reales, porque hay más declaraciones.</p>
-<p class="titulo-graf">Sindicatos y colegios profesionales (millones de declaraciones)</p>
-<div class="grafico" id="g-colegios"></div>
-<p class="nota">AEAT. Colegios: solo los de colegiación obligatoria.</p>
-<p>Las cuotas de colegios profesionales crecen más deprisa: un 40 % entre 2013 y 2024, frente al 23 % de las sindicales.</p>
+<p>Frente al conjunto de declaraciones con rentas del trabajo, quien deduce cuota está <b>sobrerrepresentado en las rentas medias</b> y casi ausente en las bajas (un tercio de las declaraciones del trabajo está por debajo de 12.000 €, pero solo una de cada diez con cuota) y entre la población extranjera. En once años, la declaración tipo ha pasado de ser algo más a menudo de un hombre a serlo algo más de una mujer, y su tramo de rentas ha subido, en buena parte por la subida nominal de los salarios (sección 3).</p>
+<p class="titulo-graf">Reparto por tramo de rentas del trabajo: todas las declaraciones y las que deducen cuota, <span data-c="año">2024</span></p>
+<div class="grafico" id="g-perfil-tramos"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF: tablas nacionales por sexo, nacionalidad y tramos de rendimientos. «Mujeres»: entre las declaraciones individuales (las conjuntas, aparte). La residencia sale de la estadística por municipios (sección 8). La estadística no tiene la <b>edad</b> ni el <b>sector de actividad</b> del declarante: la radiografía no puede decir nada de eso.</p>
 </section>
 
 <section id="renta">
-<h2><span class="num">5.</span>Deducen cuota sobre todo las rentas medias</h2>
+<h2><span class="num">3.</span>Deducen cuota sobre todo las rentas medias</h2>
 <p class="entradilla">La tasa sube con la renta hasta los 60.000 € y luego baja. Las rentas bajas casi no deducen la cuota. Y el perfil apenas ha cambiado desde 2013, salvo una bajada lenta en las rentas más altas.</p>
 <p class="titulo-graf">% de declaraciones con rentas del trabajo que deducen cuota sindical, por renta</p>
 <div class="botones" id="b-tramos" aria-label="Año"></div>
@@ -136,7 +123,7 @@
 </section>
 
 <section id="sexo">
-<h2><span class="num">6.</span>Las mujeres ya deducen cuota más que los hombres</h2>
+<h2><span class="num">4.</span>Las mujeres ya deducen cuota más que los hombres</h2>
 <p class="entradilla">En 2013 los hombres iban dos puntos por delante. En 2021 se igualan y desde 2022 las mujeres van por delante.</p>
 <p class="titulo-graf">% de declaraciones individuales que deducen cuota sindical</p>
 <div class="grafico" id="g-sexo"></div>
@@ -145,7 +132,7 @@
 </section>
 
 <section id="nacionalidad">
-<h2><span class="num">7.</span>La población extranjera casi no aparece</h2>
+<h2><span class="num">5.</span>La población extranjera casi no aparece</h2>
 <p class="entradilla">Solo el 2,5 % de las declaraciones de personas extranjeras deduce cuota sindical, cuatro veces menos que las de nacionalidad española.</p>
 <p class="titulo-graf">% de declaraciones que deducen cuota sindical, por nacionalidad</p>
 <div class="grafico" id="g-nac"></div>
@@ -153,8 +140,22 @@
 <p>La diferencia es enorme y estable. Con estos datos no se puede separar cuánto se debe a menor afiliación (empleo más temporal, sectores con poca presencia sindical) y cuánto a declarar sin anotar la cuota.</p>
 </section>
 
+<section id="cuanto">
+<h2><span class="num">6.</span><span data-c="cuota_media">148</span> € al año de cuota media, y bajando en términos reales</h2>
+<p class="entradilla">La cuota media sube en euros corrientes, pero menos que los precios: en euros de 2024, en 2013 era de 156 €.</p>
+<p class="titulo-graf">Cuota sindical media deducida por declaración (€)</p>
+<div class="grafico" id="g-media"></div>
+<p class="nota">AEAT; INE, IPC (media anual). Importe deducido / declaraciones con cuota.</p>
+<p>La cuota real se mantuvo hasta 2021 y cayó con la inflación de 2022-2023: las cuotas sindicales no se actualizaron al ritmo de los precios. El importe total deducido (337 millones en 2024) sí crece en términos reales, porque hay más declaraciones.</p>
+<p class="titulo-graf">Sindicatos y colegios profesionales (millones de declaraciones)</p>
+<div class="grafico" id="g-colegios"></div>
+<p class="nota">AEAT. Colegios: solo los de colegiación obligatoria.</p>
+<p>Las cuotas de colegios profesionales crecen más deprisa: un 40 % entre 2013 y 2024, frente al 23 % de las sindicales.</p>
+</section>
+
+<header class="bloque" id="bloque-donde"><span class="bloque-num">Bloque II</span><span class="bloque-tit">Dónde</span></header>
 <section id="territorio">
-<h2><span class="num">8.</span>El norte deduce el doble que Cataluña</h2>
+<h2><span class="num">7.</span>El norte deduce el doble que Cataluña</h2>
 <p class="entradilla" id="txt-territorio">La tasa va del <span data-c="tasa_cataluña">7,7 %</span> de Cataluña al <span data-c="tasa_rioja">15,8 %</span> de La Rioja (sin contar Ceuta, <span data-c="tasa_ceuta">20,9 %</span>). El mapa dibuja un eje norte-interior alto y una franja mediterránea, Madrid y el suroeste bajos.</p>
 <p class="titulo-graf">% de declaraciones con rentas del trabajo que deducen cuota sindical</p>
 <div class="botones" id="b-terr" aria-label="Año"></div>
@@ -172,13 +173,40 @@
 <p class="nota">Rampa por cuantiles. En gris, País Vasco y Navarra (régimen foral, sin datos).</p>
 <p>Las provincias más altas son <b>Burgos (<span data-c="tasa_burgos">17,1 %</span>), Palencia (16,5 %), La Rioja, Cantabria, Asturias y Valladolid</b>. Coinciden con territorios donde pesan la industria y el empleo público, aunque estos datos no permiten comprobar que esa sea la causa. Las más bajas son las <b>cuatro provincias catalanas</b> (Girona, <span data-c="tasa_girona">5,5 %</span>; Barcelona, 8,0 %), Almería, Huesca, Alicante, Huelva y Madrid.</p>
 <p>La cuota media es más alta donde la tasa es más baja: 156 € en Cataluña y 154 € en Madrid y Murcia, frente a 142-146 € en Asturias, Cantabria, La Rioja y Castilla y León.</p>
-<div class="nota-metodo"><b>Cuidado con Cataluña.</b> Una tasa baja no implica por sí sola menos afiliación: puede influir también cómo se declara (asesorías, borrador) o el tipo de empleo. Las diferencias territoriales son asociaciones, no causas. En la <a href="#explicacion">sección 12</a> se ponen a prueba varias explicaciones.</div>
+<div class="nota-metodo"><b>Cuidado con Cataluña.</b> Una tasa baja no implica por sí sola menos afiliación: puede influir también cómo se declara (asesorías, borrador) o el tipo de empleo. Las diferencias territoriales son asociaciones, no causas. En la <a href="#explicacion">sección 11</a> se ponen a prueba varias explicaciones.</div>
 
-<h3 id="serie-ccaa">Evolución por comunidad</h3>
-<p id="txt-serie-ccaa">El mapa apenas cambia en doce años: las comunidades que estaban arriba en 2013 siguen arriba en 2024. Casi todas siguen la misma curva que el total (bajada hasta 2020 y recuperación después). Las excepciones: <b>Asturias</b> (del 16,7 % al 15,0 %) y <b>Aragón</b> (del 11,9 % al 10,5 %) pierden más de un punto, y <b>Castilla y León</b> es la única que sube claramente (del 12,8 % al 14,0 %). En número de declaraciones, <b>Canarias (+44 %) y Baleares (+43 %)</b> son las que más crecen, al ritmo de su empleo; Asturias apenas varía (+2 %).</p>
-<p><select class="buscador" id="s-ccaa" aria-label="Comunidad"></select></p>
-<div class="grafico" id="g-serie-ccaa"></div>
-<p class="nota">AEAT, Estadística de los declarantes del IRPF, tablas por comunidad, 2013-2024. Denominador: declaraciones con ingresos computables del trabajo. Ceuta y Melilla no tienen tablas propias en esta estadística (son el 0,5 % del total).</p>
+<p>Cómo ha cambiado este mapa desde 2013, comunidad a comunidad, en la <a href="#evolucion-ccaa">sección 12</a>.</p>
+</section>
+
+<section id="concentracion">
+<h2><span class="num">8.</span>Dónde se concentran: capitales, ciudades y resto del territorio</h2>
+<p class="entradilla">Casi la mitad de las declaraciones con cuota sindical (<span data-c="conc_ciudades_cuota">48,3 %</span>) está en <span data-c="conc_ciudades_n">76</span> ciudades: las capitales de provincia y los municipios con más de 50.000 declaraciones con rentas del trabajo. Esas ciudades tienen el <span data-c="conc_ciudades_trab">45,1 %</span> de las declaraciones con rentas del trabajo: concentran algo más cuota de la que les tocaría por tamaño.</p>
+<p>Pero la concentración <b>no está en las metrópolis</b>. Las seis mayores ciudades (Madrid, Barcelona, València, Zaragoza, Sevilla y Málaga) reúnen el <span data-c="conc_g6_cuota">16,3 %</span> de las declaraciones con cuota, menos que su peso en declaraciones con rentas del trabajo (<span data-c="conc_g6_trab">18,7 %</span>); su tasa conjunta es del <span data-c="conc_g6_tasa">8,9 %</span>. Las otras <span data-c="conc_cap_n">40</span> capitales de provincia reúnen el <span data-c="conc_cap_cuota">19,9 %</span> de las cuotas con el <span data-c="conc_cap_trab">15,1 %</span> de las declaraciones, y tienen la tasa más alta de todos los grupos: <span data-c="conc_cap_tasa">13,4 %</span>. El territorio alejado de las ciudades queda por debajo: <span data-c="conc_resto_cuota">22,7 %</span> de las cuotas con el <span data-c="conc_resto_trab">27,0 %</span> de las declaraciones.</p>
+<p class="titulo-graf">Peso de cada tipo de municipio en las declaraciones con rentas del trabajo y en las que deducen cuota, <span data-c="año">2024</span></p>
+<div class="grafico" id="g-conc-grupos"></div>
+<p class="nota">AEAT, IRPF por municipios (solo sindicatos), régimen común. Ciudad grande: 50.000 declaraciones con rentas del trabajo o más (unos 100.000 habitantes). Seis mayores ciudades: más de 250.000. Entorno: a menos de <span data-c="conc_radio">25</span> km en línea recta de una capital o ciudad grande. Las declaraciones con cuota de los municipios con secreto estadístico (un 0,3 % del total) no se pueden asignar a ningún grupo.</p>
+<p>En números absolutos, Madrid y Barcelona suman <span data-c="conc_cuota_madrid_bcn">203.193</span> declaraciones con cuota (<span data-c="conc_mad_bcn_pct">8,9 %</span> del total), y las diez ciudades con más cuotas, el <span data-c="conc_top10">20,6 %</span>. La mitad de todas las declaraciones con cuota está en <span data-c="conc_mitad_cuota">80</span> municipios; la mitad de las declaraciones con rentas del trabajo, en <span data-c="conc_mitad_trab">103</span>. La cuota sindical está, por tanto, algo más concentrada que el empleo que declara.</p>
+<p class="titulo-graf">Tipo de municipio</p>
+<div class="grafico" id="g-conc-mapa"></div>
+<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte. Pasa por encima para ver la ciudad más cercana y la tasa.</p>
+
+<h3>Cuanto más lejos de una ciudad, menos cuota</h3>
+<p>La tasa es del <span data-c="conc_dist_ciudad">10,9 %</span> en las ciudades, del <span data-c="conc_dist_0_10">10,8 %</span> a menos de 10 km y del <span data-c="conc_dist_10_25">10,4 %</span> entre 10 y 25 km. A partir de 25 km cae a la zona del <span data-c="conc_dist_25_50">8,6 %</span>–<span data-c="conc_dist_50">8,9 %</span>.</p>
+<p class="titulo-graf">% con cuota sindical según la distancia a la capital o ciudad grande más cercana, <span data-c="año">2024</span></p>
+<div class="grafico" id="g-conc-dist"></div>
+<p class="nota">Distancia en línea recta entre puntos interiores de cada municipio. Solo municipios con dato (los que tienen secreto estadístico son pequeños y casi todos están lejos de las ciudades).</p>
+
+<h3>El efecto capital, dentro de cada provincia</h3>
+<p>En <span data-c="conc_cap_mas">39</span> de las <span data-c="conc_cap_total">46</span> provincias, la capital tiene una tasa más alta que el resto de su provincia. La diferencia es máxima en provincias del interior con capital administrativa y de servicios: Ávila (18,7 % frente a 7,6 %), Cuenca, Jaén, Albacete o Almería. Las excepciones son las provincias donde el cinturón industrial o metropolitano pesa más que la capital: Madrid, Barcelona, Asturias, Cantabria, Valladolid, A Coruña y Pontevedra. En la provincia de Castellón, Castelló de la Plana tiene el <span data-c="conc_cs_trab">30 %</span> de las declaraciones con rentas del trabajo y el <span data-c="conc_cs_cuota">37 %</span> de las que deducen cuota (<span data-c="conc_cs_tasa_cap">11,6 %</span> frente al <span data-c="conc_cs_tasa_resto">8,5 %</span> del resto de la provincia).</p>
+<p class="titulo-graf">% con cuota sindical: capital de provincia frente al resto de la provincia, <span data-c="año">2024</span></p>
+<div class="grafico" id="g-conc-cap"></div>
+<p class="nota">Ordenado de más a menos ventaja de la capital. El resto de la provincia se calcula con el total provincial menos la capital, así que incluye los municipios con secreto estadístico. Sin Ceuta y Melilla (no hay datos municipales) ni las provincias forales.</p>
+<p>¿Es por ser capital o porque las capitales tienen otra renta, otra población y otros sectores? Un modelo compara cada municipio solo con los de su provincia y añade los mismos rasgos que el modelo de la anexo A3 (renta, extranjeros, industria y agricultura). Con esos controles, <b>ser capital de provincia va con <span data-c="conc_mod_capital">2,4</span> puntos más de tasa</b> que un municipio de la misma provincia a más de 50 km de cualquier ciudad; estar a menos de 10 km de una ciudad, con <span data-c="conc_mod_0_10">2,2</span> puntos más, y entre 10 y 25 km, con <span data-c="conc_mod_10_25">1,5</span>. Más allá de 25 km el efecto desaparece (<span data-c="conc_mod_25_50">0,4</span>). Las seis mayores ciudades apenas se separan del resto de su provincia (<span data-c="conc_mod_grandes6">1,0</span> punto, en el límite de la significación).</p>
+<table class="datos" id="t-conc-modelo">
+<thead><tr><th>Frente a municipios de la misma provincia a más de 50 km</th><th>Solo la provincia</th><th>Con controles</th></tr></thead>
+<tbody></tbody>
+</table>
+<p class="nota">Puntos porcentuales de tasa, con intervalo de confianza del 95 %. Mínimos cuadrados ponderados por declaraciones con rentas del trabajo, efectos fijos de provincia y errores robustos. Los controles van estandarizados, como en la anexo A3; el modelo con controles solo incluye municipios de más de 500 habitantes (censo). Son asociaciones, no efectos causales: en las capitales se concentran la administración pública, la sanidad y la enseñanza, que el modelo no separa.</p>
 </section>
 
 <section id="municipios">
@@ -200,30 +228,8 @@
 </table>
 </section>
 
-<section id="cp">
-<h2><span class="num">10.</span>Códigos postales</h2>
-<p class="entradilla" id="txt-cp">Foto fija de 2024: 879 códigos postales de los 68 municipios más grandes del régimen común. Busca el tuyo en la tabla.</p>
-<div class="nota-metodo"><b>Ojo: no es lo mismo.</b> En la estadística por código postal, la AEAT suma en una sola línea las cuotas a <b>sindicatos y a colegios profesionales</b>. Por eso esta tasa es más alta que la de las secciones anteriores y no se puede leer como afiliación sindical. Solo hay datos de los municipios grandes.</div>
-<p>Entre los municipios grandes, la línea combinada va del <b>8,9 % de Mataró</b> y el 9,2 % de Sabadell y Pozuelo de Alarcón al <b>22,0 % de Albacete</b>, el 21,5 % de Burgos y el 21,3 % de Algeciras. Dentro de una ciudad las diferencias son aún mayores: en Barcelona, los códigos del centro (08001, 08002) se quedan en el 5-6 %; en Logroño, Zaragoza, Valladolid o Albacete hay códigos postales por encima del 26 %.</p>
-<h3>Mapa por código postal</h3>
-<p><select class="buscador" id="s-cp-mun" aria-label="Municipio"></select></p>
-<div class="grafico" id="g-mapa-cp"></div>
-<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
-<p class="nota">AEAT, 2024 (sindicatos y colegios sumados). Contornos de los códigos postales: <a href="https://github.com/inigoflores/ds-codigos-postales">inigoflores/ds-codigos-postales</a> (2017). La escala de colores es la misma para todos los municipios, para que se puedan comparar.</p>
-<h3>Castelló de la Plana</h3>
-<p>En Castelló, el 13,7 % de las declaraciones con rentas del trabajo deduce cuota sindical o de colegio (12.687 declaraciones). La tasa solo sindical del municipio, con los Excel de la AEAT, es del 11,6 %: <b>los colegios añaden unos dos puntos</b>. El centro (12001) queda en el 10,2 %; los barrios de los códigos 12003, 12005 y 12006, en torno al 14,5 %; el Grau (12100), en el 12,4 %. Respecto a 2023 los valores apenas cambian.</p>
-<p class="titulo-graf">Castelló de la Plana: % con cuota sindical o de colegio, por código postal, 2024</p>
-<div class="grafico" id="g-castello"></div>
-<p class="nota">AEAT, Estadística de los declarantes del IRPF por código postal, 2024. «Resto»: declaraciones del municipio sin código postal asignado a los anteriores.</p>
-<p><input class="buscador" id="buscar-cp" type="search" placeholder="Código postal o municipio…" aria-label="Buscar código postal o municipio"></p>
-<table class="datos" id="t-cp">
-<thead><tr><th>CP</th><th>Municipio</th><th>% con cuota</th><th>Con cuota</th><th>Con trabajo</th></tr></thead>
-<tbody></tbody>
-</table>
-</section>
-
 <section id="castellon">
-<h2><span class="num">11.</span>Provincia de Castellón</h2>
+<h2><span class="num">10.</span>Provincia de Castellón</h2>
 <p class="entradilla">En 2024, el <span data-c="tasa_prov_castellon">9,4 %</span> de las declaraciones con rentas del trabajo de la provincia deduce cuota sindical (<span data-c="decl_prov_castellon">29.312</span> declaraciones), por debajo del <span data-c="tasa_rc">10,2 %</span> del régimen común.</p>
 <p>Entre los municipios con más de 3.000 declaraciones, <b>Castelló de la Plana</b> es el más alto (11,6 %), seguido de la Vall d'Uixó (10,7 %), Borriol (10,6 %) y Betxí (10,0 %). Las ciudades del azulejo quedan por debajo de la media provincial: Vila-real (8,3 %), Onda (8,9 %), l'Alcora (9,9 %). Las más bajas son las del litoral turístico del norte: <b>Peníscola (5,0 %), Alcalà de Xivert (5,1 %) y Orpesa (5,3 %)</b>, y Benicarló (6,5 %).</p>
 <p class="titulo-graf" id="tit-cs-mun">% que deduce cuota sindical, por municipio, 2024</p>
@@ -247,7 +253,7 @@
 </section>
 
 <section id="explicacion">
-<h2><span class="num">12.</span>¿Por qué Madrid y Cataluña salen tan bajas?</h2>
+<h2><span class="num">11.</span>¿Por qué Madrid y Cataluña salen tan bajas?</h2>
 <p class="entradilla">Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) y Madrid (<span data-c="tasa_madrid">8,9 %</span>) tienen mucho empleo asalariado y, sin embargo, son las comunidades donde menos declaraciones deducen cuota. Hemos puesto a prueba cuatro explicaciones. Ninguna basta por sí sola.</p>
 
 <h3>¿Es que allí declara menos gente?</h3>
@@ -257,7 +263,7 @@
 <p class="nota">AEAT: Estadística de los declarantes del IRPF y Mercado de trabajo y pensiones en las fuentes tributarias (modelo 190). Numerador en los dos casos: declaraciones con cuota sindical. El modelo 190 cuenta a cualquiera que cobrara algún salario en el año, aunque fuera unos días; por eso da más asalariados que la EPA. La línea discontinua es el régimen común con el segundo denominador.</p>
 
 <h3>¿Es por la renta o por la población extranjera?</h3>
-<p>Tampoco. Deducen más cuota las rentas medias y menos las bajas y las extranjeras (secciones 5 y 7). Pero si Madrid y Cataluña tuvieran, en cada tramo de renta, la tasa media de España, saldrían <b>por encima</b> de la media: <span data-c="esp_tramo_madrid">11,4 %</span> y <span data-c="esp_tramo_cataluña">11,2 %</span>. Su mezcla de rentas les favorece; lo que falla es la tasa dentro de cada tramo.</p>
+<p>Tampoco. Deducen más cuota las rentas medias y menos las bajas y las extranjeras (secciones 3 y 5). Pero si Madrid y Cataluña tuvieran, en cada tramo de renta, la tasa media de España, saldrían <b>por encima</b> de la media: <span data-c="esp_tramo_madrid">11,4 %</span> y <span data-c="esp_tramo_cataluña">11,2 %</span>. Su mezcla de rentas les favorece; lo que falla es la tasa dentro de cada tramo.</p>
 <p id="txt-nac-ccaa">Con la nacionalidad pasa lo mismo. Las declaraciones de personas extranjeras son el <span data-c="pct_extr_cataluña">10 %</span> en Cataluña y el <span data-c="pct_extr_madrid">8 %</span> en Madrid, menos que en Baleares (14 %) o Murcia (11 %), y con la tasa nacional de cada grupo esas dos comunidades estarían en la media (<span data-c="esp_nac_cataluña">10,0 %</span> y <span data-c="esp_nac_madrid">10,2 %</span>). Y si solo se miran las declaraciones de nacionalidad española, la tasa sigue baja: <span data-c="tasa_espanoles_cataluña">8,3 %</span> en Cataluña y <span data-c="tasa_espanoles_madrid">9,5 %</span> en Madrid, frente al <span data-c="tasa_espanoles_rc">10,8 %</span> del conjunto.</p>
 <p class="titulo-graf">Tasa real y tasa esperada por la distribución de rentas, <span data-c="año">2024</span></p>
 <div class="grafico" id="g-desc"></div>
@@ -281,93 +287,11 @@
 <div class="nota-metodo"><b>Lo que queda.</b> Ni la renta, ni la nacionalidad, ni declarar menos, ni los delegados explican por qué en Madrid y Cataluña se deduce menos. Queda una diferencia propia de esos territorios que estos datos no permiten atribuir: pueden pesar la forma de pagar la cuota, el uso de asesorías y del borrador, el tipo de empresa o la afiliación misma. Son hipótesis, no resultados.</div>
 </section>
 
-<section id="municipal">
-<h2><span class="num">13.</span>Qué acompaña a una tasa alta en los municipios</h2>
-<p class="entradilla">Un modelo con <span data-c="mod_n">3.783</span> municipios de más de 500 habitantes y cuatro rasgos del censo y del IRPF. No mide causas: dice qué rasgos van juntos.</p>
-<p>Dentro de una misma comunidad, los municipios con <b>más ocupados extranjeros</b> y con <b>más empleo agrario</b> tienen tasas más bajas: una desviación típica más se asocia con <span data-c="mod_extr">−1,0</span> y <span data-c="mod_agri">−2,0</span> puntos, respectivamente. La renta media va con tasas más bajas cuando se comparan municipios de toda España (<span data-c="mod_ingreso_a">−0,9</span> puntos), pero el efecto desaparece al comparar dentro de cada comunidad. El peso de la industria no se asocia con la tasa una vez tenidos en cuenta los demás rasgos. Las variables explican el <span data-c="mod_r2_a">0,34</span> de la varianza, y el <span data-c="mod_r2_b">0,54</span> al añadir la comunidad.</p>
-<table class="datos" id="t-modelo">
-<thead><tr><th>Variable (estandarizada)</th><th>Toda España</th><th>Dentro de cada comunidad</th></tr></thead>
-<tbody></tbody>
-</table>
-<p class="nota">Puntos porcentuales de tasa por cada desviación típica de la variable, con intervalo de confianza del 95 %. Mínimos cuadrados ponderados por declaraciones con rentas del trabajo, errores robustos. IRPF por municipios (<span data-c="año">2024</span>) e INE, Censo anual de población (<span data-c="año">2024</span>, tabla 69999: ocupados por actividad y nacionalidad).</p>
-<h3>El mapa forma manchas</h3>
-<p>Los municipios con tasas altas están rodeados de municipios con tasas altas, y al revés (I de Moran de <span data-c="moran_eb">0,58</span>, muy significativo). Y lo que el modelo no explica también forma manchas (I de Moran del residuo: <span data-c="moran_res">0,51</span>): hay algo territorial, más allá de la renta, la nacionalidad y el sector, que el modelo no recoge. Hay <span data-c="lisa_aa">686</span> municipios en agrupaciones altas (sobre todo Cantabria, Burgos, La Rioja, León, Valladolid, Asturias y el área de Valencia) y <span data-c="lisa_bb">726</span> en agrupaciones bajas (Girona, Lleida, Barcelona, Alicante, Granada, Almería, Málaga, Badajoz).</p>
-<div class="grafico" id="g-lisa"></div>
-<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
-<p class="nota">LISA (indicador local de Moran) sobre la tasa con suavizado bayesiano empírico, vecindad por contigüidad, 999 permutaciones, p &lt; 0,05. Sin corrección por comparaciones múltiples: leer como manchas, no municipio a municipio.</p>
-</section>
-
-<section id="serie">
-<h2><span class="num">14.</span>La serie: el bache de 2020 y un mapa que no converge</h2>
-<p class="entradilla">En 2020 la tasa bajó del <span data-c="e20_t19">9,9 %</span> al <span data-c="e20_t20">9,7 %</span>. Pero las declaraciones con cuota <b>subieron</b> un <span data-c="e20_var_cuota">3,5 %</span>.</p>
-<p>Lo que creció más fue el denominador: las declaraciones con rentas del trabajo, un <span data-c="e20_var_trabajo">5,9 %</span>. En 2020, <span data-c="e20_erte">3,7</span> millones de personas cobraron prestación por ERTE y quienes cobraron a la vez salario y prestación de desempleo pasaron de <span data-c="e20_ad_2019">3,3</span> a <span data-c="e20_ad_2020">6,5</span> millones (modelo 190). Con dos pagadores, mucha más gente quedó obligada a declarar. Con el denominador de 2019, la tasa de 2020 habría sido del <span data-c="e20_t20_den19">10,2 %</span>: <b>la caída es un efecto del denominador, no una pérdida de cuotas</b>.</p>
-<div class="grafico" id="g-2020"></div>
-<p class="nota">AEAT, Estadística de los declarantes del IRPF y modelo 190 (perceptores de desempleo por ERTE).</p>
-<h3>Las diferencias entre comunidades no se reducen</h3>
-<p>La dispersión entre comunidades era de <span data-c="conv_sd0">2,5</span> puntos en <span data-c="conv_desde">2013</span> y es de <span data-c="conv_sd1">2,5</span> en <span data-c="conv_hasta">2024</span>. No hay convergencia: las comunidades altas siguen altas y las bajas, bajas.</p>
-<div class="grafico" id="g-conv"></div>
-<p class="nota">Desviación típica sin ponderar de la tasa de las 15 comunidades de régimen común (sin Ceuta y Melilla), tablas por comunidad de la AEAT.</p>
-</section>
-
-<section id="concentracion">
-<h2><span class="num">15.</span>Dónde se concentran: capitales, ciudades y resto del territorio</h2>
-<p class="entradilla">Casi la mitad de las declaraciones con cuota sindical (<span data-c="conc_ciudades_cuota">48,3 %</span>) está en <span data-c="conc_ciudades_n">76</span> ciudades: las capitales de provincia y los municipios con más de 50.000 declaraciones con rentas del trabajo. Esas ciudades tienen el <span data-c="conc_ciudades_trab">45,1 %</span> de las declaraciones con rentas del trabajo: concentran algo más cuota de la que les tocaría por tamaño.</p>
-<p>Pero la concentración <b>no está en las metrópolis</b>. Las seis mayores ciudades (Madrid, Barcelona, València, Zaragoza, Sevilla y Málaga) reúnen el <span data-c="conc_g6_cuota">16,3 %</span> de las declaraciones con cuota, menos que su peso en declaraciones con rentas del trabajo (<span data-c="conc_g6_trab">18,7 %</span>); su tasa conjunta es del <span data-c="conc_g6_tasa">8,9 %</span>. Las otras <span data-c="conc_cap_n">40</span> capitales de provincia reúnen el <span data-c="conc_cap_cuota">19,9 %</span> de las cuotas con el <span data-c="conc_cap_trab">15,1 %</span> de las declaraciones, y tienen la tasa más alta de todos los grupos: <span data-c="conc_cap_tasa">13,4 %</span>. El territorio alejado de las ciudades queda por debajo: <span data-c="conc_resto_cuota">22,7 %</span> de las cuotas con el <span data-c="conc_resto_trab">27,0 %</span> de las declaraciones.</p>
-<p class="titulo-graf">Peso de cada tipo de municipio en las declaraciones con rentas del trabajo y en las que deducen cuota, <span data-c="año">2024</span></p>
-<div class="grafico" id="g-conc-grupos"></div>
-<p class="nota">AEAT, IRPF por municipios (solo sindicatos), régimen común. Ciudad grande: 50.000 declaraciones con rentas del trabajo o más (unos 100.000 habitantes). Seis mayores ciudades: más de 250.000. Entorno: a menos de <span data-c="conc_radio">25</span> km en línea recta de una capital o ciudad grande. Las declaraciones con cuota de los municipios con secreto estadístico (un 0,3 % del total) no se pueden asignar a ningún grupo.</p>
-<p>En números absolutos, Madrid y Barcelona suman <span data-c="conc_cuota_madrid_bcn">203.193</span> declaraciones con cuota (<span data-c="conc_mad_bcn_pct">8,9 %</span> del total), y las diez ciudades con más cuotas, el <span data-c="conc_top10">20,6 %</span>. La mitad de todas las declaraciones con cuota está en <span data-c="conc_mitad_cuota">80</span> municipios; la mitad de las declaraciones con rentas del trabajo, en <span data-c="conc_mitad_trab">103</span>. La cuota sindical está, por tanto, algo más concentrada que el empleo que declara.</p>
-<p class="titulo-graf">Tipo de municipio</p>
-<div class="grafico" id="g-conc-mapa"></div>
-<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte. Pasa por encima para ver la ciudad más cercana y la tasa.</p>
-
-<h3>Cuanto más lejos de una ciudad, menos cuota</h3>
-<p>La tasa es del <span data-c="conc_dist_ciudad">10,9 %</span> en las ciudades, del <span data-c="conc_dist_0_10">10,8 %</span> a menos de 10 km y del <span data-c="conc_dist_10_25">10,4 %</span> entre 10 y 25 km. A partir de 25 km cae a la zona del <span data-c="conc_dist_25_50">8,6 %</span>–<span data-c="conc_dist_50">8,9 %</span>.</p>
-<p class="titulo-graf">% con cuota sindical según la distancia a la capital o ciudad grande más cercana, <span data-c="año">2024</span></p>
-<div class="grafico" id="g-conc-dist"></div>
-<p class="nota">Distancia en línea recta entre puntos interiores de cada municipio. Solo municipios con dato (los que tienen secreto estadístico son pequeños y casi todos están lejos de las ciudades).</p>
-
-<h3>El efecto capital, dentro de cada provincia</h3>
-<p>En <span data-c="conc_cap_mas">39</span> de las <span data-c="conc_cap_total">46</span> provincias, la capital tiene una tasa más alta que el resto de su provincia. La diferencia es máxima en provincias del interior con capital administrativa y de servicios: Ávila (18,7 % frente a 7,6 %), Cuenca, Jaén, Albacete o Almería. Las excepciones son las provincias donde el cinturón industrial o metropolitano pesa más que la capital: Madrid, Barcelona, Asturias, Cantabria, Valladolid, A Coruña y Pontevedra. En la provincia de Castellón, Castelló de la Plana tiene el <span data-c="conc_cs_trab">30 %</span> de las declaraciones con rentas del trabajo y el <span data-c="conc_cs_cuota">37 %</span> de las que deducen cuota (<span data-c="conc_cs_tasa_cap">11,6 %</span> frente al <span data-c="conc_cs_tasa_resto">8,5 %</span> del resto de la provincia).</p>
-<p class="titulo-graf">% con cuota sindical: capital de provincia frente al resto de la provincia, <span data-c="año">2024</span></p>
-<div class="grafico" id="g-conc-cap"></div>
-<p class="nota">Ordenado de más a menos ventaja de la capital. El resto de la provincia se calcula con el total provincial menos la capital, así que incluye los municipios con secreto estadístico. Sin Ceuta y Melilla (no hay datos municipales) ni las provincias forales.</p>
-<p>¿Es por ser capital o porque las capitales tienen otra renta, otra población y otros sectores? Un modelo compara cada municipio solo con los de su provincia y añade los mismos rasgos que el modelo de la sección 13 (renta, extranjeros, industria y agricultura). Con esos controles, <b>ser capital de provincia va con <span data-c="conc_mod_capital">2,4</span> puntos más de tasa</b> que un municipio de la misma provincia a más de 50 km de cualquier ciudad; estar a menos de 10 km de una ciudad, con <span data-c="conc_mod_0_10">2,2</span> puntos más, y entre 10 y 25 km, con <span data-c="conc_mod_10_25">1,5</span>. Más allá de 25 km el efecto desaparece (<span data-c="conc_mod_25_50">0,4</span>). Las seis mayores ciudades apenas se separan del resto de su provincia (<span data-c="conc_mod_grandes6">1,0</span> punto, en el límite de la significación).</p>
-<table class="datos" id="t-conc-modelo">
-<thead><tr><th>Frente a municipios de la misma provincia a más de 50 km</th><th>Solo la provincia</th><th>Con controles</th></tr></thead>
-<tbody></tbody>
-</table>
-<p class="nota">Puntos porcentuales de tasa, con intervalo de confianza del 95 %. Mínimos cuadrados ponderados por declaraciones con rentas del trabajo, efectos fijos de provincia y errores robustos. Los controles van estandarizados, como en la sección 13; el modelo con controles solo incluye municipios de más de 500 habitantes (censo). Son asociaciones, no efectos causales: en las capitales se concentran la administración pública, la sanidad y la enseñanza, que el modelo no separa.</p>
-</section>
-
-<section id="radiografia">
-<h2><span class="num">16.</span>Radiografía: cómo es la declaración que deduce cuota</h2>
-<p class="entradilla">La declaración tipo que deduce cuota sindical es la de una persona con rentas del trabajo de entre 21.000 y 60.000 € (<span data-c="pf_21_60_cuota_fin">67 %</span> de las declaraciones con cuota), que declara de forma individual, de nacionalidad española y que vive en una capital, en una ciudad grande o a menos de 25 km de una. Ya es tan a menudo una mujer como un hombre, y paga <span data-c="pf_cuota_media_fin">148</span> € al año.</p>
-<table class="datos" id="t-perfil">
-<thead><tr><th>Rasgo</th><th>Con cuota, <span data-c="pf_desde">2013</span></th><th>Con cuota, <span data-c="año">2024</span></th><th>Todas las declaraciones con rentas del trabajo, <span data-c="año">2024</span></th></tr></thead>
-<tbody>
-<tr><td>Mujeres (entre las declaraciones individuales)</td><td><span data-c="pf_mujer_cuota_ini">47 %</span></td><td><b><span data-c="pf_mujer_cuota_fin">51 %</span></b></td><td><span data-c="pf_mujer_trabajo_fin">50 %</span></td></tr>
-<tr><td>Declaración conjunta</td><td><span data-c="pf_conjunta_cuota_ini">16 %</span></td><td><span data-c="pf_conjunta_cuota_fin">7 %</span></td><td><span data-c="pf_conjunta_trabajo_fin">9 %</span></td></tr>
-<tr><td>Nacionalidad extranjera</td><td><span data-c="pf_extranjero_cuota_ini">1,2 %</span></td><td><span data-c="pf_extranjero_cuota_fin">1,9 %</span></td><td><span data-c="pf_extranjero_trabajo_fin">7,8 %</span></td></tr>
-<tr><td>Rentas de menos de 12.000 €</td><td><span data-c="pf_menos_12_cuota_ini">12 %</span></td><td><span data-c="pf_menos_12_cuota_fin">10 %</span></td><td><span data-c="pf_menos_12_trabajo_fin">33 %</span></td></tr>
-<tr><td>Rentas de 21.000 a 60.000 €</td><td><span data-c="pf_21_60_cuota_ini">56 %</span></td><td><b><span data-c="pf_21_60_cuota_fin">67 %</span></b></td><td><span data-c="pf_21_60_trabajo_fin">44 %</span></td></tr>
-<tr><td>Rentas de más de 60.000 €</td><td><span data-c="pf_mas_60_cuota_ini">4 %</span></td><td><span data-c="pf_mas_60_cuota_fin">9 %</span></td><td><span data-c="pf_mas_60_trabajo_fin">6 %</span></td></tr>
-<tr><td>Tramo de rentas mediano</td><td><span data-c="pf_tramo_mediano_ini">21.000–30.000 €</span></td><td><span data-c="pf_tramo_mediano_fin">30.000–60.000 €</span></td><td>—</td></tr>
-<tr><td>Vive en una capital o ciudad grande</td><td>—</td><td><span data-c="conc_ciudades_cuota">48,3 %</span></td><td><span data-c="conc_ciudades_trab">45,1 %</span></td></tr>
-<tr><td>Vive a más de 25 km de una ciudad</td><td>—</td><td><span data-c="conc_resto_cuota">22,7 %</span></td><td><span data-c="conc_resto_trab">27,0 %</span></td></tr>
-<tr><td>Cuota media al año</td><td><span data-c="pf_cuota_media_ini">127</span> €</td><td><span data-c="pf_cuota_media_fin">148</span> € (mujeres <span data-c="pf_cuota_mujer">141</span> €, hombres <span data-c="pf_cuota_varon">154</span> €)</td><td>—</td></tr>
-</tbody>
-</table>
-<p>Frente al conjunto de declaraciones con rentas del trabajo, quien deduce cuota está <b>sobrerrepresentado en las rentas medias</b> y casi ausente en las bajas (un tercio de las declaraciones del trabajo está por debajo de 12.000 €, pero solo una de cada diez con cuota) y entre la población extranjera. En once años, la declaración tipo ha pasado de ser algo más a menudo de un hombre a serlo algo más de una mujer, y su tramo de rentas ha subido, en buena parte por la subida nominal de los salarios (sección 5).</p>
-<p class="titulo-graf">Reparto por tramo de rentas del trabajo: todas las declaraciones y las que deducen cuota, <span data-c="año">2024</span></p>
-<div class="grafico" id="g-perfil-tramos"></div>
-<p class="nota">AEAT, Estadística de los declarantes del IRPF: tablas nacionales por sexo, nacionalidad y tramos de rendimientos. «Mujeres»: entre las declaraciones individuales (las conjuntas, aparte). La residencia sale de la estadística por municipios (sección 15). La estadística no tiene la <b>edad</b> ni el <b>sector de actividad</b> del declarante: la radiografía no puede decir nada de eso.</p>
-</section>
-
+<header class="bloque" id="bloque-evolucion"><span class="bloque-num">Bloque III</span><span class="bloque-tit">Cómo evoluciona, 2013–2024</span></header>
 <section id="evolucion-ccaa">
-<h2><span class="num">17.</span>Quién sube y quién baja, <span data-c="ev_desde">2013</span>–<span data-c="ev_hasta">2024</span></h2>
+<h2><span class="num">12.</span>Quién sube y quién baja, <span data-c="ev_desde">2013</span>–<span data-c="ev_hasta">2024</span></h2>
 <p class="entradilla">En el régimen común, la tasa bajó del <span data-c="ev_rc_ini">10,7 %</span> en <span data-c="ev_desde">2013</span> al <span data-c="ev_rc_2016">10,1 %</span> en 2016 y, tras el bache de 2020, está en el <span data-c="tasa_rc">10,2 %</span>. Esa media casi plana esconde dos grupos de comunidades.</p>
-<div class="nota-metodo"><b>Dos cifras distintas.</b> La que pasa del <span data-c="ev_ratio_asal_ini">14,1 %</span> al <span data-c="ev_ratio_asal_fin">13,1 %</span> es la de declaraciones con cuota por cada 100 asalariados de la EPA (sección 2). Baja porque los asalariados crecieron más (un <span data-c="ev_var_asal_epa">32 %</span>) que las declaraciones con cuota (un <span data-c="ev_var_cuota_rc">23 %</span>). La tasa de esta sección divide por las declaraciones con rentas del trabajo, que crecieron un <span data-c="ev_var_trab_rc">30 %</span>.</div>
+<div class="nota-metodo"><b>Dos cifras distintas.</b> La que pasa del <span data-c="ev_ratio_asal_ini">14,1 %</span> al <span data-c="ev_ratio_asal_fin">13,1 %</span> es la de declaraciones con cuota por cada 100 asalariados de la EPA (anexo A1). Baja porque los asalariados crecieron más (un <span data-c="ev_var_asal_epa">32 %</span>) que las declaraciones con cuota (un <span data-c="ev_var_cuota_rc">23 %</span>). La tasa de esta sección divide por las declaraciones con rentas del trabajo, que crecieron un <span data-c="ev_var_trab_rc">30 %</span>.</div>
 <p><b>Bajan</b>: Asturias (del <span data-c="ev_ast_ini">16,7 %</span> al <span data-c="ev_ast_fin">15,0 %</span>, <span data-c="ev_ast_dif">−1,7</span> puntos) y Aragón (<span data-c="ev_ara_dif">−1,4</span>), y, menos, Madrid (<span data-c="ev_mad_dif">−0,9</span>) y Cataluña (<span data-c="ev_cat_dif">−0,6</span>). Son las cuatro únicas comunidades que siguen bajando desde 2016. <b>Suben</b>: Castilla y León (del <span data-c="ev_cyl_ini">12,8 %</span> al <span data-c="ev_cyl_fin">14,0 %</span>, <span data-c="ev_cyl_dif">1,2</span> puntos) en todo el periodo; desde 2016 suben también La Rioja (<span data-c="ev_rio_dif16">1,5</span>), Castilla-La Mancha (<span data-c="ev_clm_dif16">0,8</span>), Baleares (<span data-c="ev_bal_dif16">0,7</span>) y Canarias (<span data-c="ev_can_dif16">0,6</span>). En total, la tasa sube desde 2016 en <span data-c="ev_n_suben16">11</span> de las <span data-c="ev_n_ccaa">15</span> comunidades.</p>
 <p>Territorialmente, la bajada se concentra en el <b>norte industrial y minero</b> (Asturias, Aragón) y en <b>las dos grandes áreas metropolitanas</b>; la subida, en el <b>interior</b> (las dos Castillas, La Rioja) y en las islas. Las comunidades que partían más altas no han bajado más que las demás (correlación entre la tasa de 2013 y su cambio: <span data-c="ev_r_ini">−0,10</span>): no hay convergencia.</p>
 <p class="titulo-graf">Cambio de la tasa por comunidad, en puntos</p>
@@ -385,6 +309,17 @@
 <table class="datos" id="t-ev"><thead><tr><th>Comunidad</th><th>Tasa <span data-c="ev_desde">2013</span></th><th>Tasa <span data-c="ev_hasta">2024</span></th><th>Cambio (puntos)</th><th>Desde 2016</th><th>Declaraciones con cuota</th><th>Declaraciones con trabajo</th><th>Ingreso medio real</th></tr></thead><tbody></tbody></table>
 <p class="nota">Cambios <span data-c="ev_desde">2013</span>–<span data-c="ev_hasta">2024</span>. Ingreso medio real: ingresos íntegros del trabajo por declaración, en euros de <span data-c="ev_hasta">2024</span> (IPC). AEAT, tablas por comunidad (sin Ceuta y Melilla).</p>
 
+<h3 id="serie-ccaa">La serie de cada comunidad</h3>
+<p id="txt-serie-ccaa">Elige una comunidad para ver su tasa año a año frente al total del régimen común. Casi todas siguen la misma curva que el total: bajada hasta 2016, bache en 2020 y recuperación después.</p>
+<p><select class="buscador" id="s-ccaa" aria-label="Comunidad"></select></p>
+<div class="grafico" id="g-serie-ccaa"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF, tablas por comunidad, 2013-2024. Denominador: declaraciones con ingresos computables del trabajo. Ceuta y Melilla no tienen tablas propias en esta estadística (son el 0,5 % del total).</p>
+
+<h3>Las diferencias entre comunidades no se reducen</h3>
+<p>La dispersión entre comunidades era de <span data-c="conv_sd0">2,5</span> puntos en <span data-c="conv_desde">2013</span> y es de <span data-c="conv_sd1">2,5</span> en <span data-c="conv_hasta">2024</span>. No hay convergencia: las comunidades altas siguen altas y las bajas, bajas.</p>
+<div class="grafico" id="g-conv"></div>
+<p class="nota">Desviación típica sin ponderar de la tasa de las 15 comunidades de régimen común (sin Ceuta y Melilla), tablas por comunidad de la AEAT.</p>
+
 <h3>¿Tiene que ver con los salarios?</h3>
 <p>Poco. Las comunidades donde más ha crecido el ingreso medio real del trabajo no son las que más suben de tasa (correlación de <span data-c="ev_r_ingreso">0,22</span> entre los dos cambios). Mirando la evolución año a año dentro de cada comunidad y quitando lo común a todas, un 10 % más de ingreso real va con <span data-c="ev_panel_ingreso">0,7</span> puntos más de tasa, pero el margen de error incluye el cero (de <span data-c="ev_panel_ingreso_inf">−0,1</span> a <span data-c="ev_panel_ingreso_sup">1,5</span>). Tampoco se asocian los cambios del peso de la población extranjera (<span data-c="ev_r_extr">−0,04</span>) ni del empleo público (<span data-c="ev_r_publico">0,16</span>).</p>
 <div class="grafico" id="g-ev-ingreso"></div>
@@ -397,6 +332,121 @@
 <p class="titulo-graf">Tasa de mujeres y de hombres por comunidad, <span data-c="ev_hasta">2024</span></p>
 <div class="grafico" id="g-ev-sexo-nivel"></div>
 <p class="nota">Solo declaraciones individuales; las conjuntas no se pueden asignar a un sexo. AEAT, tablas por comunidad y sexo (variantes del menú «Sexo» de cada tabla; antes solo se había descargado el total).</p>
+</section>
+
+<section id="serie">
+<h2><span class="num">13.</span>El bache de 2020: más cuotas, no menos</h2>
+<p class="entradilla">En 2020 la tasa bajó del <span data-c="e20_t19">9,9 %</span> al <span data-c="e20_t20">9,7 %</span>. Pero las declaraciones con cuota <b>subieron</b> un <span data-c="e20_var_cuota">3,5 %</span>.</p>
+<p>Lo que creció más fue el denominador: las declaraciones con rentas del trabajo, un <span data-c="e20_var_trabajo">5,9 %</span>. En 2020, <span data-c="e20_erte">3,7</span> millones de personas cobraron prestación por ERTE y quienes cobraron a la vez salario y prestación de desempleo pasaron de <span data-c="e20_ad_2019">3,3</span> a <span data-c="e20_ad_2020">6,5</span> millones (modelo 190). Con dos pagadores, mucha más gente quedó obligada a declarar. Con el denominador de 2019, la tasa de 2020 habría sido del <span data-c="e20_t20_den19">10,2 %</span>: <b>la caída es un efecto del denominador, no una pérdida de cuotas</b>.</p>
+<div class="grafico" id="g-2020"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF y modelo 190 (perceptores de desempleo por ERTE).</p>
+</section>
+
+<section id="conclusiones">
+<h2><span class="num">14.</span>Qué significa para la acción sindical</h2>
+<p class="entradilla">La cuota que aparece en el IRPF es la de una afiliación de rentas medias, de nacionalidad española, que vive en capitales medianas y en el norte y el interior. Los huecos están justo en el otro lado: el empleo precario, la población extranjera, las grandes áreas metropolitanas y el territorio lejos de las ciudades.</p>
+<div class="nota-metodo"><b>Antes de leer.</b> Son conclusiones a partir de asociaciones, no de causas. Las cifras son un mínimo (quien no declara o no anota la cuota no aparece) y la estadística no tiene ni la edad ni el sector de quien declara.</div>
+
+<h3>Dónde hay margen</h3>
+<ul class="conclusiones">
+  <li><b>El empleo precario y mal pagado.</b> Un tercio de las declaraciones con rentas del trabajo (<span data-c="pf_menos_12_trabajo_fin">33 %</span>) está por debajo de 12.000 €, pero solo el <span data-c="pf_menos_12_cuota_fin">10 %</span> de las que deducen cuota. Es el hueco más grande en número (<a href="#renta">sección 3</a>).</li>
+  <li><b>La población extranjera.</b> Son el <span data-c="pf_extranjero_trabajo_fin">7,8 %</span> de las declaraciones con rentas del trabajo y el <span data-c="pf_extranjero_cuota_fin">1,9 %</span> de las que deducen cuota; su tasa es del <span data-c="tasa_extranjero">2,5 %</span>, frente al <span data-c="tasa_nacional">10,8 %</span> (<a href="#nacionalidad">sección 5</a>).</li>
+  <li><b>Las grandes áreas metropolitanas.</b> Las seis mayores ciudades tienen una tasa del <span data-c="conc_g6_tasa">8,9 %</span>, frente al <span data-c="conc_cap_tasa">13,4 %</span> de las demás capitales. Madrid (<span data-c="tasa_madrid">8,9 %</span>) y Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) están abajo sin que lo expliquen su renta ni su población extranjera: con su mezcla de rentas deberían estar por encima de la media (<a href="#explicacion">sección 11</a>).</li>
+  <li><b>El territorio lejos de las ciudades.</b> A más de 25 km de una capital o ciudad grande, la tasa baja a la zona del <span data-c="conc_dist_25_50">8,6 %</span>–<span data-c="conc_dist_50">8,9 %</span> (<a href="#concentracion">sección 8</a>).</li>
+  <li><b>Los hombres, sobre todo en el norte industrial.</b> La tasa de los hombres baja en las <span data-c="ev_sx_varon_baja">15</span> comunidades; en Asturias, <span data-c="ev_sx_ast_v">−3,1</span> puntos. Es la pérdida que explica casi toda la bajada (<a href="#evolucion-ccaa">sección 12</a>).</li>
+</ul>
+
+<h3>Lo que crece</h3>
+<p>La afiliación que se declara es cada vez más <b>femenina</b>: la tasa de las mujeres sube en <span data-c="ev_sx_mujer_sube">13</span> de 15 comunidades, y ya superan a los hombres en <span data-c="ev_sx_mujer_fin">10</span>. Crece también en el <b>interior</b> (las dos Castillas, La Rioja) y en las islas. La hipótesis más razonable es el peso de los servicios públicos (sanidad, enseñanza, cuidados), pero estos datos no lo pueden comprobar.</p>
+
+<h3>Una medida sencilla: que la afiliación anote la cuota</h3>
+<p>La empresa no comunica la cuota a Hacienda y el borrador no la incluye: hay que anotarla a mano (<a href="#normativa">anexo A2</a>). Es un gasto deducible del trabajo, sin límite. Recordarlo a la afiliación en cada campaña de la renta tiene dos efectos: le ahorra impuestos y hace que la estadística se acerque a la afiliación real. Parte de lo que parece poca afiliación en algunos territorios puede ser cuota que no se anota.</p>
+
+<h3>En la provincia de Castellón</h3>
+<p>La tasa provincial (<span data-c="tasa_prov_castellon">9,4 %</span>) está por debajo de la del régimen común (<span data-c="tasa_rc">10,2 %</span>). Castelló de la Plana tira hacia arriba (<span data-c="conc_cs_tasa_cap">11,6 %</span>, frente al <span data-c="conc_cs_tasa_resto">8,5 %</span> del resto de la provincia). Los márgenes están en las <b>ciudades del azulejo</b> (Vila-real, 8,3 %; Onda, 8,9 %), por debajo de la media pese a su peso industrial, y en el <b>litoral turístico del norte</b> (Peníscola, Alcalà de Xivert y Orpesa, en torno al 5 %), con empleo estacional y de servicios (<a href="#castellon">sección 10</a>).</p>
+
+<h3>Lo que haría falta para ir más allá</h3>
+<ul>
+  <li><b>Temporalidad y tamaño de empresa por comunidad</b> (EPA): las candidatas más serias para explicar Madrid y Cataluña.</li>
+  <li><b>Delegados sindicales por provincia y sindicato</b>, pidiéndolos al Ministerio de Trabajo por el Portal de Transparencia: los que hay están incompletos.</li>
+  <li><b>La afiliación de los propios sindicatos</b>, para saber cuánta cuota no se anota y dónde.</li>
+</ul>
+</section>
+
+
+<header class="bloque" id="bloque-anexo"><span class="bloque-num">Anexo técnico</span><span class="bloque-tit">Fuentes, normativa y modelos</span></header>
+<section id="marco">
+<h2><span class="num">A1.</span>Del empleo a la cuota deducida</h2>
+<p class="entradilla">Para entender la cifra hay que situarla: cuánta gente trabaja (EPA), cuánta declara la renta y cuánta está afiliada según la OCDE.</p>
+<p class="titulo-graf">Del empleo a la cuota deducida, <span id="año-embudo"></span> (millones)</p>
+<div class="grafico" id="g-embudo"></div>
+<p class="nota">AEAT; INE, EPA (medias anuales, sin País Vasco ni Navarra); OCDE/AIAS ICTWSS. Las declaraciones con rentas del trabajo superan a los asalariados porque incluyen pensiones y prestaciones por desempleo, que fiscalmente son rentas del trabajo.</p>
+<p>Hay más declaraciones con rentas del trabajo (21,9 millones en 2023) que personas asalariadas (16,8 millones en la EPA, en el mismo territorio). La razón es que <b>pensiones y paro cuentan como rentas del trabajo</b> en el IRPF. Así que la tasa sobre declaraciones con rentas del trabajo mezcla asalariados, pensionistas y parados.</p>
+<p class="titulo-graf">Dos medidas de la afiliación (% de asalariados)</p>
+<div class="grafico" id="g-ocde"></div>
+<p class="nota">IRPF: declaraciones con cuota sindical / asalariados de la EPA (régimen común). OCDE: afiliados / asalariados, España (indicador <i>trade union density</i>).</p>
+<p>Las dos series se parecen en el nivel (12-14 %) pero no en la tendencia: la OCDE baja del 16,1 % (2013) al 12,5 % (2023), mientras que la serie fiscal se queda estable. Desde 2021, <b>hay más declaraciones con cuota que afiliados estimados por la OCDE</b> (un 6 % más en 2023).</p>
+<div class="nota-metodo"><b>¿Por qué no cuadran?</b> Empujan hacia arriba: pensionistas y parados afiliados que deducen la cuota (la OCDE solo cuenta asalariados) y personas con dos afiliaciones. Empujan hacia abajo: afiliados que no declaran (están por debajo del límite de 22.000 €), que declaran sin anotar la cuota o que viven en el País Vasco o Navarra. No se puede saber cuánto pesa cada efecto con estos datos.</div>
+</section>
+
+<section id="normativa">
+<h2><span class="num">A2.</span>Qué dice la ley, y por qué mucha gente no la deduce</h2>
+<p class="entradilla">La cuota sindical es deducible sin límite, pero Hacienda no la conoce: hay que anotarla a mano.</p>
+<h3>Un gasto deducible del trabajo, sin límite</h3>
+<p>El <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a19">artículo 19.2.d de la Ley del IRPF</a> considera gasto deducible de los rendimientos del trabajo «las cuotas satisfechas a sindicatos». No tiene límite (las de colegios profesionales, sí: 500 € al año, y solo si la colegiación es obligatoria). Se anota en la casilla 0014 de la declaración (en años anteriores, 011, 012 o 013).</p>
+<p>La deducción reduce la base imponible, no el impuesto. El ahorro real es la cuota por el tipo marginal: con la cuota media de 148 €, entre <b>28 y 44 € al año</b> para quien tributa al 19-30 %, y <b>nada</b> para quien no llega a pagar IRPF.</p>
+<h3>El borrador no la incluye</h3>
+<p>Las empresas informan a Hacienda de lo que pagan y retienen en el <b>modelo 190</b>. Ese modelo recoge las cotizaciones a la Seguridad Social, pero <b>no las cuotas sindicales</b>, aunque se descuenten en nómina (Orden EHA/3127/2009). Los sindicatos tampoco tienen que informar. Por eso, los datos fiscales no las traen y la persona tiene que añadirlas en Renta WEB.</p>
+<h3>Por qué una persona afiliada puede no aparecer</h3>
+<table class="datos">
+<thead><tr><th>Motivo</th><th>Tipo</th></tr></thead>
+<tbody>
+<tr><td>No está obligada a declarar (un pagador y menos de 22.000 €) y no declara</td><td>Normativo</td></tr>
+<tr><td>Declara, pero no añade la cuota al borrador</td><td>Administrativo</td></tr>
+<tr><td>No le compensa: su base liquidable es cero y la cuota no le ahorra nada</td><td>Económico</td></tr>
+<tr><td>Vive en el País Vasco o Navarra (régimen foral)</td><td>Territorial</td></tr>
+<tr><td>Declaración conjunta: dos cuotas en una sola declaración</td><td>Estadístico</td></tr>
+</tbody>
+</table>
+<p class="nota">Son explicaciones posibles: la AEAT no publica el motivo de cada caso. Más detalle en el <a href="https://github.com/Poloigithub/cuotas-sindicales/blob/main/docs/marco_normativo.md">marco normativo</a>.</p>
+</section>
+
+<section id="municipal">
+<h2><span class="num">A3.</span>Qué acompaña a una tasa alta en los municipios</h2>
+<p class="entradilla">Un modelo con <span data-c="mod_n">3.783</span> municipios de más de 500 habitantes y cuatro rasgos del censo y del IRPF. No mide causas: dice qué rasgos van juntos.</p>
+<p>Dentro de una misma comunidad, los municipios con <b>más ocupados extranjeros</b> y con <b>más empleo agrario</b> tienen tasas más bajas: una desviación típica más se asocia con <span data-c="mod_extr">−1,0</span> y <span data-c="mod_agri">−2,0</span> puntos, respectivamente. La renta media va con tasas más bajas cuando se comparan municipios de toda España (<span data-c="mod_ingreso_a">−0,9</span> puntos), pero el efecto desaparece al comparar dentro de cada comunidad. El peso de la industria no se asocia con la tasa una vez tenidos en cuenta los demás rasgos. Las variables explican el <span data-c="mod_r2_a">0,34</span> de la varianza, y el <span data-c="mod_r2_b">0,54</span> al añadir la comunidad.</p>
+<table class="datos" id="t-modelo">
+<thead><tr><th>Variable (estandarizada)</th><th>Toda España</th><th>Dentro de cada comunidad</th></tr></thead>
+<tbody></tbody>
+</table>
+<p class="nota">Puntos porcentuales de tasa por cada desviación típica de la variable, con intervalo de confianza del 95 %. Mínimos cuadrados ponderados por declaraciones con rentas del trabajo, errores robustos. IRPF por municipios (<span data-c="año">2024</span>) e INE, Censo anual de población (<span data-c="año">2024</span>, tabla 69999: ocupados por actividad y nacionalidad).</p>
+<h3>El mapa forma manchas</h3>
+<p>Los municipios con tasas altas están rodeados de municipios con tasas altas, y al revés (I de Moran de <span data-c="moran_eb">0,58</span>, muy significativo). Y lo que el modelo no explica también forma manchas (I de Moran del residuo: <span data-c="moran_res">0,51</span>): hay algo territorial, más allá de la renta, la nacionalidad y el sector, que el modelo no recoge. Hay <span data-c="lisa_aa">686</span> municipios en agrupaciones altas (sobre todo Cantabria, Burgos, La Rioja, León, Valladolid, Asturias y el área de Valencia) y <span data-c="lisa_bb">726</span> en agrupaciones bajas (Girona, Lleida, Barcelona, Alicante, Granada, Almería, Málaga, Badajoz).</p>
+<div class="grafico" id="g-lisa"></div>
+<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
+<p class="nota">LISA (indicador local de Moran) sobre la tasa con suavizado bayesiano empírico, vecindad por contigüidad, 999 permutaciones, p &lt; 0,05. Sin corrección por comparaciones múltiples: leer como manchas, no municipio a municipio.</p>
+</section>
+
+<section id="cp">
+<h2><span class="num">A4.</span>Códigos postales</h2>
+<p class="entradilla" id="txt-cp">Foto fija de 2024: 879 códigos postales de los 68 municipios más grandes del régimen común. Busca el tuyo en la tabla.</p>
+<div class="nota-metodo"><b>Ojo: no es lo mismo.</b> En la estadística por código postal, la AEAT suma en una sola línea las cuotas a <b>sindicatos y a colegios profesionales</b>. Por eso esta tasa es más alta que la de las secciones anteriores y no se puede leer como afiliación sindical. Solo hay datos de los municipios grandes.</div>
+<p>Entre los municipios grandes, la línea combinada va del <b>8,9 % de Mataró</b> y el 9,2 % de Sabadell y Pozuelo de Alarcón al <b>22,0 % de Albacete</b>, el 21,5 % de Burgos y el 21,3 % de Algeciras. Dentro de una ciudad las diferencias son aún mayores: en Barcelona, los códigos del centro (08001, 08002) se quedan en el 5-6 %; en Logroño, Zaragoza, Valladolid o Albacete hay códigos postales por encima del 26 %.</p>
+<h3>Mapa por código postal</h3>
+<p><select class="buscador" id="s-cp-mun" aria-label="Municipio"></select></p>
+<div class="grafico" id="g-mapa-cp"></div>
+<p class="mapa-ayuda">Acerca con la rueda del ratón, pellizcando o con los botones +/−; arrastra para moverte.</p>
+<p class="nota">AEAT, 2024 (sindicatos y colegios sumados). Contornos de los códigos postales: <a href="https://github.com/inigoflores/ds-codigos-postales">inigoflores/ds-codigos-postales</a> (2017). La escala de colores es la misma para todos los municipios, para que se puedan comparar.</p>
+<h3>Castelló de la Plana</h3>
+<p>En Castelló, el 13,7 % de las declaraciones con rentas del trabajo deduce cuota sindical o de colegio (12.687 declaraciones). La tasa solo sindical del municipio, con los Excel de la AEAT, es del 11,6 %: <b>los colegios añaden unos dos puntos</b>. El centro (12001) queda en el 10,2 %; los barrios de los códigos 12003, 12005 y 12006, en torno al 14,5 %; el Grau (12100), en el 12,4 %. Respecto a 2023 los valores apenas cambian.</p>
+<p class="titulo-graf">Castelló de la Plana: % con cuota sindical o de colegio, por código postal, 2024</p>
+<div class="grafico" id="g-castello"></div>
+<p class="nota">AEAT, Estadística de los declarantes del IRPF por código postal, 2024. «Resto»: declaraciones del municipio sin código postal asignado a los anteriores.</p>
+<p><input class="buscador" id="buscar-cp" type="search" placeholder="Código postal o municipio…" aria-label="Buscar código postal o municipio"></p>
+<table class="datos" id="t-cp">
+<thead><tr><th>CP</th><th>Municipio</th><th>% con cuota</th><th>Con cuota</th><th>Con trabajo</th></tr></thead>
+<tbody></tbody>
+</table>
 </section>
 
 <section id="metodo">
@@ -426,9 +476,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796807368"></script>
-<script src="geo_provincias.js?v=1796807368"></script>
-<script src="graficos.js?v=1796807368"></script>
-<script src="app.js?v=1796807368"></script>
+<script src="datos.js?v=1796811635"></script>
+<script src="geo_provincias.js?v=1796811635"></script>
+<script src="graficos.js?v=1796811635"></script>
+<script src="app.js?v=1796811635"></script>
 </body>
 </html>
