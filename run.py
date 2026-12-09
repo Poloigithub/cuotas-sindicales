@@ -41,6 +41,7 @@ PROCESADO = [
     ["src/evolucion_ccaa.py"],
     ["src/perfil.py"],
     ["src/epa_cruce.py"],
+    ["src/ess_contraste.py"],  # necesita el proyecto hermano ~/Documents/sindicacion; si no está, no hace nada
     ["src/cifras.py"],
     ["src/web.py"],
     ["src/geo_cp.py"],

@@ -291,6 +291,37 @@ def calcular() -> dict[str, str]:
         c["epa_prov_n"] = str(pv["n"])
         c["epa_prov_r_55"] = r(pv["pct_55_activos"])
         c["epa_prov_r_ind"] = r(pv["pct_industria"])
+
+    # contraste con la Encuesta Social Europea (src/ess_contraste.py)
+    fs = T / "ess_contraste_resumen.json"
+    if fs.exists():
+        es = json.loads(fs.read_text())
+        cc = {r["codigo"]: r for r in es["ccaa"]}
+        c["ess_desde"], c["ess_hasta"] = str(es["años"][0]), str(es["años"][1])
+        c["ess_n"] = ent(es["n"])
+        c["ess_nac"] = pct(es["nacional"]["ess"])
+        c["ess_r15"] = num(es["corr_15"]["r"], 2)
+        c["ess_r100"], c["ess_r100_n"] = num(es["corr_n100"]["r"], 2), str(es["corr_n100"]["n"])
+        c["ess_r200"], c["ess_r200_n"] = num(es["corr_n200"]["r"], 2), str(es["corr_n200"]["n"])
+        for k, cod in {"madrid": "13", "cataluna": "09"}.items():
+            r = cc[cod]
+            c[f"ess_{k}"], c[f"ess_{k}_inf"], c[f"ess_{k}_sup"] = pct(r["ess"]), pct(r["ess_inf"], 0), pct(r["ess_sup"], 0)
+            c[f"ess_ratio_{k}"] = num(r["ratio"], 2)
+        otros = [v for k, v in es["ratio_grandes"].items() if k not in ("13", "09")]
+        c["ess_ratio_otros_min"], c["ess_ratio_otros_max"] = num(min(otros), 2), num(max(otros), 2)
+        co = {(r["cohorte"], r["anio"]): r for r in es["cohortes"]}
+        for clave, (coh, a) in {"c65_2002": ("1965-1979", 2002), "c65_2008": ("1965-1979", 2008),
+                                "c65_2020": ("1965-1979", 2020), "c80_2016": ("1980-1994", 2016),
+                                "c80_2023": ("1980-1994", 2023)}.items():
+            c[f"ess_{clave}"] = num(co[(coh, a)]["tasa"], 1) + " %"
+            c[f"ess_{clave}_edad"] = num(co[(coh, a)]["edad_media"], 0)
+        m = es["modelo"]
+        c["ess_or_publico"] = num(m["sector:Público"]["or"], 1)
+        c["ess_or_temporal"] = num(m["contrato:Temporal"]["or"], 2)
+        c["ess_or_menos10"] = num(m["tamano:<10"]["or"], 2)
+        c["ess_or_16_24"] = num(m["grupo_edad:16-24"]["or"], 2)
+        c["ess_or_mujer"] = num(m["sexo:Mujer"]["or"], 2)
+        c["ess_modelo_n"] = ent(es["modelo_n"])
     return c
 
 

@@ -432,4 +432,18 @@
       tip: `<b>${r.nombre}</b><br>Temporalidad ${ref.antes}–${ref.despues}: ${fp2(r.pct_temporal)} puntos<br>Tasa ${ref.antes}–${EP.hasta}: ${fp2(r.tasa)} puntos` })),
       { ejeX: `Cambio de la temporalidad, ${ref.antes}–${ref.despues} (puntos)`, ejeY: `Cambio de la tasa, ${ref.antes}–${EP.hasta} (puntos)` }));
   }
+
+  // 13 bis. contraste con la Encuesta Social Europea
+  const ES = D.ess;
+  if (ES && document.getElementById("g-ess-ccaa")) {
+    G.registrar(() => G.dispersion("g-ess-ccaa", ES.ccaa.map((r) => ({ x: r.ess * 100, y: r.irpf * 100, etq: r.n < 100 ? "" : r.nombre,
+      grupo: r.n < 100 ? 2 : ["13", "09"].includes(r.codigo) ? 1 : 0,
+      tip: `<b>${r.nombre}</b><br>Afiliación (ESS): ${pct(r.ess)} (${pct(r.ess_inf, 0)}–${pct(r.ess_sup, 0)}; ${ent(r.n)} entrevistas)<br>Con cuota en el IRPF: ${pct(r.irpf)}` })),
+      { ejeX: `Afiliación según la ESS, ${ES["años"][0]}–${ES["años"][1]} (%)`, ejeY: "% con cuota en el IRPF",
+        grupos: ["Resto de comunidades", "Madrid y Cataluña", "Menos de 100 entrevistas"] }));
+    const cohs = [...new Set(ES.cohortes.map((r) => r.cohorte))].filter((c) => ES.cohortes.filter((r) => r.cohorte === c).length > 1);
+    G.registrar(() => G.lineas("g-ess-cohortes", cohs.map((c) => ({ nombre: "Nacidos " + c,
+      puntos: ES.cohortes.filter((r) => r.cohorte === c).map((r) => [Math.round(r.edad_media), r.tasa]) })),
+      { ymin: 0, fmt: (v) => n(v, 0) + "\u00a0%", fmtTip: (v) => n(v, 1) + "\u00a0%", xticks: [25, 30, 35, 40, 45, 50, 55, 60], fmtX: (x) => x + " años" }));
+  }
 })();

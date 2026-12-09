@@ -127,3 +127,14 @@ def test_epa_cruce_panel_completo():
     assert s.groupby("año").codigo.nunique().eq(15).all()
     for v in ["pct_temporal", "pct_parcial", "pct_menos_35", "pct_55_mas", "pct_50_mas", "pct_publicos_m", "pct_industria_constr_v"]:
         assert s[v].notna().all() and s[v].between(0, 1).all(), v
+
+
+def test_ess_contraste_solo_agregados():
+    """El contraste con la ESS solo guarda agregados (sin microdatos) y las comunidades suman la muestra total."""
+    f = ROOT / "outputs" / "tablas" / "ess_contraste_resumen.json"
+    if not f.exists():
+        pytest.skip("sin el proyecto hermano de la ESS")
+    r = json.loads(f.read_text())
+    assert len(r["ccaa"]) == 15 and sum(c["n"] for c in r["ccaa"]) == r["n"]
+    assert all(0 < c["ess"] < 1 for c in r["ccaa"])
+    assert not list((ROOT / "data").rglob("ess*.parquet")) and not list((ROOT / "data").rglob("*.sav"))

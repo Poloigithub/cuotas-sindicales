@@ -479,7 +479,16 @@ Panel de 15 comunidades × 12 años con tablas anuales de la EPA: ocupados por r
 | 4. ¿Explican Madrid y Cataluña la temporalidad, la parcialidad, el tamaño o los servicios privados? | No: temporalidad de 11,8 % y 12,2 % (media 16,4 %); parcialidad (0,05) y establecimientos de 50 o más (0,05) sin relación; servicios privados (−0,49) e industria (0,51), débil. |
 | 5. ¿Pesa la edad? | Sí: −0,76 con menores de 35 y 0,68 con 55 o más; cambios de 55+ y de tasa, 0,59; panel, 0,15 puntos por punto de 55+ (IC 0,00 a 0,31); provincias, 0,54. |
 
-Con su estructura de edad se esperaría un 9,7 % en Madrid y un 8,6 % en Cataluña (media de las comunidades, 11,4 %; reales, 8,9 % y 7,7 %). Lectura posible: la afiliación declarada se concentra en generaciones mayores y el envejecimiento de las plantillas (12,4 % → 19,9 % de asalariados de 55 o más) ha sostenido la tasa. La edad va unida a otros rasgos (ruralidad, menos población extranjera, pasado industrial) que 15 comunidades no permiten separar.
+Con su estructura de edad se esperaría un 9,7 % en Madrid y un 8,6 % en Cataluña (media de las comunidades, 11,4 %; reales, 8,9 % y 7,7 %). Con la ESS (abajo), la edad es sobre todo ciclo de vida, no generación. El envejecimiento de las plantillas (12,4 % → 19,9 % de asalariados de 55 o más) ha sostenido la tasa. La edad va unida a otros rasgos (ruralidad, menos población extranjera, pasado industrial) que 15 comunidades no permiten separar.
+
+### Contraste con la Encuesta Social Europea (ESS, 2014–2023)
+
+Microdatos de España preparados en el proyecto hermano «Perfil de la afiliación sindical en España» (https://poloigithub.github.io/afiliacion-sindical/); aquí solo se usan resultados agregados. Afiliación actual (`mbtru` = 1) de asalariados ocupados de 16 a 64 años, peso `pspwght`, 3.590 entrevistas.
+
+- **El mapa del IRPF refleja afiliación real.** Afiliación ESS 18,0 %. Correlación entre la afiliación ESS y la tasa media del IRPF por comunidad: 0,77 (15 comunidades), 0,58 (10 con 100 entrevistas o más), 0,93 (6 con más muestra).
+- **Madrid y Cataluña, casos distintos.** Madrid, afiliación ESS baja (15,5 %, IC 13 %–19 %). Cataluña, cerca de la media (16,8 %, IC 14 %–20 %) pero última en el IRPF: ratio IRPF/ESS 0,46, frente a 0,50–0,55 en las demás comunidades grandes y 0,58 en Madrid. Indicio de cuota no anotada en Cataluña, con márgenes de error amplios.
+- **Edad: ciclo de vida.** Generación 1965-1979: 10,4 % a los 31 años, 21,9 % a los 48. Generación 1980-1994: 13,6 % a los 37, frente al 10,4 % de la anterior a los 36.
+- **Individuo frente a territorio.** Odds ratios (5.271 casos): sector público 3,2, temporal 0,58, centro de menos de 10 0,46, 16-24 años 0,26, mujer 0,90. Entre comunidades, solo la edad va con la tasa.
 
 ## 7. Qué significa para la acción sindical
 
@@ -487,7 +496,7 @@ Conclusiones a partir de asociaciones, no de causas; las cifras son un mínimo y
 
 **Dónde hay margen**
 
-- **La gente joven (el relevo)**: es la relación más fuerte del análisis (correlación −0,76 entre comunidades); da cuenta de unas tres cuartas partes de la distancia de Madrid y Cataluña con la media. La tasa se ha sostenido en parte por el envejecimiento de las plantillas.
+- **Afiliar antes**: la edad es la relación más fuerte del análisis (correlación −0,76 entre comunidades) y da cuenta de unas tres cuartas partes de la distancia de Madrid y Cataluña con la media. Según la ESS es ciclo de vida, no generación: la afiliación llega a partir de los 45 años; el margen está en adelantarla.
 - **Empleo precario y mal pagado**: el 33 % de las declaraciones con rentas del trabajo está por debajo de 12.000 €, frente al 10 % de las que deducen cuota.
 - **Población extranjera**: 7,8 % de las declaraciones con trabajo, 1,9 % de las que tienen cuota (tasa 2,5 % frente a 10,8 %).
 - **Grandes áreas metropolitanas**: las seis mayores ciudades tienen una tasa del 8,9 %, frente al 13,4 % de las demás capitales; Madrid (8,9 %) y Cataluña (7,7 %) están abajo sin que lo expliquen renta ni nacionalidad.

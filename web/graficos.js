@@ -74,7 +74,8 @@
       texto(svg, m.l - 6, Y(t) + 4, fy(t), { "text-anchor": "end" });
     }
     const paso = xs.length > 8 ? 2 : 1;
-    xs.forEach((x, i) => { if ((xs.length - 1 - i) % paso === 0) texto(svg, X(x), H - 8, x, { "text-anchor": "middle" }); });
+    if (o.xticks) o.xticks.forEach((x) => texto(svg, X(x), H - 8, (o.fmtX || String)(x), { "text-anchor": "middle" }));
+    else xs.forEach((x, i) => { if ((xs.length - 1 - i) % paso === 0) texto(svg, X(x), H - 8, x, { "text-anchor": "middle" }); });
     const finales = series.map((s) => { const p = s.puntos.filter((q) => q[1] != null); return p.length ? p[p.length - 1][1] : null; });
     const auto = series.map((s, i) => {
       if (s.dy != null || series.length !== 2 || finales[0] == null || finales[1] == null) return s.dy || 0;
@@ -105,7 +106,7 @@
       const x = xs.reduce((a, b) => (Math.abs(X(b) - px) < Math.abs(X(a) - px) ? b : a));
       g.setAttribute("opacity", 1);
       vl.setAttribute("x1", X(x)); vl.setAttribute("x2", X(x));
-      let html = `<b>${x}</b>`;
+      let html = `<b>${(o.fmtX || String)(x)}</b>`;
       series.forEach((s, i) => {
         const pt = s.puntos.find((q) => q[0] === x);
         if (pt && pt[1] != null) {
