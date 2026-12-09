@@ -38,6 +38,8 @@ PROCESADO = [
     ["src/analisis.py"],
     ["src/profundizar.py"],
     ["src/concentracion.py"],
+    ["src/evolucion_ccaa.py"],
+    ["src/perfil.py"],
     ["src/cifras.py"],
     ["src/web.py"],
     ["src/geo_cp.py"],

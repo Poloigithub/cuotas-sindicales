@@ -1,0 +1,194 @@
+{
+ "años": [
+  2013,
+  2024
+ ],
+ "resumen": [
+  {
+   "año": 2013,
+   "pct_mujer_cuota": 0.46502,
+   "pct_mujer_trabajo": 0.50731,
+   "pct_conjunta_cuota": 0.15936,
+   "pct_conjunta_trabajo": 0.18858,
+   "pct_extranjero_cuota": 0.01172,
+   "pct_extranjero_trabajo": 0.04646,
+   "pct_21_60_cuota": 0.55872,
+   "pct_21_60_trabajo": 0.31993,
+   "pct_menos_12_cuota": 0.12481,
+   "pct_menos_12_trabajo": 0.38591,
+   "pct_mas_60_cuota": 0.04049,
+   "pct_mas_60_trabajo": 0.03192,
+   "tramo_mediano": "21.000–30.000 €",
+   "tramo_modal": "30.000–60.000 €",
+   "cuota_media": 127.15358,
+   "cuota_media_mujer": 122.34726,
+   "cuota_media_varon": 129.82922,
+   "declaraciones_cuota": 1847444.0
+  },
+  {
+   "año": 2024,
+   "pct_mujer_cuota": 0.51405,
+   "pct_mujer_trabajo": 0.50475,
+   "pct_conjunta_cuota": 0.06692,
+   "pct_conjunta_trabajo": 0.09407,
+   "pct_extranjero_cuota": 0.019,
+   "pct_extranjero_trabajo": 0.07818,
+   "pct_21_60_cuota": 0.67074,
+   "pct_21_60_trabajo": 0.44436,
+   "pct_menos_12_cuota": 0.0981,
+   "pct_menos_12_trabajo": 0.32625,
+   "pct_mas_60_cuota": 0.08807,
+   "pct_mas_60_trabajo": 0.06389,
+   "tramo_mediano": "30.000–60.000 €",
+   "tramo_modal": "30.000–60.000 €",
+   "cuota_media": 148.01257,
+   "cuota_media_mujer": 140.88149,
+   "cuota_media_varon": 154.16627,
+   "declaraciones_cuota": 2277868.0
+  }
+ ],
+ "tramos": [
+  {
+   "año": 2013,
+   "tramo": "0 o negativo",
+   "pct_cuota": 0.00131,
+   "pct_trabajo": 0.01616
+  },
+  {
+   "año": 2013,
+   "tramo": "hasta 1.500 €",
+   "pct_cuota": 0.00688,
+   "pct_trabajo": 0.04872
+  },
+  {
+   "año": 2013,
+   "tramo": "1.500–6.000 €",
+   "pct_cuota": 0.02724,
+   "pct_trabajo": 0.13707
+  },
+  {
+   "año": 2013,
+   "tramo": "6.000–12.000 €",
+   "pct_cuota": 0.08938,
+   "pct_trabajo": 0.18394
+  },
+  {
+   "año": 2013,
+   "tramo": "12.000–21.000 €",
+   "pct_cuota": 0.27597,
+   "pct_trabajo": 0.26225
+  },
+  {
+   "año": 2013,
+   "tramo": "21.000–30.000 €",
+   "pct_cuota": 0.2757,
+   "pct_trabajo": 0.16319
+  },
+  {
+   "año": 2013,
+   "tramo": "30.000–60.000 €",
+   "pct_cuota": 0.28302,
+   "pct_trabajo": 0.15673
+  },
+  {
+   "año": 2013,
+   "tramo": "60.000–150.000 €",
+   "pct_cuota": 0.03849,
+   "pct_trabajo": 0.02874
+  },
+  {
+   "año": 2013,
+   "tramo": "150.000–601.000 €",
+   "pct_cuota": 0.00199,
+   "pct_trabajo": 0.00296
+  },
+  {
+   "año": 2013,
+   "tramo": "más de 601.000 €",
+   "pct_cuota": 2e-05,
+   "pct_trabajo": 0.00022
+  },
+  {
+   "año": 2024,
+   "tramo": "0 o negativo",
+   "pct_cuota": 0.00541,
+   "pct_trabajo": 0.04955
+  },
+  {
+   "año": 2024,
+   "tramo": "hasta 1.500 €",
+   "pct_cuota": 0.01216,
+   "pct_trabajo": 0.06109
+  },
+  {
+   "año": 2024,
+   "tramo": "1.500–6.000 €",
+   "pct_cuota": 0.03639,
+   "pct_trabajo": 0.1293
+  },
+  {
+   "año": 2024,
+   "tramo": "6.000–12.000 €",
+   "pct_cuota": 0.04414,
+   "pct_trabajo": 0.08631
+  },
+  {
+   "año": 2024,
+   "tramo": "12.000–21.000 €",
+   "pct_cuota": 0.14309,
+   "pct_trabajo": 0.1655
+  },
+  {
+   "año": 2024,
+   "tramo": "21.000–30.000 €",
+   "pct_cuota": 0.23963,
+   "pct_trabajo": 0.19609
+  },
+  {
+   "año": 2024,
+   "tramo": "30.000–60.000 €",
+   "pct_cuota": 0.43111,
+   "pct_trabajo": 0.24827
+  },
+  {
+   "año": 2024,
+   "tramo": "60.000–150.000 €",
+   "pct_cuota": 0.08382,
+   "pct_trabajo": 0.05582
+  },
+  {
+   "año": 2024,
+   "tramo": "150.000–601.000 €",
+   "pct_cuota": 0.00419,
+   "pct_trabajo": 0.0074
+  },
+  {
+   "año": 2024,
+   "tramo": "más de 601.000 €",
+   "pct_cuota": 6e-05,
+   "pct_trabajo": 0.00068
+  }
+ ],
+ "territorio": {
+  "Seis mayores ciudades": {
+   "pct_cuota": 0.16343,
+   "pct_trabajo": 0.18723
+  },
+  "Otras capitales de provincia": {
+   "pct_cuota": 0.19911,
+   "pct_trabajo": 0.15114
+  },
+  "Otras ciudades grandes": {
+   "pct_cuota": 0.12021,
+   "pct_trabajo": 0.11289
+  },
+  "Entorno (< 25 km)": {
+   "pct_cuota": 0.28781,
+   "pct_trabajo": 0.27876
+  },
+  "Resto del territorio": {
+   "pct_cuota": 0.22659,
+   "pct_trabajo": 0.26989
+  }
+ }
+}

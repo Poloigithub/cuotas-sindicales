@@ -24,6 +24,8 @@ Fuentes: AEAT (Estadística de los declarantes del IRPF; estadística por munici
 15. **En los municipios, la tasa forma manchas** (I de Moran 0,58) y baja donde hay más ocupados extranjeros y más empleo agrario. Lo que el modelo no explica sigue agrupado en el mapa (I = 0,51).
 16. **La caída de 2020 es un efecto del denominador** (ERTE: más gente obligada a declarar). Con el denominador de 2019, la tasa de 2020 habría sido del 10,2 %. Las diferencias entre comunidades no se reducen desde 2013 (desviación típica de 2,5 puntos).
 17. **Las cuotas se concentran en las capitales medianas, no en las metrópolis.** El 48,3 % de las declaraciones con cuota está en 76 ciudades (capitales y municipios con 50.000 declaraciones del trabajo o más), que tienen el 45,1 % de las declaraciones con rentas del trabajo. Las 40 capitales que no son una de las seis mayores ciudades reúnen el 19,9 % de las cuotas con el 15,1 % de las declaraciones (tasa del 13,4 %); las seis mayores ciudades, el 16,3 % con el 18,7 %. En 39 de 46 provincias la capital supera al resto de su provincia; dentro de cada provincia y con controles, ser capital va con 2,4 puntos más y estar a menos de 10 km de una ciudad, con 2,2; a más de 25 km la ventaja desaparece.
+18. **Radiografía: rentas medias, individual, española, urbana; mujer tanto como hombre.** El 67 % de las declaraciones con cuota tiene rentas del trabajo de 21.000 a 60.000 € (frente al 44 % de todas las declaraciones con trabajo); solo el 10 % está por debajo de 12.000 € (frente al 33 %). Las mujeres son el 51 % de las declaraciones individuales con cuota (el 47 % en 2013). Sin datos de edad ni de sector.
+19. **Desde 2016 la tasa sube en 11 de 15 comunidades; bajan Asturias, Aragón, Cataluña y Madrid.** En todo el periodo, Asturias (−1,7 puntos) y Aragón (−1,4) son las que más bajan; Castilla y León (1,2), la que más sube. En número, todas tienen más declaraciones con cuota que en 2013. Los cambios no van con el del ingreso medio real del trabajo (correlación 0,22; en el panel, +10 % de ingreso real ≈ 0,7 puntos, intervalo de −0,1 a 1,5).
 
 ## 1. Marco: empleo, declaraciones y afiliación
 
@@ -413,6 +415,54 @@ La desviación típica de la tasa entre las 15 comunidades era de 2,5 puntos en 
 ### Peso del secreto estadístico
 
 En 2024, 2.284 municipios (30 %) no tienen dato de cuota sindical («S.E.»). Son pequeños (mediana de 47 declaraciones con rentas del trabajo, frente a 559 en los que tienen dato) y suman solo el **0,6 %** de las declaraciones con rentas del trabajo. Se tratan como ausentes: no afectan a los totales por comunidad ni a las conclusiones, pero el mapa municipal de zonas rurales está incompleto.
+
+## 6. Radiografía y evolución por comunidad
+
+### Radiografía de la declaración con cuota
+
+Código en `src/perfil.py`. Tablas nacionales por sexo, nacionalidad y tramo de rendimientos; residencia, de `src/concentracion.py`.
+
+| Rasgo | Con cuota, 2013 | Con cuota, 2024 | Todas con rentas del trabajo, 2024 |
+|---|---:|---:|---:|
+| Mujeres (declaraciones individuales) | 47 % | 51 % | 50 % |
+| Declaración conjunta | 16 % | 7 % | 9 % |
+| Nacionalidad extranjera | 1,2 % | 1,9 % | 7,8 % |
+| Rentas de menos de 12.000 € | 12 % | 10 % | 33 % |
+| Rentas de 21.000 a 60.000 € | 56 % | 67 % | 44 % |
+| Rentas de más de 60.000 € | 4 % | 9 % | 6 % |
+| Tramo mediano | 21.000–30.000 € | 30.000–60.000 € | — |
+| Vive en capital o ciudad grande | — | 48,3 % | 45,1 % |
+| Cuota media | 127 € | 148 € | — |
+
+La estadística no publica edad ni sector de actividad del declarante.
+
+### Evolución por comunidad, 2013–2024
+
+Código en `src/evolucion_ccaa.py`; figura f20. La ratio sobre asalariados EPA (sección 1) baja del 14,1 % al 13,1 % porque los asalariados crecen un 32 % y las declaraciones con cuota un 23 %; la tasa sobre declaraciones con trabajo pasa del 10,7 % al 10,2 %.
+
+![Evolución por comunidad](outputs/figuras/f20_evolucion_ccaa.png)
+
+| Comunidad | Tasa 2013 | Tasa 2024 | Cambio (pp) | Desde 2016 (pp) | Decl. con cuota | Decl. con trabajo | Ingreso medio real |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Asturias | 16,7 % | 15,0 % | −1,7 | −0,9 | +2 % | +13 % | +2,3 % |
+| Aragón | 11,9 % | 10,5 % | −1,4 | −0,4 | +6 % | +20 % | +5,7 % |
+| Madrid | 9,8 % | 8,9 % | −0,9 | −0,1 | +19 % | +30 % | +3,7 % |
+| Cataluña | 8,3 % | 7,7 % | −0,6 | −0,3 | +18 % | +27 % | +7,7 % |
+| C. Valenciana | 10,4 % | 9,8 % | −0,6 | +0,0 | +25 % | +32 % | +6,9 % |
+| Murcia | 9,9 % | 9,4 % | −0,6 | +0,3 | +30 % | +38 % | +4,6 % |
+| Andalucía | 10,9 % | 10,4 % | −0,5 | +0,2 | +31 % | +38 % | +3,4 % |
+| Galicia | 11,8 % | 11,3 % | −0,5 | +0,3 | +16 % | +21 % | +9,0 % |
+| Cantabria | 15,6 % | 15,4 % | −0,2 | +0,5 | +22 % | +24 % | +1,9 % |
+| Canarias | 12,4 % | 12,2 % | −0,1 | +0,6 | +44 % | +46 % | +1,4 % |
+| La Rioja | 15,8 % | 15,8 % | +0,0 | +1,5 | +24 % | +24 % | +5,5 % |
+| Extremadura | 9,8 % | 9,8 % | +0,0 | +0,4 | +21 % | +21 % | +5,8 % |
+| Baleares | 9,4 % | 9,6 % | +0,1 | +0,7 | +43 % | +41 % | +9,1 % |
+| Castilla-La Mancha | 11,4 % | 11,6 % | +0,2 | +0,8 | +30 % | +28 % | +6,5 % |
+| Castilla y León | 12,8 % | 14,0 % | +1,2 | +1,2 | +27 % | +16 % | +5,5 % |
+
+- **Dónde baja**: el norte industrial y minero (Asturias, Aragón) y las dos áreas metropolitanas (Madrid, Cataluña); son las únicas que siguen bajando desde 2016. **Dónde sube**: el interior (Castilla y León, Castilla-La Mancha, La Rioja) y las islas.
+- **Sin convergencia**: la tasa de 2013 no predice su cambio (correlación −0,10).
+- **Salarios**: correlación de 0,22 entre el cambio del ingreso medio real del trabajo y el de la tasa. Panel de 15 comunidades × 12 años con efectos fijos de comunidad y año, errores agrupados por comunidad: +10 % de ingreso real ≈ 0,7 puntos [−0,1; 1,5]; el % de declaraciones extranjeras y el % de asalariados públicos (EPA) no se asocian.
 
 ## Métodos
 

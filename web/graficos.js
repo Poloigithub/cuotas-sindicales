@@ -189,7 +189,8 @@
     const vs = o.categorias ? [0, 1] :
       (o.escala || Object.values(valores).map((d) => d.v)).filter((v) => v != null).sort((a, b) => a - b);
     // cortes por cuantiles (7 clases): más oscuro = tasa más alta
-    const cortes = [1, 2, 3, 4, 5, 6].map((k) => vs[Math.floor((k / 7) * (vs.length - 1))]);
+    // o.cortes: 6 cortes fijos (para números absolutos, escala tipo logarítmica)
+    const cortes = o.cortes || [1, 2, 3, 4, 5, 6].map((k) => vs[Math.floor((k / 7) * (vs.length - 1))]);
     const clase = (v) => cortes.filter((q) => v > q).length + 1;
     const f = o.fmt || ((v) => num(v, 1) + " %");
     const foral = o.foral !== false && !o.vb;
@@ -330,8 +331,10 @@
       c.append(lg);
       return;
     }
+    const fl = o.fmtLeg || ((v) => num(v, 1));
     lg.innerHTML = lims.slice(0, 7).map((a, i) =>
-      `<span><i style="background:${css(`--seq-${i + 1}`)}"></i>${(o.fmtLeg || ((v) => num(v, 1)))(a)}–${(o.fmtLeg || ((v) => num(v, 1)))(lims[i + 1])}</span>`).join("") +
+      `<span><i style="background:${css(`--seq-${i + 1}`)}"></i>${o.cortes ? (i === 0 ? `hasta ${fl(cortes[0])}` : i === 6 ? `más de ${fl(cortes[5])}` : `${fl(cortes[i - 1])}–${fl(cortes[i])}`)
+        : `${fl(a)}–${fl(lims[i + 1])}`}</span>`).join("") +
       `<span><i style="background:${css("--sin-dato")}"></i>${o.etqSinDato || "sin dato / foral"}</span>`;
     c.append(lg);
   }

@@ -19,7 +19,8 @@ EN_INFORME = ["tasa_rc", "tasa_madrid", "tasa_cataluña", "tasa_rioja", "tasa_bu
               "tasa_30_60", "tasa_mujer", "tasa_hombre", "tasa_extranjero", "tasa_nacional",
               "asal_tasa_madrid", "asal_tasa_cataluña", "esp_tramo_madrid", "esp_tramo_cataluña",
               "e20_t20_den19", "del_cataluña", "moran_eb", "se_pct_decl",
-              "conc_cap_cuota", "conc_g6_cuota", "conc_mod_capital", "conc_cs_cuota"]
+              "conc_cap_cuota", "conc_g6_cuota", "conc_mod_capital", "conc_cs_cuota",
+              "pf_21_60_cuota_fin", "pf_mujer_cuota_fin", "ev_ast_dif", "ev_cyl_dif", "ev_r_ingreso"]
 
 
 @pytest.fixture(scope="module")
@@ -89,3 +90,14 @@ def test_concentracion_reparto():
     assert g.municipios.sum() == r["resumen"]["municipios"]
     assert abs(g.pct_cuota.sum() + r["resumen"]["pct_cuota_secreto"] - 1) < 1e-4
     assert abs(g.pct_trabajo.sum() - 1) < 1e-4
+
+
+def test_evolucion_ccaa_descomposicion():
+    """El cambio en número = efecto de las declaraciones con trabajo + efecto de la tasa."""
+    c = pd.read_csv(T / "evolucion_ccaa_cambio.csv", dtype={"codigo": str})
+    assert ((c.cuota_fin - c.cuota_ini) - (c.efecto_trabajo + c.efecto_tasa)).abs().max() < 1
+
+
+def test_perfil_tramos_suman_uno():
+    t = pd.read_csv(T / "perfil_tramos.csv")
+    assert (t.groupby("año").pct_cuota.sum() - 1).abs().max() < 1e-6

@@ -180,6 +180,58 @@ def calcular() -> dict[str, str]:
     c["conc_cs_tasa_cap"], c["conc_cs_tasa_resto"] = pct(cs["tasa_capital"]), pct(cs["tasa_resto"])
     c["conc_cs_cuota"], c["conc_cs_trab"] = pct(cs["pct_cuota_en_capital"], 0), pct(cs["pct_trabajo_en_capital"], 0)
 
+    # evolución por comunidad (src/evolucion_ccaa.py)
+    ev = json.loads((T / "evolucion_ccaa_resumen.json").read_text())
+    cam = {r["codigo"]: r for r in ev["cambio"]}
+    for k, cod in {"ast": "03", "ara": "02", "mad": "13", "cat": "09", "cyl": "07", "clm": "08", "bal": "04",
+                   "rio": "17", "can": "05", "and": "01"}.items():
+        r = cam[cod]
+        c[f"ev_{k}_dif"] = num(r["dif_tasa_pp"], 1)
+        c[f"ev_{k}_dif16"] = num(r["dif_tasa_desde_2016_pp"], 1)
+        c[f"ev_{k}_var"] = num(r["var_cuota_pct"], 0) + " %"
+        c[f"ev_{k}_ini"], c[f"ev_{k}_fin"] = pct(r["tasa_ini"]), pct(r["tasa_fin"])
+    c["ev_mad_efecto_trab"], c["ev_mad_efecto_tasa"] = ent(cam["13"]["efecto_trabajo"]), ent(-cam["13"]["efecto_tasa"])
+    c["ev_mad_var_n"] = ent(cam["13"]["cuota_fin"] - cam["13"]["cuota_ini"])
+    c["ev_n_bajan"] = ent(sum(r["dif_tasa_pp"] < -0.25 for r in ev["cambio"]))
+    c["ev_n_suben16"] = ent(sum(r["dif_tasa_desde_2016_pp"] > 0 for r in ev["cambio"]))
+    c["ev_n_ccaa"] = ent(len(ev["cambio"]))
+    co2 = ev["correlaciones"]
+    c["ev_r_ingreso"], c["ev_r_ini"] = num(co2["var_ingreso_real"]["pearson"], 2), num(co2["tasa_inicial"]["pearson"], 2)
+    c["ev_r_publico"], c["ev_r_extr"] = num(co2["dif_publico"]["pearson"], 2), num(co2["dif_extranjeros"]["pearson"], 2)
+    pa = ev["panel"]["con_publico"]
+    c["ev_panel_ingreso"] = num(pa["log_ingreso"]["coef_pp"], 1)
+    c["ev_panel_ingreso_inf"], c["ev_panel_ingreso_sup"] = num(pa["log_ingreso"]["ic95_inf"], 1), num(pa["log_ingreso"]["ic95_sup"], 1)
+    c["ev_desde"], c["ev_hasta"] = str(ev["desde"]), str(ev["hasta"])
+    mn = pd.read_csv(T / "marco_nacional.csv").set_index("año")
+    y0m, y1m = int(mn.index.min()), int(mn.index.max())
+    c["ev_rc_ini"], c["ev_rc_2016"] = pct(mn.tasa_desgravacion_sobre_trabajo[y0m]), pct(mn.tasa_desgravacion_sobre_trabajo[2016])
+    c["ev_rc_2020"] = pct(mn.tasa_desgravacion_sobre_trabajo[2020])
+    c["ev_ratio_asal_ini"], c["ev_ratio_asal_fin"] = pct(mn.declaraciones_cuota_sobre_asalariados[y0m]), pct(mn.declaraciones_cuota_sobre_asalariados[y1m])
+    c["ev_var_asal_epa"] = num((mn.asalariados_epa_rc[y1m] / mn.asalariados_epa_rc[y0m] - 1) * 100, 0) + " %"
+    c["ev_var_cuota_rc"] = num((mn.declaraciones_cuota_sindical[y1m] / mn.declaraciones_cuota_sindical[y0m] - 1) * 100, 0) + " %"
+    c["ev_var_trab_rc"] = num((mn.declaraciones_con_trabajo[y1m] / mn.declaraciones_con_trabajo[y0m] - 1) * 100, 0) + " %"
+    if "sexo" in ev:
+        sx = pd.DataFrame(ev["sexo"]["serie"])
+        a0, a1 = sx[sx.año == sx.año.min()].set_index("codigo"), sx[sx.año == sx.año.max()].set_index("codigo")
+        c["ev_sx_mujer_ini"] = ent(ev["sexo"]["comunidades_mujer_por_encima_ini"])
+        c["ev_sx_mujer_fin"] = ent(ev["sexo"]["comunidades_mujer_por_encima_fin"])
+        c["ev_sx_corr"] = num(ev["sexo"]["corr_dif_mujer_varon"], 2)
+        for k, cod in {"ast": "03", "cyl": "07", "mad": "13", "cat": "09", "rio": "17", "and": "01"}.items():
+            c[f"ev_sx_{k}_m"] = num((a1.Mujer[cod] - a0.Mujer[cod]) * 100, 1)
+            c[f"ev_sx_{k}_v"] = num((a1.Varón[cod] - a0.Varón[cod]) * 100, 1)
+    # radiografía (src/perfil.py)
+    pf = json.loads((T / "perfil_resumen.json").read_text())
+    r0, r1 = pf["resumen"][0], pf["resumen"][-1]
+    for k in ["pct_mujer_cuota", "pct_mujer_trabajo", "pct_conjunta_cuota", "pct_conjunta_trabajo", "pct_extranjero_cuota",
+              "pct_extranjero_trabajo", "pct_21_60_cuota", "pct_21_60_trabajo", "pct_menos_12_cuota", "pct_menos_12_trabajo",
+              "pct_mas_60_cuota", "pct_mas_60_trabajo"]:
+        dd = 1 if "extranjero" in k else 0
+        c[f"pf_{k[4:]}_ini"], c[f"pf_{k[4:]}_fin"] = pct(r0[k], dd), pct(r1[k], dd)
+    c["pf_cuota_media_ini"], c["pf_cuota_media_fin"] = num(r0["cuota_media"], 0), num(r1["cuota_media"], 0)
+    c["pf_cuota_mujer"], c["pf_cuota_varon"] = num(r1["cuota_media_mujer"], 0), num(r1["cuota_media_varon"], 0)
+    c["pf_tramo_mediano_ini"], c["pf_tramo_mediano_fin"] = r0["tramo_mediano"], r1["tramo_mediano"]
+    c["pf_desde"] = str(r0["año"])
+
     se = p["secreto"]
     c["mun_total"] = ent(se["municipios"])
     c["se_pct_mun"] = num(se["pct_municipios_se"], 0) + " %"

@@ -98,9 +98,9 @@
           extra: medida === "tasa" ? `${ent(r.declaraciones_cuota)} declaraciones con cuota` : `${pct(r.tasa)} de las declaraciones con rentas del trabajo` };
       });
       const fmt = medida === "tasa" ? (v) => n(v, 1) + " %" : (v) => ent(v) + " declaraciones";
-      const fmtLeg = medida === "tasa" ? (v) => n(v, 1) : (v) => (v >= 1e5 ? n(v / 1000, 0) + " mil" : n(v / 1000, 1) + " mil");
-      G.mapa("g-mapa-ccaa", window.GEO_CCAA, vals, { fmt, fmtLeg, fuera: ["15", "16"], circulos: medida === "num", rmax: 0.06 });
-      document.getElementById("nota-ccaa-escala").textContent = medida === "tasa" ? "Rampa por cuantiles: más oscuro = valor más alto." : "Círculos de área proporcional al número de declaraciones con cuota.";
+      const fmtLeg = medida === "tasa" ? (v) => n(v, 1) : (v) => n(v / 1000, 0) + " mil";
+      G.mapa("g-mapa-ccaa", window.GEO_CCAA, vals, { fmt, fmtLeg, fuera: ["15", "16"], cortes: medida === "num" ? [10000, 30000, 50000, 75000, 150000, 300000] : null });
+      document.getElementById("nota-ccaa-escala").textContent = medida === "tasa" ? "Rampa por cuantiles: más oscuro = valor más alto." : "Tramos fijos de número de declaraciones con cuota.";
       document.getElementById("tit-mapa-ccaa").textContent = (medida === "tasa" ?
         "% de declaraciones con rentas del trabajo que deducen cuota sindical, por comunidad, " :
         "Declaraciones con cuota sindical, por comunidad, ") + añoTerr;
@@ -116,7 +116,7 @@
   }
 
   // mapa municipal con botón % / número de declaraciones con cuota
-  function mapaMunicipal(idMapa, idBotones, idTitulo, filas, opc, sufijo) {
+  function mapaMunicipal(idMapa, idBotones, idTitulo, filas, opc, sufijo, cortesNum) {
     let medida = "tasa";
     const pinta = () => {
       const vals = {}, esc = [];
@@ -129,8 +129,8 @@
         if (v != null) esc.push(v);
       });
       const fmt = medida === "tasa" ? (v) => n(v, 1) + "\u00a0%" : (v) => ent(v) + " declaraciones con cuota";
-      const fmtLeg = medida === "tasa" ? (v) => n(v, 1) : (v) => (v >= 1e5 ? n(v / 1000, 0) + " mil" : v >= 1000 ? n(v / 1000, 1) + " mil" : ent(v));
-      G.mapa(idMapa, window.GEO_MUN, vals, { ...opc, escala: esc, fmt, fmtLeg, circulos: medida === "num" });
+      const fmtLeg = medida === "tasa" ? (v) => n(v, 1) : ent;
+      G.mapa(idMapa, window.GEO_MUN, vals, { ...opc, escala: esc, fmt, fmtLeg, cortes: medida === "num" ? cortesNum : null });
       document.getElementById(idTitulo).textContent = (medida === "tasa" ? "% que deduce cuota sindical" :
         "Declaraciones con cuota sindical") + sufijo;
     };
@@ -147,7 +147,8 @@
   if (D.municipios_ultimo) {
     const mun = D.municipios_ultimo;
     alVer("municipios", () => cargar("geo_municipios.js").then(() =>
-      mapaMunicipal("g-mapa-mun", "b-mun-medida", "tit-mapa-mun", mun, { borde: 0.15 }, `, por municipio, ${mun[0]["año"]}`)));
+      mapaMunicipal("g-mapa-mun", "b-mun-medida", "tit-mapa-mun", mun, { borde: 0.15 }, `, por municipio, ${mun[0]["año"]}`,
+        [10, 50, 200, 1000, 5000, 20000])));
     // tabla con buscador: municipios de más de 5.000 declaraciones
     const grandes = mun.filter((r) => r.tasa != null && r.declaraciones_trabajo >= 5000).sort((a, b) => b.tasa - a.tasa);
     const tb = document.querySelector("#t-mun tbody");
@@ -211,7 +212,7 @@
       const cs = (D.municipios_ultimo || []).filter((r) => r.codigo.startsWith("12"));
       mapaMunicipal("g-cs-mun", "b-cs-medida", "tit-cs-mun", cs,
         { filtro: (k) => k.startsWith("12"), ajustar: true, borde: 0.6, etqSinDato: "secreto estadístico" },
-        `, por municipio, ${cs[0]["año"]}`);
+        `, por municipio, ${cs[0]["año"]}`, [10, 25, 50, 100, 250, 1000]);
     }));
     // tabla de municipios de la provincia: buscador y orden por columna
     {
@@ -291,6 +292,50 @@
       }
       G.registrar(() => G.mapa("g-conc-mapa", window.GEO_MUN, vals, { categorias: cats, borde: 0.15, fmt: (v) => gr[v].grupo, etqSinDato: "foral" }));
     }));
+  }
+
+  // 16. radiografía
+  if (D.perfil) {
+    const y1 = D.perfil["años"][1];
+    const tr = D.perfil.tramos.filter((r) => r["año"] === y1);
+    G.registrar(() => G.pares("g-perfil-tramos", tr.map((r) => ({ etq: r.tramo, a: r.pct_trabajo * 100, b: r.pct_cuota * 100 })),
+      { margen: 150, min: 0, fmt: (v) => n(v, 1) + "\u00a0%", ejeX: "% del total",
+        nombres: ["Declaraciones con rentas del trabajo", "Declaraciones con cuota sindical"] }));
+  }
+
+  // 17. evolución por comunidad
+  const EV = D.evolucion_ccaa;
+  if (EV) {
+    const cam = EV.cambio.slice();
+    const fp = (v) => (v > 0.05 ? "+" : v < -0.05 ? "−" : "") + n(Math.abs(v), 1);
+    G.registrar(() => G.pares("g-ev-tasa", cam.slice().sort((a, b) => b.dif_tasa_pp - a.dif_tasa_pp).map((r) => ({
+      etq: r.nombre, a: r.tasa_ini * 100, b: r.tasa_fin * 100,
+      tip: `<b>${r.nombre}</b><br>${EV.desde}: <b>${pct(r.tasa_ini)}</b><br>${EV.hasta}: <b>${pct(r.tasa_fin)}</b><br>Cambio: ${fp(r.dif_tasa_pp)} puntos (desde 2016: ${fp(r.dif_tasa_desde_2016_pp)})` })),
+      { min: 0, fmt: (v) => n(v, 1) + "\u00a0%", ejeX: "%", nombres: [String(EV.desde), String(EV.hasta)] }));
+    document.querySelector("#t-ev tbody").innerHTML = cam.slice().sort((a, b) => a.dif_tasa_pp - b.dif_tasa_pp).map((r) =>
+      `<tr><td>${r.nombre}</td><td>${pct(r.tasa_ini)}</td><td>${pct(r.tasa_fin)}</td><td>${fp(r.dif_tasa_pp)}</td><td>${fp(r.dif_tasa_desde_2016_pp)}</td>` +
+      `<td>${fp(r.var_cuota_pct)}\u00a0%</td><td>${fp(r.var_trabajo_pct)}\u00a0%</td><td>${fp(r.var_ingreso_real_pct)}\u00a0%</td></tr>`).join("");
+    G.registrar(() => G.dispersion("g-ev-ingreso", cam.map((r) => ({ x: r.var_ingreso_real_pct, y: r.dif_tasa_pp, etq: r.nombre, grupo: 0,
+      tip: `<b>${r.nombre}</b><br>Ingreso medio real del trabajo: ${fp(r.var_ingreso_real_pct)} %<br>Tasa: ${fp(r.dif_tasa_pp)} puntos` })),
+      { ejeX: `Cambio del ingreso medio real del trabajo, ${EV.desde}–${EV.hasta} (%)`, ejeY: "Cambio de la tasa (puntos)" }));
+    const CATS = { 0: { color: "#eb6834", etq: "Baja más de 1 punto" }, 1: { color: "#f6b896", etq: "Baja entre 0,25 y 1" },
+      2: { color: "#efe9dc", etq: "Casi igual (±0,25)" }, 3: { color: css("--seq-2"), etq: "Sube entre 0,25 y 1" },
+      4: { color: css("--seq-5"), etq: "Sube más de 1 punto" } };
+    const clase = (v) => (v < -1 ? 0 : v < -0.25 ? 1 : v <= 0.25 ? 2 : v <= 1 ? 3 : 4);
+    let per = "todo";
+    const pintaEv = () => {
+      const vals = { 15: { v: null, nombre: "Navarra" }, 16: { v: null, nombre: "País Vasco" } };
+      cam.forEach((r) => { const d = per === "todo" ? r.dif_tasa_pp : r.dif_tasa_desde_2016_pp;
+        vals[r.codigo] = { v: clase(d), nombre: r.nombre, extra: `${fp(d)} puntos (${per === "todo" ? EV.desde : 2016}–${EV.hasta})` }; });
+      G.mapa("g-ev-mapa", window.GEO_CCAA, vals, { categorias: CATS, fuera: ["15", "16"], fmt: (v) => CATS[v].etq, etqSinDato: "foral" });
+    };
+    document.getElementById("b-ev-periodo").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      per = b.dataset.p;
+      document.querySelectorAll("#b-ev-periodo button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      pintaEv();
+    });
+    cargar("geo_ccaa.js").then(() => G.registrar(pintaEv));
   }
 
   const PR = D.profundizar;
