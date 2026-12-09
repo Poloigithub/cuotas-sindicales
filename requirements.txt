@@ -12,4 +12,5 @@ esda
 matplotlib
 plotly
 folium
+pyreadstat
 pytest

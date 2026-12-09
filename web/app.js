@@ -446,4 +446,20 @@
       puntos: ES.cohortes.filter((r) => r.cohorte === c).map((r) => [Math.round(r.edad_media), r.tasa]) })),
       { ymin: 0, fmt: (v) => n(v, 0) + "\u00a0%", fmtTip: (v) => n(v, 1) + "\u00a0%", xticks: [25, 30, 35, 40, 45, 50, 55, 60], fmtX: (x) => x + " años" }));
   }
+
+  // 11 bis. inmigración por lugar de nacimiento
+  const IM = D.inmigracion;
+  if (IM && document.getElementById("g-inm-ccaa")) {
+    G.registrar(() => G.dispersion("g-inm-ccaa", IM.comunidades.corte.map((r) => ({ x: r.pct_nacidos_fuera * 100, y: r.tasa * 100,
+      etq: r.nombre, grupo: ["13", "09"].includes(r.codigo) ? 1 : 0,
+      tip: `<b>${r.nombre}</b><br>Población de 16 a 64 años nacida fuera: ${pct(r.pct_nacidos_fuera)}<br>De ellas, con nacionalidad española: ${pct(r.pct_fuera_con_nac_espanola, 0)}<br>Con cuota: ${pct(r.tasa)}` })),
+      { ejeX: "% de población de 16 a 64 años nacida en el extranjero", ejeY: "% con cuota sindical",
+        grupos: ["Resto de comunidades", "Madrid y Cataluña"] }));
+    const M = IM.municipios, sp = (v) => (v < 0 ? "\u2212" : "") + n(Math.abs(v), 1);
+    const filas = [["Sin tener nada en cuenta", "sin_controles"], ["Renta, industria y agricultura", "renta_sector"],
+      ["… y nacidos fuera", "mas_nacidos_fuera"], ["… y edad", "mas_edad"], ["… y nacidos fuera y edad", "mas_fuera_y_edad"]];
+    G.registrar(() => G.pares("g-inm-mun", filas.map(([e, k]) => ({ etq: e, a: M[k].d_madrid[0], b: M[k].d_cataluna[0],
+      tip: `<b>${e}</b><br>Madrid: ${sp(M[k].d_madrid[0])} puntos<br>Cataluña: ${sp(M[k].d_cataluna[0])} puntos` })),
+      { min: -6, max: 0.5, ref: 0, fmt: sp, ejeX: "Distancia con el resto de municipios (puntos de tasa)", nombres: ["Madrid", "Cataluña"], margen: 210 }));
+  }
 })();

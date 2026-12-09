@@ -342,7 +342,7 @@
 
   /* ------------------------------------------------------ pares (punto y punto) */
   function pares(id, items, o = {}) {
-    const W = ancho(id), fila = 26, m = { t: 8, r: 20, b: 26, l: Math.min(o.margen || 150, W * 0.4) };
+    const W = ancho(id), fila = 26, m = { t: 8, r: 20, b: o.ejeX ? 42 : 26, l: Math.min(o.margen || 150, W * 0.4) };
     const H = m.t + m.b + items.length * fila;
     const svg = lienzo(id, W, H);
     const vals = items.flatMap((d) => [d.a, d.b]).filter((v) => v != null);

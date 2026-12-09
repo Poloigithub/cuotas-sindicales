@@ -1,0 +1,627 @@
+{
+ "comunidades": {
+  "año": 2024,
+  "corr_nacidos_fuera": {
+   "r": -0.44,
+   "p": 0.098,
+   "rho": -0.5,
+   "n": 15
+  },
+  "corr_menos_35": {
+   "r": -0.76,
+   "p": 0.001,
+   "rho": -0.74,
+   "n": 15
+  },
+  "corr_fuera_35": {
+   "r": 0.81,
+   "p": 0.0,
+   "rho": 0.84,
+   "n": 15
+  },
+  "solo_fuera": {
+   "r2": 0.2,
+   "coef": {
+    "F": [
+     -0.14685374869697007,
+     -0.3248848933259063,
+     0.031177395931966195,
+     0.0981016234359925
+    ]
+   },
+   "esperada_madrid": 10.08752977467988,
+   "esperada_cataluna": 10.001152029088452,
+   "parte_madrid": 0.5384227589924387,
+   "parte_cataluna": 0.3773257497915025
+  },
+  "solo_edad": {
+   "r2": 0.58,
+   "coef": {
+    "J": [
+     -0.7209764678820925,
+     -1.0892925081543359,
+     -0.35266042760984895,
+     0.0009850816308151174
+    ]
+   },
+   "esperada_madrid": 9.665262110908259,
+   "esperada_cataluna": 8.5609108907816,
+   "parte_madrid": 0.7087242152402379,
+   "parte_cataluna": 0.75964946881025
+  },
+  "fuera_y_edad": {
+   "r2": 0.67,
+   "coef": {
+    "F": [
+     0.1683100646301638,
+     -0.03711098316507816,
+     0.37373111242540574,
+     0.09950780034501602
+    ],
+    "J": [
+     -1.1111048942185044,
+     -1.69832788645098,
+     -0.5238819019860288,
+     0.0014140533768903399
+    ]
+   },
+   "esperada_madrid": 10.244458959149792,
+   "esperada_cataluna": 8.641529061181643,
+   "parte_madrid": 0.4751328816565795,
+   "parte_cataluna": 0.7382487200689202
+  },
+  "media_ccaa": 11.422565455351844,
+  "real_madrid": 8.943034903615429,
+  "real_cataluna": 7.655493033051439,
+  "fuera_madrid": 0.3078295324064541,
+  "nat_madrid": 0.38297937430918605,
+  "fuera_total_madrid": 0.24136271371543508,
+  "extr_total_madrid": 0.1615286994483981,
+  "rango_fuera_madrid": 3,
+  "fuera_cataluna": 0.31371142145306374,
+  "nat_cataluna": 0.3058455602797348,
+  "fuera_total_cataluna": 0.24246599343563097,
+  "extr_total_cataluna": 0.18247665870311788,
+  "rango_fuera_cataluna": 2,
+  "fuera_media": 0.21692033243589146,
+  "nat_media": 0.3357694418331864,
+  "panel_fuera": {
+   "F": [
+    -0.11338016474331888,
+    -0.2218421299891286,
+    -0.004918199497509143,
+    0.0404779193630121
+   ],
+   "n": 180
+  },
+  "panel_fuera_edad": {
+   "F": [
+    -0.0685755249702092,
+    -0.18425952200778134,
+    0.04710847206736295,
+    0.24530304736592834
+   ],
+   "E": [
+    0.11178097624611172,
+    -0.06239202096579835,
+    0.28595397345802176,
+    0.20843939868898265
+   ],
+   "n": 180
+  },
+  "corr_cambios": {
+   "r": -0.3,
+   "p": 0.283,
+   "rho": -0.45,
+   "n": 15
+  },
+  "fuera_media_ini": 0.16097903497322896,
+  "corte": [
+   {
+    "codigo": "01",
+    "nombre": "Andalucía",
+    "tasa": 0.104,
+    "pct_nacidos_fuera": 0.1521,
+    "pct_fuera_con_nac_espanola": 0.2644,
+    "pct_menos_35": 0.2659
+   },
+   {
+    "codigo": "02",
+    "nombre": "Aragón",
+    "tasa": 0.105,
+    "pct_nacidos_fuera": 0.243,
+    "pct_fuera_con_nac_espanola": 0.2809,
+    "pct_menos_35": 0.2584
+   },
+   {
+    "codigo": "03",
+    "nombre": "Asturias",
+    "tasa": 0.1503,
+    "pct_nacidos_fuera": 0.144,
+    "pct_fuera_con_nac_espanola": 0.4495,
+    "pct_menos_35": 0.2153
+   },
+   {
+    "codigo": "04",
+    "nombre": "Baleares",
+    "tasa": 0.0955,
+    "pct_nacidos_fuera": 0.3371,
+    "pct_fuera_con_nac_espanola": 0.2957,
+    "pct_menos_35": 0.3021
+   },
+   {
+    "codigo": "05",
+    "nombre": "Canarias",
+    "tasa": 0.1222,
+    "pct_nacidos_fuera": 0.2589,
+    "pct_fuera_con_nac_espanola": 0.3845,
+    "pct_menos_35": 0.2733
+   },
+   {
+    "codigo": "06",
+    "nombre": "Cantabria",
+    "tasa": 0.1536,
+    "pct_nacidos_fuera": 0.1594,
+    "pct_fuera_con_nac_espanola": 0.3951,
+    "pct_menos_35": 0.2295
+   },
+   {
+    "codigo": "07",
+    "nombre": "Castilla y León",
+    "tasa": 0.14,
+    "pct_nacidos_fuera": 0.1522,
+    "pct_fuera_con_nac_espanola": 0.3403,
+    "pct_menos_35": 0.2298
+   },
+   {
+    "codigo": "08",
+    "nombre": "Castilla-La Mancha",
+    "tasa": 0.116,
+    "pct_nacidos_fuera": 0.1868,
+    "pct_fuera_con_nac_espanola": 0.278,
+    "pct_menos_35": 0.2606
+   },
+   {
+    "codigo": "09",
+    "nombre": "Cataluña",
+    "tasa": 0.0766,
+    "pct_nacidos_fuera": 0.3137,
+    "pct_fuera_con_nac_espanola": 0.3058,
+    "pct_menos_35": 0.2999
+   },
+   {
+    "codigo": "10",
+    "nombre": "C. Valenciana",
+    "tasa": 0.0983,
+    "pct_nacidos_fuera": 0.275,
+    "pct_fuera_con_nac_espanola": 0.2467,
+    "pct_menos_35": 0.2731
+   },
+   {
+    "codigo": "11",
+    "nombre": "Extremadura",
+    "tasa": 0.0982,
+    "pct_nacidos_fuera": 0.0741,
+    "pct_fuera_con_nac_espanola": 0.3266,
+    "pct_menos_35": 0.2484
+   },
+   {
+    "codigo": "12",
+    "nombre": "Galicia",
+    "tasa": 0.113,
+    "pct_nacidos_fuera": 0.1561,
+    "pct_fuera_con_nac_espanola": 0.5073,
+    "pct_menos_35": 0.227
+   },
+   {
+    "codigo": "13",
+    "nombre": "Madrid",
+    "tasa": 0.0894,
+    "pct_nacidos_fuera": 0.3078,
+    "pct_fuera_con_nac_espanola": 0.383,
+    "pct_menos_35": 0.2846
+   },
+   {
+    "codigo": "14",
+    "nombre": "Murcia",
+    "tasa": 0.0936,
+    "pct_nacidos_fuera": 0.2483,
+    "pct_fuera_con_nac_espanola": 0.2824,
+    "pct_menos_35": 0.2828
+   },
+   {
+    "codigo": "17",
+    "nombre": "La Rioja",
+    "tasa": 0.1576,
+    "pct_nacidos_fuera": 0.2454,
+    "pct_fuera_con_nac_espanola": 0.2962,
+    "pct_menos_35": 0.2527
+   }
+  ]
+ },
+ "municipios": {
+  "n": 3783,
+  "año_censo": 2024,
+  "sin_controles": {
+   "d_madrid": [
+    -2.2564503778079574,
+    -3.5662458540373736,
+    -0.9466549015785413,
+    0.0007340682393748749
+   ],
+   "d_cataluna": [
+    -3.5145727042461345,
+    -4.21841295288525,
+    -2.8107324556070195,
+    1.281259028067171e-22
+   ],
+   "r2": 0.156
+  },
+  "renta_sector": {
+   "d_madrid": [
+    -4.091411207309594,
+    -5.5342062092093025,
+    -2.648616205409886,
+    2.7292239711062898e-08
+   ],
+   "d_cataluna": [
+    -5.181691965993162,
+    -6.091758457918748,
+    -4.271625474067576,
+    6.431859033705645e-29
+   ],
+   "log_ingreso": [
+    0.6896011819341603,
+    0.15417896095278616,
+    1.2250234029155345,
+    0.01159122158332033
+   ],
+   "pct_industria": [
+    0.4000870929045872,
+    0.10072942473026542,
+    0.699444761078909,
+    0.008806836273550276
+   ],
+   "pct_agricultura": [
+    -2.0665993273532473,
+    -2.4780269529624404,
+    -1.6551717017440544,
+    7.211714155117916e-23
+   ],
+   "r2": 0.384
+  },
+  "mas_nacidos_fuera": {
+   "d_madrid": [
+    -3.122477012028,
+    -4.220717456382294,
+    -2.0242365676737055,
+    2.511126296197689e-08
+   ],
+   "d_cataluna": [
+    -4.0220917179158855,
+    -4.770952418378123,
+    -3.2732310174536488,
+    6.496259056248665e-26
+   ],
+   "log_ingreso": [
+    0.6513031017841715,
+    0.12383465276680339,
+    1.1787715508015397,
+    0.01551589735655547
+   ],
+   "pct_industria": [
+    0.07665520229894518,
+    -0.18651335413446735,
+    0.3398237587323577,
+    0.5680712771551621
+   ],
+   "pct_agricultura": [
+    -2.191986445579527,
+    -2.635745600889038,
+    -1.7482272902700162,
+    3.616914754014356e-22
+   ],
+   "pct_ocup_fuera": [
+    -0.9201471279773026,
+    -1.1326566757400278,
+    -0.7076375802145775,
+    2.1301440119251066e-17
+   ],
+   "r2": 0.446
+  },
+  "mas_edad": {
+   "d_madrid": [
+    -3.2324523491028696,
+    -4.211107942944951,
+    -2.2537967552607885,
+    9.565273765128873e-11
+   ],
+   "d_cataluna": [
+    -3.8605773986210132,
+    -4.598578627161148,
+    -3.122576170080879,
+    1.1494204373737977e-24
+   ],
+   "log_ingreso": [
+    0.46062302954433254,
+    -0.04152569918907867,
+    0.9627717582777437,
+    0.07219558679289566
+   ],
+   "pct_industria": [
+    0.1719743636472046,
+    -0.08316949310741772,
+    0.4271182204018269,
+    0.1864771570681908
+   ],
+   "pct_agricultura": [
+    -1.902600706664747,
+    -2.3048873575399447,
+    -1.5003140557895491,
+    1.868778641593418e-20
+   ],
+   "pct_ocup_jovenes": [
+    -1.11175690503357,
+    -1.3584377148514415,
+    -0.8650760952156986,
+    1.0163972228816563e-18
+   ],
+   "r2": 0.432
+  },
+  "mas_fuera_y_edad": {
+   "d_madrid": [
+    -2.7796368427664344,
+    -3.6953234139581475,
+    -1.8639502715747214,
+    2.6876400582082816e-09
+   ],
+   "d_cataluna": [
+    -3.420877034037348,
+    -4.154243119501702,
+    -2.687510948572994,
+    6.102778239893352e-20
+   ],
+   "log_ingreso": [
+    0.5107343996192264,
+    -0.0063810518833987695,
+    1.0278498511218515,
+    0.052894822000495265
+   ],
+   "pct_industria": [
+    0.00038570668678128417,
+    -0.2525209676667146,
+    0.2532923810402772,
+    0.9976150219683563
+   ],
+   "pct_agricultura": [
+    -2.0571494337017238,
+    -2.4871977855311074,
+    -1.6271010818723404,
+    6.881759318774742e-21
+   ],
+   "pct_ocup_fuera": [
+    -0.7144678953855745,
+    -0.9242562252030562,
+    -0.5046795655680929,
+    2.472784432147472e-11
+   ],
+   "pct_ocup_jovenes": [
+    -0.724067604107302,
+    -0.9621312884719914,
+    -0.4860039197426126,
+    2.503846053398462e-09
+   ],
+   "r2": 0.463
+  },
+  "fuera_mun_madrid": 0.2681958178900004,
+  "fuera_mun_cataluna": 0.2570336768390426,
+  "fuera_mun_resto": 0.15705258438006467,
+  "corr_fuera_jovenes": {
+   "r": 0.08,
+   "p": 0.0,
+   "rho": 0.02,
+   "n": 3783
+  }
+ },
+ "personas": {
+  "n": 3882,
+  "años": [
+   2014,
+   2023
+  ],
+  "nacidos_espana": {
+   "tasa": 0.2005009719890842,
+   "inf": 0.1868266094994423,
+   "sup": 0.21491168312298115,
+   "n": 3317
+  },
+  "nacidos_fuera": {
+   "tasa": 0.08674555814025334,
+   "inf": 0.06574506918362526,
+   "sup": 0.113638154019527,
+   "n": 565
+  },
+  "pct_fuera_muestra": 0.14954013627396434,
+  "or_bruto": [
+   0.4345718952329027,
+   0.3191611896908123,
+   0.5917158421087106,
+   1.2105848640145295e-07
+  ],
+  "or_ajustado": [
+   0.6824635941629227,
+   0.49566074641256636,
+   0.9396680304598883,
+   0.019215440140440968
+  ],
+  "n_modelo": 3700,
+  "ccaa": [
+   {
+    "codigo": "01",
+    "nombre": "Andalucía",
+    "todos": 0.1863,
+    "n": 616,
+    "nacidos_espana": 0.20087,
+    "nacidos_espana_inf": 0.16906,
+    "nacidos_espana_sup": 0.23696,
+    "n_espana": 553,
+    "pct_fuera": 0.10074
+   },
+   {
+    "codigo": "02",
+    "nombre": "Aragón",
+    "todos": 0.10023,
+    "n": 131,
+    "nacidos_espana": 0.11578,
+    "nacidos_espana_inf": 0.06826,
+    "nacidos_espana_sup": 0.18965,
+    "n_espana": 113,
+    "pct_fuera": 0.13435
+   },
+   {
+    "codigo": "03",
+    "nombre": "Asturias",
+    "todos": 0.21266,
+    "n": 75,
+    "nacidos_espana": 0.21519,
+    "nacidos_espana_inf": 0.13336,
+    "nacidos_espana_sup": 0.32822,
+    "n_espana": 68,
+    "pct_fuera": 0.0972
+   },
+   {
+    "codigo": "04",
+    "nombre": "Baleares",
+    "todos": 0.12517,
+    "n": 80,
+    "nacidos_espana": 0.13349,
+    "nacidos_espana_inf": 0.06726,
+    "nacidos_espana_sup": 0.24761,
+    "n_espana": 64,
+    "pct_fuera": 0.20723
+   },
+   {
+    "codigo": "05",
+    "nombre": "Canarias",
+    "todos": 0.235,
+    "n": 135,
+    "nacidos_espana": 0.25505,
+    "nacidos_espana_inf": 0.18146,
+    "nacidos_espana_sup": 0.34588,
+    "n_espana": 113,
+    "pct_fuera": 0.16249
+   },
+   {
+    "codigo": "06",
+    "nombre": "Cantabria",
+    "todos": 0.31518,
+    "n": 54,
+    "nacidos_espana": 0.3342,
+    "nacidos_espana_inf": 0.21749,
+    "nacidos_espana_sup": 0.47549,
+    "n_espana": 51,
+    "pct_fuera": 0.05692
+   },
+   {
+    "codigo": "07",
+    "nombre": "Castilla y León",
+    "todos": 0.27004,
+    "n": 218,
+    "nacidos_espana": 0.28893,
+    "nacidos_espana_inf": 0.22926,
+    "nacidos_espana_sup": 0.35694,
+    "n_espana": 199,
+    "pct_fuera": 0.08534
+   },
+   {
+    "codigo": "08",
+    "nombre": "Castilla-La Mancha",
+    "todos": 0.14604,
+    "n": 162,
+    "nacidos_espana": 0.16342,
+    "nacidos_espana_inf": 0.11108,
+    "nacidos_espana_sup": 0.23391,
+    "n_espana": 144,
+    "pct_fuera": 0.10633
+   },
+   {
+    "codigo": "09",
+    "nombre": "Cataluña",
+    "todos": 0.16826,
+    "n": 603,
+    "nacidos_espana": 0.18742,
+    "nacidos_espana_inf": 0.1547,
+    "nacidos_espana_sup": 0.22522,
+    "n_espana": 491,
+    "pct_fuera": 0.18731
+   },
+   {
+    "codigo": "10",
+    "nombre": "C. Valenciana",
+    "todos": 0.19006,
+    "n": 384,
+    "nacidos_espana": 0.21147,
+    "nacidos_espana_inf": 0.16972,
+    "nacidos_espana_sup": 0.26027,
+    "n_espana": 323,
+    "pct_fuera": 0.16315
+   },
+   {
+    "codigo": "11",
+    "nombre": "Extremadura",
+    "todos": 0.14555,
+    "n": 79,
+    "nacidos_espana": 0.15028,
+    "nacidos_espana_inf": 0.08513,
+    "nacidos_espana_sup": 0.25159,
+    "n_espana": 76,
+    "pct_fuera": 0.03149
+   },
+   {
+    "codigo": "12",
+    "nombre": "Galicia",
+    "todos": 0.2081,
+    "n": 275,
+    "nacidos_espana": 0.21624,
+    "nacidos_espana_inf": 0.16737,
+    "nacidos_espana_sup": 0.27468,
+    "n_espana": 233,
+    "pct_fuera": 0.15957
+   },
+   {
+    "codigo": "13",
+    "nombre": "Madrid",
+    "todos": 0.15505,
+    "n": 622,
+    "nacidos_espana": 0.17144,
+    "nacidos_espana_inf": 0.14034,
+    "nacidos_espana_sup": 0.20777,
+    "n_espana": 499,
+    "pct_fuera": 0.20076
+   },
+   {
+    "codigo": "14",
+    "nombre": "Murcia",
+    "todos": 0.11308,
+    "n": 124,
+    "nacidos_espana": 0.11845,
+    "nacidos_espana_inf": 0.06968,
+    "nacidos_espana_sup": 0.19424,
+    "n_espana": 110,
+    "pct_fuera": 0.10943
+   },
+   {
+    "codigo": "17",
+    "nombre": "La Rioja",
+    "todos": 0.35097,
+    "n": 29,
+    "nacidos_espana": 0.39868,
+    "nacidos_espana_inf": 0.2248,
+    "nacidos_espana_sup": 0.60252,
+    "n_espana": 25,
+    "pct_fuera": 0.11967
+   }
+  ],
+  "nacional_nacidos_espana_regiones": 0.19679075723300382
+ }
+}

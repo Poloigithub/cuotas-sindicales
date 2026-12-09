@@ -42,6 +42,7 @@ PROCESADO = [
     ["src/perfil.py"],
     ["src/epa_cruce.py"],
     ["src/ess_contraste.py"],  # necesita el proyecto hermano ~/Documents/sindicacion; si no está, no hace nada
+    ["src/inmigracion.py"],  # la parte ESS necesita el proyecto hermano; si no está, la omite
     ["src/cifras.py"],
     ["src/web.py"],
     ["src/miniatura.py"],

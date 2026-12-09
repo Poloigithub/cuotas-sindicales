@@ -117,7 +117,7 @@ def test_datos_web_tienen_todos_los_bloques():
     """Los gráficos de la web leen estos bloques de datos.json; si falta uno, el gráfico sale vacío sin error."""
     d = json.loads((ROOT / "web" / "datos.json").read_text())
     for k in ["evolucion", "tramos", "sexo", "nacionalidad", "ccaa", "provincias", "serie_ccaa", "marco",
-              "profundizar", "concentracion", "perfil", "evolucion_ccaa", "epa_cruce"]:
+              "profundizar", "concentracion", "perfil", "evolucion_ccaa", "epa_cruce", "inmigracion"]:
         assert k in d, k
 
 
@@ -138,3 +138,11 @@ def test_ess_contraste_solo_agregados():
     assert len(r["ccaa"]) == 15 and sum(c["n"] for c in r["ccaa"]) == r["n"]
     assert all(0 < c["ess"] < 1 for c in r["ccaa"])
     assert not list((ROOT / "data").rglob("ess*.parquet")) and not list((ROOT / "data").rglob("*.sav"))
+
+
+def test_inmigracion_no_copia_microdatos():
+    """La parte ESS solo guarda agregados; los municipios del modelo son los del censo con dato de cuota."""
+    r = json.loads((ROOT / "outputs" / "tablas" / "inmigracion_resumen.json").read_text())
+    assert r["municipios"]["n"] > 3000
+    assert 0 < r["comunidades"]["fuera_madrid"] < 1
+    assert not list((ROOT / "data").rglob("ESS*.sav"))

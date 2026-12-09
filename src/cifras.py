@@ -322,6 +322,47 @@ def calcular() -> dict[str, str]:
         c["ess_or_16_24"] = num(m["grupo_edad:16-24"]["or"], 2)
         c["ess_or_mujer"] = num(m["sexo:Mujer"]["or"], 2)
         c["ess_modelo_n"] = ent(es["modelo_n"])
+
+    # inmigración por lugar de nacimiento (src/inmigracion.py)
+    fi = T / "inmigracion_resumen.json"
+    if fi.exists():
+        im = json.loads(fi.read_text())
+        cm, mu, pe = im["comunidades"], im["municipios"], im.get("personas")
+        for k in ("madrid", "cataluna"):
+            c[f"inm_fuera_{k}"] = pct(cm[f"fuera_{k}"])
+            c[f"inm_rango_{k}"] = str(cm[f"rango_fuera_{k}"])
+            c[f"inm_nat_{k}"] = pct(cm[f"nat_{k}"], 0)
+            c[f"inm_esp_fuera_{k}"] = num(cm["solo_fuera"][f"esperada_{k}"], 1) + " %"
+            c[f"inm_parte_fuera_{k}"] = num(cm["solo_fuera"][f"parte_{k}"] * 100, 0) + " %"
+            c[f"inm_parte_ambos_{k}"] = num(cm["fuera_y_edad"][f"parte_{k}"] * 100, 0) + " %"
+            c[f"inm_mun_fuera_{k}"] = pct(mu[f"fuera_mun_{k}"], 0)
+            d0, d1 = mu["renta_sector"][f"d_{k}"][0], mu["mas_fuera_y_edad"][f"d_{k}"][0]
+            c[f"inm_mun_gap0_{k}"], c[f"inm_mun_gap1_{k}"] = num(d0, 1), num(d1, 1)
+            c[f"inm_mun_gapf_{k}"] = num(mu["mas_nacidos_fuera"][f"d_{k}"][0], 1)
+            c[f"inm_mun_red_{k}"] = num((1 - d1 / d0) * 100, 0) + " %"
+        c["inm_fuera_media"] = pct(cm["fuera_media"])
+        c["inm_nat_media"] = pct(cm["nat_media"], 0)
+        c["inm_r_fuera"] = num(cm["corr_nacidos_fuera"]["r"], 2)
+        c["inm_r_fuera_35"] = num(cm["corr_fuera_35"]["r"], 2)
+        c["inm_r2_fuera"] = num(cm["solo_fuera"]["r2"] * 100, 0) + " %"
+        c["inm_panel_f"] = num(cm["panel_fuera"]["F"][0], 2)
+        c["inm_panel_f_inf"], c["inm_panel_f_sup"] = num(cm["panel_fuera"]["F"][1], 2), num(cm["panel_fuera"]["F"][2], 2)
+        c["inm_panel_fe"] = num(cm["panel_fuera_edad"]["F"][0], 2)
+        c["inm_mun_n"] = ent(mu["n"])
+        c["inm_mun_fuera_resto"] = pct(mu["fuera_mun_resto"], 0)
+        c["inm_mun_coef_fuera"] = num(-mu["mas_fuera_y_edad"]["pct_ocup_fuera"][0], 1)
+        c["inm_mun_coef_jov"] = num(-mu["mas_fuera_y_edad"]["pct_ocup_jovenes"][0], 1)
+        c["inm_mun_r_fj"] = num(mu["corr_fuera_jovenes"]["r"], 2)
+        if pe:
+            c["inm_ess_esp"], c["inm_ess_fuera"] = pct(pe["nacidos_espana"]["tasa"]), pct(pe["nacidos_fuera"]["tasa"])
+            c["inm_ess_or"], c["inm_ess_or_aj"] = num(pe["or_bruto"][0], 2), num(pe["or_ajustado"][0], 2)
+            c["inm_ess_or_aj_inf"], c["inm_ess_or_aj_sup"] = num(pe["or_ajustado"][1], 2), num(pe["or_ajustado"][2], 2)
+            cc = {r["codigo"]: r for r in pe["ccaa"]}
+            c["inm_ess_esp_regiones"] = pct(pe["nacional_nacidos_espana_regiones"])
+            for k, cod in {"madrid": "13", "cataluna": "09"}.items():
+                c[f"inm_ess_{k}_todos"] = pct(cc[cod]["todos"])
+                c[f"inm_ess_{k}_esp"] = pct(cc[cod]["nacidos_espana"])
+                c[f"inm_ess_{k}_esp_inf"], c[f"inm_ess_{k}_esp_sup"] = pct(cc[cod]["nacidos_espana_inf"], 0), pct(cc[cod]["nacidos_espana_sup"], 0)
     return c
 
 
