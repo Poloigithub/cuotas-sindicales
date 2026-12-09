@@ -7,7 +7,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796806472">
+<link rel="stylesheet" href="estilos.css?v=1796807368">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -389,7 +389,14 @@
 <p>Poco. Las comunidades donde más ha crecido el ingreso medio real del trabajo no son las que más suben de tasa (correlación de <span data-c="ev_r_ingreso">0,22</span> entre los dos cambios). Mirando la evolución año a año dentro de cada comunidad y quitando lo común a todas, un 10 % más de ingreso real va con <span data-c="ev_panel_ingreso">0,7</span> puntos más de tasa, pero el margen de error incluye el cero (de <span data-c="ev_panel_ingreso_inf">−0,1</span> a <span data-c="ev_panel_ingreso_sup">1,5</span>). Tampoco se asocian los cambios del peso de la población extranjera (<span data-c="ev_r_extr">−0,04</span>) ni del empleo público (<span data-c="ev_r_publico">0,16</span>).</p>
 <div class="grafico" id="g-ev-ingreso"></div>
 <p class="nota">Cada punto, una comunidad. Modelo: tasa anual de cada comunidad (180 observaciones) con efectos fijos de comunidad y de año, logaritmo del ingreso medio real, % de declaraciones extranjeras y % de asalariados públicos (EPA); errores agrupados por comunidad (solo 15 grupos: intervalos orientativos). Asociaciones, no causas.</p>
-<div id="ev-sexo"></div>
+<h3>La bajada es de los hombres; la subida, de las mujeres</h3>
+<p>Separando por sexo (declaraciones individuales), el patrón es muy claro: <b>la tasa de los hombres baja en las <span data-c="ev_sx_varon_baja">15</span> comunidades</b> y la de las mujeres <b>sube en <span data-c="ev_sx_mujer_sube">13</span></b> (solo baja, poco, en Aragón y Madrid). En 2013 las mujeres superaban a los hombres en <span data-c="ev_sx_mujer_ini">1</span> comunidad (Extremadura); en <span data-c="ev_hasta">2024</span>, en <span data-c="ev_sx_mujer_fin">10</span>. Los hombres siguen por delante en Asturias, Cantabria, Galicia, Cataluña y Madrid.</p>
+<p>Dónde baja más la tasa total depende sobre todo de cuánto baja la de los hombres (correlación entre los dos cambios: <span data-c="ev_sx_corr_v">0,91</span>). En Asturias, la tasa de los hombres pasa del <span data-c="ev_sx_ast_v13">19,3 %</span> al <span data-c="ev_sx_ast_v24">16,3 %</span> (<span data-c="ev_sx_ast_v">−3,1</span> puntos), y en Aragón cae <span data-c="ev_sx_ara_v">−2,6</span>: es el retroceso de la afiliación masculina en la industria y la minería. Donde más sube, la subida es femenina: en Castilla y León, las mujeres pasan del <span data-c="ev_sx_cyl_m13">12,6 %</span> al <span data-c="ev_sx_cyl_m24">15,4 %</span> (<span data-c="ev_sx_cyl_m">2,8</span> puntos), y en La Rioja suben <span data-c="ev_sx_rio_m">2,2</span>. La explicación más probable es el peso creciente de las mujeres en los servicios públicos (sanidad, enseñanza, cuidados), con más afiliación, pero estos datos no tienen el sector y no permiten comprobarlo.</p>
+<p class="titulo-graf">Cambio de la tasa de mujeres y de hombres por comunidad, <span data-c="ev_desde">2013</span>–<span data-c="ev_hasta">2024</span> (puntos)</p>
+<div class="grafico" id="g-ev-sexo"></div>
+<p class="titulo-graf">Tasa de mujeres y de hombres por comunidad, <span data-c="ev_hasta">2024</span></p>
+<div class="grafico" id="g-ev-sexo-nivel"></div>
+<p class="nota">Solo declaraciones individuales; las conjuntas no se pueden asignar a un sexo. AEAT, tablas por comunidad y sexo (variantes del menú «Sexo» de cada tabla; antes solo se había descargado el total).</p>
 </section>
 
 <section id="metodo">
@@ -419,9 +426,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796806472"></script>
-<script src="geo_provincias.js?v=1796806472"></script>
-<script src="graficos.js?v=1796806472"></script>
-<script src="app.js?v=1796806472"></script>
+<script src="datos.js?v=1796807368"></script>
+<script src="geo_provincias.js?v=1796807368"></script>
+<script src="graficos.js?v=1796807368"></script>
+<script src="app.js?v=1796807368"></script>
 </body>
 </html>

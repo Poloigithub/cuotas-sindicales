@@ -101,3 +101,13 @@ def test_evolucion_ccaa_descomposicion():
 def test_perfil_tramos_suman_uno():
     t = pd.read_csv(T / "perfil_tramos.csv")
     assert (t.groupby("año").pct_cuota.sum() - 1).abs().max() < 1e-6
+
+
+def test_sexo_ccaa_cuadra_con_nacional():
+    """Mujeres con cuota: la suma de las 15 comunidades queda justo por debajo del nacional (faltan Ceuta y Melilla)."""
+    d = pd.read_parquet(P / "irpf_largo.parquet")
+    q = d[(d.variable == "cuota_sindical") & (d.categoria == "Mujer")]
+    for y in (2013, 2024):
+        nac = q[(q.nivel_territorial == "nacional") & (q.desagregacion == "sexo") & (q.año == y)].numero.iloc[0]
+        cc = q[(q.nivel_territorial == "ccaa") & (q.tabla == "genero") & (q.año == y)].groupby("codigo").numero.first()
+        assert len(cc) == 15 and 0.98 < cc.sum() / nac <= 1.0

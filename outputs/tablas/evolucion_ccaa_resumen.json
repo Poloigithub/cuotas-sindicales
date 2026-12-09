@@ -625,5 +625,1473 @@
     "p": 0.8944690224220885
    }
   }
+ },
+ "sexo": {
+  "serie": [
+   {
+    "codigo": "01",
+    "año": 2013,
+    "Mujer": 0.11116,
+    "Varón": 0.11907,
+    "brecha_pp": -0.79117,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2014,
+    "Mujer": 0.10775,
+    "Varón": 0.11336,
+    "brecha_pp": -0.56192,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2015,
+    "Mujer": 0.10467,
+    "Varón": 0.10914,
+    "brecha_pp": -0.44792,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2016,
+    "Mujer": 0.10445,
+    "Varón": 0.10755,
+    "brecha_pp": -0.30957,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2017,
+    "Mujer": 0.10841,
+    "Varón": 0.10793,
+    "brecha_pp": 0.04815,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2018,
+    "Mujer": 0.10922,
+    "Varón": 0.10511,
+    "brecha_pp": 0.41176,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2019,
+    "Mujer": 0.10687,
+    "Varón": 0.10168,
+    "brecha_pp": 0.51993,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2020,
+    "Mujer": 0.10701,
+    "Varón": 0.09684,
+    "brecha_pp": 1.01756,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2021,
+    "Mujer": 0.11255,
+    "Varón": 0.10028,
+    "brecha_pp": 1.2277,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2022,
+    "Mujer": 0.1167,
+    "Varón": 0.10164,
+    "brecha_pp": 1.50678,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2023,
+    "Mujer": 0.11605,
+    "Varón": 0.10107,
+    "brecha_pp": 1.49807,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "01",
+    "año": 2024,
+    "Mujer": 0.11398,
+    "Varón": 0.10002,
+    "brecha_pp": 1.396,
+    "nombre": "Andalucía"
+   },
+   {
+    "codigo": "02",
+    "año": 2013,
+    "Mujer": 0.1164,
+    "Varón": 0.13118,
+    "brecha_pp": -1.47883,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2014,
+    "Mujer": 0.11224,
+    "Varón": 0.12643,
+    "brecha_pp": -1.41937,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2015,
+    "Mujer": 0.1094,
+    "Varón": 0.12182,
+    "brecha_pp": -1.24152,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2016,
+    "Mujer": 0.10823,
+    "Varón": 0.11865,
+    "brecha_pp": -1.04246,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2017,
+    "Mujer": 0.11187,
+    "Varón": 0.1191,
+    "brecha_pp": -0.72258,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2018,
+    "Mujer": 0.1113,
+    "Varón": 0.11625,
+    "brecha_pp": -0.49481,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2019,
+    "Mujer": 0.11045,
+    "Varón": 0.11325,
+    "brecha_pp": -0.27991,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2020,
+    "Mujer": 0.10945,
+    "Varón": 0.1089,
+    "brecha_pp": 0.05472,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2021,
+    "Mujer": 0.11315,
+    "Varón": 0.11082,
+    "brecha_pp": 0.23281,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2022,
+    "Mujer": 0.11522,
+    "Varón": 0.10966,
+    "brecha_pp": 0.55559,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2023,
+    "Mujer": 0.1127,
+    "Varón": 0.10534,
+    "brecha_pp": 0.73615,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "02",
+    "año": 2024,
+    "Mujer": 0.11262,
+    "Varón": 0.10509,
+    "brecha_pp": 0.75253,
+    "nombre": "Aragón"
+   },
+   {
+    "codigo": "03",
+    "año": 2013,
+    "Mujer": 0.13584,
+    "Varón": 0.19349,
+    "brecha_pp": -5.76436,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2014,
+    "Mujer": 0.13536,
+    "Varón": 0.19121,
+    "brecha_pp": -5.58506,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2015,
+    "Mujer": 0.13274,
+    "Varón": 0.18407,
+    "brecha_pp": -5.13289,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2016,
+    "Mujer": 0.1332,
+    "Varón": 0.18314,
+    "brecha_pp": -4.99406,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2017,
+    "Mujer": 0.13623,
+    "Varón": 0.18267,
+    "brecha_pp": -4.64356,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2018,
+    "Mujer": 0.13617,
+    "Varón": 0.17877,
+    "brecha_pp": -4.26063,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2019,
+    "Mujer": 0.13643,
+    "Varón": 0.17375,
+    "brecha_pp": -3.73176,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2020,
+    "Mujer": 0.13463,
+    "Varón": 0.16355,
+    "brecha_pp": -2.89241,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2021,
+    "Mujer": 0.13821,
+    "Varón": 0.16738,
+    "brecha_pp": -2.91737,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2022,
+    "Mujer": 0.14172,
+    "Varón": 0.16749,
+    "brecha_pp": -2.57705,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2023,
+    "Mujer": 0.14314,
+    "Varón": 0.16469,
+    "brecha_pp": -2.15423,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "03",
+    "año": 2024,
+    "Mujer": 0.14389,
+    "Varón": 0.1628,
+    "brecha_pp": -1.8912,
+    "nombre": "Asturias"
+   },
+   {
+    "codigo": "04",
+    "año": 2013,
+    "Mujer": 0.09515,
+    "Varón": 0.10179,
+    "brecha_pp": -0.66455,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2014,
+    "Mujer": 0.09379,
+    "Varón": 0.09797,
+    "brecha_pp": -0.41757,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2015,
+    "Mujer": 0.09105,
+    "Varón": 0.0932,
+    "brecha_pp": -0.21429,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2016,
+    "Mujer": 0.09179,
+    "Varón": 0.09154,
+    "brecha_pp": 0.02472,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2017,
+    "Mujer": 0.09643,
+    "Varón": 0.09262,
+    "brecha_pp": 0.38071,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2018,
+    "Mujer": 0.09842,
+    "Varón": 0.09199,
+    "brecha_pp": 0.64301,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2019,
+    "Mujer": 0.0991,
+    "Varón": 0.0897,
+    "brecha_pp": 0.94044,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2020,
+    "Mujer": 0.09885,
+    "Varón": 0.08367,
+    "brecha_pp": 1.51746,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2021,
+    "Mujer": 0.10318,
+    "Varón": 0.08686,
+    "brecha_pp": 1.63194,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2022,
+    "Mujer": 0.10747,
+    "Varón": 0.09008,
+    "brecha_pp": 1.73957,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2023,
+    "Mujer": 0.1095,
+    "Varón": 0.08872,
+    "brecha_pp": 2.07864,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "04",
+    "año": 2024,
+    "Mujer": 0.10973,
+    "Varón": 0.08607,
+    "brecha_pp": 2.36569,
+    "nombre": "Baleares"
+   },
+   {
+    "codigo": "05",
+    "año": 2013,
+    "Mujer": 0.12718,
+    "Varón": 0.13058,
+    "brecha_pp": -0.34051,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2014,
+    "Mujer": 0.12494,
+    "Varón": 0.12646,
+    "brecha_pp": -0.15168,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2015,
+    "Mujer": 0.12124,
+    "Varón": 0.11926,
+    "brecha_pp": 0.19759,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2016,
+    "Mujer": 0.12031,
+    "Varón": 0.11942,
+    "brecha_pp": 0.08907,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2017,
+    "Mujer": 0.1228,
+    "Varón": 0.11928,
+    "brecha_pp": 0.35195,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2018,
+    "Mujer": 0.1221,
+    "Varón": 0.11476,
+    "brecha_pp": 0.73394,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2019,
+    "Mujer": 0.11939,
+    "Varón": 0.10926,
+    "brecha_pp": 1.01263,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2020,
+    "Mujer": 0.11788,
+    "Varón": 0.10313,
+    "brecha_pp": 1.47551,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2021,
+    "Mujer": 0.12376,
+    "Varón": 0.10794,
+    "brecha_pp": 1.5812,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2022,
+    "Mujer": 0.12781,
+    "Varón": 0.10768,
+    "brecha_pp": 2.01335,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2023,
+    "Mujer": 0.13265,
+    "Varón": 0.11073,
+    "brecha_pp": 2.19206,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "05",
+    "año": 2024,
+    "Mujer": 0.13676,
+    "Varón": 0.11366,
+    "brecha_pp": 2.30991,
+    "nombre": "Canarias"
+   },
+   {
+    "codigo": "06",
+    "año": 2013,
+    "Mujer": 0.14015,
+    "Varón": 0.17647,
+    "brecha_pp": -3.63146,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2014,
+    "Mujer": 0.13849,
+    "Varón": 0.16881,
+    "brecha_pp": -3.03202,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2015,
+    "Mujer": 0.13516,
+    "Varón": 0.16249,
+    "brecha_pp": -2.73302,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2016,
+    "Mujer": 0.13608,
+    "Varón": 0.16433,
+    "brecha_pp": -2.8244,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2017,
+    "Mujer": 0.1429,
+    "Varón": 0.16952,
+    "brecha_pp": -2.66207,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2018,
+    "Mujer": 0.1442,
+    "Varón": 0.16627,
+    "brecha_pp": -2.20707,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2019,
+    "Mujer": 0.14257,
+    "Varón": 0.16284,
+    "brecha_pp": -2.02711,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2020,
+    "Mujer": 0.1413,
+    "Varón": 0.15838,
+    "brecha_pp": -1.70762,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2021,
+    "Mujer": 0.14632,
+    "Varón": 0.16347,
+    "brecha_pp": -1.71471,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2022,
+    "Mujer": 0.15018,
+    "Varón": 0.16407,
+    "brecha_pp": -1.3891,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2023,
+    "Mujer": 0.15274,
+    "Varón": 0.16667,
+    "brecha_pp": -1.39351,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "06",
+    "año": 2024,
+    "Mujer": 0.15098,
+    "Varón": 0.16226,
+    "brecha_pp": -1.12782,
+    "nombre": "Cantabria"
+   },
+   {
+    "codigo": "07",
+    "año": 2013,
+    "Mujer": 0.12574,
+    "Varón": 0.14307,
+    "brecha_pp": -1.73318,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2014,
+    "Mujer": 0.12498,
+    "Varón": 0.14205,
+    "brecha_pp": -1.7068,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2015,
+    "Mujer": 0.12486,
+    "Varón": 0.1399,
+    "brecha_pp": -1.50456,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2016,
+    "Mujer": 0.12751,
+    "Varón": 0.14147,
+    "brecha_pp": -1.39697,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2017,
+    "Mujer": 0.13445,
+    "Varón": 0.14339,
+    "brecha_pp": -0.89377,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2018,
+    "Mujer": 0.13759,
+    "Varón": 0.14197,
+    "brecha_pp": -0.43809,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2019,
+    "Mujer": 0.13861,
+    "Varón": 0.13942,
+    "brecha_pp": -0.08142,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2020,
+    "Mujer": 0.14062,
+    "Varón": 0.13538,
+    "brecha_pp": 0.52432,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2021,
+    "Mujer": 0.14886,
+    "Varón": 0.14054,
+    "brecha_pp": 0.83216,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2022,
+    "Mujer": 0.1539,
+    "Varón": 0.14215,
+    "brecha_pp": 1.17512,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2023,
+    "Mujer": 0.15344,
+    "Varón": 0.13941,
+    "brecha_pp": 1.40325,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "07",
+    "año": 2024,
+    "Mujer": 0.15414,
+    "Varón": 0.1393,
+    "brecha_pp": 1.48358,
+    "nombre": "Castilla y León"
+   },
+   {
+    "codigo": "08",
+    "año": 2013,
+    "Mujer": 0.12386,
+    "Varón": 0.12664,
+    "brecha_pp": -0.27838,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2014,
+    "Mujer": 0.11786,
+    "Varón": 0.11992,
+    "brecha_pp": -0.2057,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2015,
+    "Mujer": 0.11505,
+    "Varón": 0.11551,
+    "brecha_pp": -0.0454,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2016,
+    "Mujer": 0.11869,
+    "Varón": 0.11657,
+    "brecha_pp": 0.21255,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2017,
+    "Mujer": 0.12347,
+    "Varón": 0.1184,
+    "brecha_pp": 0.50742,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2018,
+    "Mujer": 0.12592,
+    "Varón": 0.11715,
+    "brecha_pp": 0.87777,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2019,
+    "Mujer": 0.12368,
+    "Varón": 0.11495,
+    "brecha_pp": 0.87304,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2020,
+    "Mujer": 0.12253,
+    "Varón": 0.10982,
+    "brecha_pp": 1.27109,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2021,
+    "Mujer": 0.12737,
+    "Varón": 0.11397,
+    "brecha_pp": 1.33966,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2022,
+    "Mujer": 0.13025,
+    "Varón": 0.11528,
+    "brecha_pp": 1.4974,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2023,
+    "Mujer": 0.13266,
+    "Varón": 0.11604,
+    "brecha_pp": 1.66256,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "08",
+    "año": 2024,
+    "Mujer": 0.1324,
+    "Varón": 0.11473,
+    "brecha_pp": 1.7672,
+    "nombre": "Castilla-La Mancha"
+   },
+   {
+    "codigo": "09",
+    "año": 2013,
+    "Mujer": 0.07014,
+    "Varón": 0.10158,
+    "brecha_pp": -3.1445,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2014,
+    "Mujer": 0.0694,
+    "Varón": 0.10025,
+    "brecha_pp": -3.08539,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2015,
+    "Mujer": 0.06783,
+    "Varón": 0.09804,
+    "brecha_pp": -3.02123,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2016,
+    "Mujer": 0.06762,
+    "Varón": 0.09657,
+    "brecha_pp": -2.8957,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2017,
+    "Mujer": 0.0688,
+    "Varón": 0.09522,
+    "brecha_pp": -2.64237,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2018,
+    "Mujer": 0.0679,
+    "Varón": 0.09161,
+    "brecha_pp": -2.37048,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2019,
+    "Mujer": 0.06702,
+    "Varón": 0.08891,
+    "brecha_pp": -2.18969,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2020,
+    "Mujer": 0.06582,
+    "Varón": 0.08389,
+    "brecha_pp": -1.80661,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2021,
+    "Mujer": 0.06916,
+    "Varón": 0.08726,
+    "brecha_pp": -1.81001,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2022,
+    "Mujer": 0.07065,
+    "Varón": 0.08774,
+    "brecha_pp": -1.70833,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2023,
+    "Mujer": 0.07116,
+    "Varón": 0.08719,
+    "brecha_pp": -1.60314,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "09",
+    "año": 2024,
+    "Mujer": 0.07091,
+    "Varón": 0.08638,
+    "brecha_pp": -1.54619,
+    "nombre": "Cataluña"
+   },
+   {
+    "codigo": "10",
+    "año": 2013,
+    "Mujer": 0.09943,
+    "Varón": 0.11522,
+    "brecha_pp": -1.57871,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2014,
+    "Mujer": 0.09602,
+    "Varón": 0.11173,
+    "brecha_pp": -1.57059,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2015,
+    "Mujer": 0.09404,
+    "Varón": 0.10845,
+    "brecha_pp": -1.44134,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2016,
+    "Mujer": 0.09456,
+    "Varón": 0.10728,
+    "brecha_pp": -1.27229,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2017,
+    "Mujer": 0.09805,
+    "Varón": 0.10604,
+    "brecha_pp": -0.79843,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2018,
+    "Mujer": 0.09881,
+    "Varón": 0.10251,
+    "brecha_pp": -0.36914,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2019,
+    "Mujer": 0.0987,
+    "Varón": 0.09916,
+    "brecha_pp": -0.04625,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2020,
+    "Mujer": 0.09936,
+    "Varón": 0.09519,
+    "brecha_pp": 0.41761,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2021,
+    "Mujer": 0.10378,
+    "Varón": 0.09817,
+    "brecha_pp": 0.56094,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2022,
+    "Mujer": 0.10509,
+    "Varón": 0.09757,
+    "brecha_pp": 0.75263,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2023,
+    "Mujer": 0.10586,
+    "Varón": 0.09686,
+    "brecha_pp": 0.90021,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "10",
+    "año": 2024,
+    "Mujer": 0.10662,
+    "Varón": 0.09634,
+    "brecha_pp": 1.02882,
+    "nombre": "C. Valenciana"
+   },
+   {
+    "codigo": "11",
+    "año": 2013,
+    "Mujer": 0.11136,
+    "Varón": 0.10406,
+    "brecha_pp": 0.72969,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2014,
+    "Mujer": 0.10845,
+    "Varón": 0.10003,
+    "brecha_pp": 0.84205,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2015,
+    "Mujer": 0.1086,
+    "Varón": 0.09905,
+    "brecha_pp": 0.9555,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2016,
+    "Mujer": 0.1093,
+    "Varón": 0.09757,
+    "brecha_pp": 1.17357,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2017,
+    "Mujer": 0.1152,
+    "Varón": 0.09973,
+    "brecha_pp": 1.54734,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2018,
+    "Mujer": 0.11605,
+    "Varón": 0.09882,
+    "brecha_pp": 1.72283,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2019,
+    "Mujer": 0.11335,
+    "Varón": 0.09542,
+    "brecha_pp": 1.79262,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2020,
+    "Mujer": 0.11078,
+    "Varón": 0.09027,
+    "brecha_pp": 2.05068,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2021,
+    "Mujer": 0.11366,
+    "Varón": 0.09382,
+    "brecha_pp": 1.98385,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2022,
+    "Mujer": 0.11768,
+    "Varón": 0.09656,
+    "brecha_pp": 2.11123,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2023,
+    "Mujer": 0.11483,
+    "Varón": 0.09181,
+    "brecha_pp": 2.30145,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "11",
+    "año": 2024,
+    "Mujer": 0.11584,
+    "Varón": 0.09262,
+    "brecha_pp": 2.32215,
+    "nombre": "Extremadura"
+   },
+   {
+    "codigo": "12",
+    "año": 2013,
+    "Mujer": 0.10565,
+    "Varón": 0.13403,
+    "brecha_pp": -2.83761,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2014,
+    "Mujer": 0.10263,
+    "Varón": 0.1286,
+    "brecha_pp": -2.59639,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2015,
+    "Mujer": 0.09853,
+    "Varón": 0.12507,
+    "brecha_pp": -2.65452,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2016,
+    "Mujer": 0.09977,
+    "Varón": 0.12203,
+    "brecha_pp": -2.22577,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2017,
+    "Mujer": 0.10366,
+    "Varón": 0.1233,
+    "brecha_pp": -1.96406,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2018,
+    "Mujer": 0.10363,
+    "Varón": 0.12051,
+    "brecha_pp": -1.68726,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2019,
+    "Mujer": 0.10188,
+    "Varón": 0.11771,
+    "brecha_pp": -1.58255,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2020,
+    "Mujer": 0.1015,
+    "Varón": 0.1141,
+    "brecha_pp": -1.26069,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2021,
+    "Mujer": 0.10624,
+    "Varón": 0.11833,
+    "brecha_pp": -1.20883,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2022,
+    "Mujer": 0.10847,
+    "Varón": 0.11769,
+    "brecha_pp": -0.92174,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2023,
+    "Mujer": 0.11056,
+    "Varón": 0.11794,
+    "brecha_pp": -0.73777,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "12",
+    "año": 2024,
+    "Mujer": 0.11182,
+    "Varón": 0.1184,
+    "brecha_pp": -0.65854,
+    "nombre": "Galicia"
+   },
+   {
+    "codigo": "13",
+    "año": 2013,
+    "Mujer": 0.09202,
+    "Varón": 0.11317,
+    "brecha_pp": -2.11485,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2014,
+    "Mujer": 0.08972,
+    "Varón": 0.10916,
+    "brecha_pp": -1.94389,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2015,
+    "Mujer": 0.08722,
+    "Varón": 0.10409,
+    "brecha_pp": -1.68632,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2016,
+    "Mujer": 0.08581,
+    "Varón": 0.10181,
+    "brecha_pp": -1.59966,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2017,
+    "Mujer": 0.08855,
+    "Varón": 0.10189,
+    "brecha_pp": -1.33483,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2018,
+    "Mujer": 0.089,
+    "Varón": 0.09912,
+    "brecha_pp": -1.0114,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2019,
+    "Mujer": 0.08727,
+    "Varón": 0.09651,
+    "brecha_pp": -0.92455,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2020,
+    "Mujer": 0.08772,
+    "Varón": 0.09344,
+    "brecha_pp": -0.57158,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2021,
+    "Mujer": 0.09067,
+    "Varón": 0.0969,
+    "brecha_pp": -0.62311,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2022,
+    "Mujer": 0.09112,
+    "Varón": 0.09563,
+    "brecha_pp": -0.45107,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2023,
+    "Mujer": 0.08946,
+    "Varón": 0.09397,
+    "brecha_pp": -0.45107,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "13",
+    "año": 2024,
+    "Mujer": 0.09006,
+    "Varón": 0.09395,
+    "brecha_pp": -0.38896,
+    "nombre": "Madrid"
+   },
+   {
+    "codigo": "14",
+    "año": 2013,
+    "Mujer": 0.10358,
+    "Varón": 0.1065,
+    "brecha_pp": -0.29225,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2014,
+    "Mujer": 0.09805,
+    "Varón": 0.10173,
+    "brecha_pp": -0.36816,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2015,
+    "Mujer": 0.09298,
+    "Varón": 0.09406,
+    "brecha_pp": -0.1079,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2016,
+    "Mujer": 0.09461,
+    "Varón": 0.09447,
+    "brecha_pp": 0.01382,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2017,
+    "Mujer": 0.09833,
+    "Varón": 0.0975,
+    "brecha_pp": 0.08319,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2018,
+    "Mujer": 0.0975,
+    "Varón": 0.09411,
+    "brecha_pp": 0.33912,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2019,
+    "Mujer": 0.09517,
+    "Varón": 0.09097,
+    "brecha_pp": 0.42027,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2020,
+    "Mujer": 0.0955,
+    "Varón": 0.08832,
+    "brecha_pp": 0.71771,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2021,
+    "Mujer": 0.0999,
+    "Varón": 0.0915,
+    "brecha_pp": 0.84048,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2022,
+    "Mujer": 0.10383,
+    "Varón": 0.09394,
+    "brecha_pp": 0.98897,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2023,
+    "Mujer": 0.10377,
+    "Varón": 0.09259,
+    "brecha_pp": 1.11783,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "14",
+    "año": 2024,
+    "Mujer": 0.10414,
+    "Varón": 0.09144,
+    "brecha_pp": 1.27021,
+    "nombre": "Murcia"
+   },
+   {
+    "codigo": "17",
+    "año": 2013,
+    "Mujer": 0.15527,
+    "Varón": 0.17012,
+    "brecha_pp": -1.48473,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2014,
+    "Mujer": 0.14951,
+    "Varón": 0.16275,
+    "brecha_pp": -1.32351,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2015,
+    "Mujer": 0.14482,
+    "Varón": 0.15764,
+    "brecha_pp": -1.28202,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2016,
+    "Mujer": 0.14437,
+    "Varón": 0.15225,
+    "brecha_pp": -0.7881,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2017,
+    "Mujer": 0.15276,
+    "Varón": 0.15255,
+    "brecha_pp": 0.0213,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2018,
+    "Mujer": 0.15087,
+    "Varón": 0.1467,
+    "brecha_pp": 0.41696,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2019,
+    "Mujer": 0.15118,
+    "Varón": 0.14153,
+    "brecha_pp": 0.96456,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2020,
+    "Mujer": 0.15157,
+    "Varón": 0.13924,
+    "brecha_pp": 1.2338,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2021,
+    "Mujer": 0.15911,
+    "Varón": 0.14368,
+    "brecha_pp": 1.54216,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2022,
+    "Mujer": 0.16857,
+    "Varón": 0.14794,
+    "brecha_pp": 2.06226,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2023,
+    "Mujer": 0.17354,
+    "Varón": 0.15158,
+    "brecha_pp": 2.19611,
+    "nombre": "La Rioja"
+   },
+   {
+    "codigo": "17",
+    "año": 2024,
+    "Mujer": 0.17742,
+    "Varón": 0.15099,
+    "brecha_pp": 2.64248,
+    "nombre": "La Rioja"
+   }
+  ],
+  "corr_dif_mujer_varon": 0.46,
+  "comunidades_mujer_por_encima_ini": 1,
+  "comunidades_mujer_por_encima_fin": 10,
+  "comunidades_varon_baja": 15,
+  "comunidades_mujer_sube": 13,
+  "corr_dif_total_mujer": 0.74,
+  "corr_dif_total_varon": 0.91,
+  "año_cruce": {
+   "01": 2017,
+   "02": 2020,
+   "03": null,
+   "04": 2016,
+   "05": 2015,
+   "06": null,
+   "07": 2020,
+   "08": 2016,
+   "09": null,
+   "10": 2020,
+   "11": 2013,
+   "12": null,
+   "13": null,
+   "14": 2016,
+   "17": 2017
+  }
  }
 }

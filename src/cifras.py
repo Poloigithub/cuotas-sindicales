@@ -216,7 +216,14 @@ def calcular() -> dict[str, str]:
         c["ev_sx_mujer_ini"] = ent(ev["sexo"]["comunidades_mujer_por_encima_ini"])
         c["ev_sx_mujer_fin"] = ent(ev["sexo"]["comunidades_mujer_por_encima_fin"])
         c["ev_sx_corr"] = num(ev["sexo"]["corr_dif_mujer_varon"], 2)
-        for k, cod in {"ast": "03", "cyl": "07", "mad": "13", "cat": "09", "rio": "17", "and": "01"}.items():
+        c["ev_sx_varon_baja"] = ent(ev["sexo"]["comunidades_varon_baja"])
+        c["ev_sx_mujer_sube"] = ent(ev["sexo"]["comunidades_mujer_sube"])
+        c["ev_sx_corr_m"] = num(ev["sexo"]["corr_dif_total_mujer"], 2)
+        c["ev_sx_corr_v"] = num(ev["sexo"]["corr_dif_total_varon"], 2)
+        c["ev_sx_ast_m24"], c["ev_sx_ast_v24"] = pct(a1.Mujer["03"]), pct(a1.Varón["03"])
+        c["ev_sx_ast_v13"] = pct(a0.Varón["03"])
+        c["ev_sx_cyl_m13"], c["ev_sx_cyl_m24"] = pct(a0.Mujer["07"]), pct(a1.Mujer["07"])
+        for k, cod in {"ast": "03", "cyl": "07", "mad": "13", "cat": "09", "rio": "17", "and": "01", "ara": "02"}.items():
             c[f"ev_sx_{k}_m"] = num((a1.Mujer[cod] - a0.Mujer[cod]) * 100, 1)
             c[f"ev_sx_{k}_v"] = num((a1.Varón[cod] - a0.Varón[cod]) * 100, 1)
     # radiografía (src/perfil.py)

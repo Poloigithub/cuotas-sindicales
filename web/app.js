@@ -336,6 +336,18 @@
       pintaEv();
     });
     cargar("geo_ccaa.js").then(() => G.registrar(pintaEv));
+    if (EV.sexo && document.getElementById("g-ev-sexo")) {
+      const sx = EV.sexo.serie, a0 = Math.min(...sx.map((r) => r["año"])), a1 = Math.max(...sx.map((r) => r["año"]));
+      const ini = Object.fromEntries(sx.filter((r) => r["año"] === a0).map((r) => [r.codigo, r]));
+      const fin = sx.filter((r) => r["año"] === a1).map((r) => ({ ...r, i: ini[r.codigo] }));
+      fin.forEach((r) => { r.dm = (r.Mujer - r.i.Mujer) * 100; r.dv = (r["Varón"] - r.i["Varón"]) * 100; });
+      G.registrar(() => G.pares("g-ev-sexo", fin.slice().sort((a, b) => b.dm - a.dm).map((r) => ({ etq: r.nombre, a: r.dv, b: r.dm,
+        tip: `<b>${r.nombre}</b><br>Mujeres: ${pct(r.i.Mujer)} → <b>${pct(r.Mujer)}</b> (${fp(r.dm)} puntos)<br>Hombres: ${pct(r.i["Varón"])} → <b>${pct(r["Varón"])}</b> (${fp(r.dv)} puntos)` })),
+        { min: Math.min(...fin.map((r) => Math.min(r.dm, r.dv))) - 0.3, max: Math.max(...fin.map((r) => Math.max(r.dm, r.dv))) + 0.3, ref: 0,
+          fmt: fp, ejeX: `Cambio de la tasa, ${a0}–${a1} (puntos)`, nombres: ["Hombres", "Mujeres"] }));
+      G.registrar(() => G.pares("g-ev-sexo-nivel", fin.slice().sort((a, b) => b.Mujer - a.Mujer).map((r) => ({ etq: r.nombre, a: r["Varón"] * 100, b: r.Mujer * 100 })),
+        { min: 0, fmt: (v) => n(v, 1) + "\u00a0%", ejeX: `% de declaraciones individuales con cuota, ${a1}`, nombres: ["Hombres", "Mujeres"] }));
+    }
   }
 
   const PR = D.profundizar;

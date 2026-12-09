@@ -197,7 +197,13 @@ def main():
         out["sexo"] = {"serie": sx.round(5).replace({np.nan: None}).to_dict("records"),
                        "corr_dif_mujer_varon": round(float(((b.Mujer - a.Mujer)).corr(b.Varón - a.Varón)), 2),
                        "comunidades_mujer_por_encima_ini": int((a.brecha_pp > 0).sum()),
-                       "comunidades_mujer_por_encima_fin": int((b.brecha_pp > 0).sum())}
+                       "comunidades_mujer_por_encima_fin": int((b.brecha_pp > 0).sum()),
+                       "comunidades_varon_baja": int((b.Varón < a.Varón).sum()),
+                       "comunidades_mujer_sube": int((b.Mujer > a.Mujer).sum()),
+                       "corr_dif_total_mujer": round(float(c.set_index("codigo").dif_tasa_pp.corr((b.Mujer - a.Mujer) * 100)), 2),
+                       "corr_dif_total_varon": round(float(c.set_index("codigo").dif_tasa_pp.corr((b.Varón - a.Varón) * 100)), 2),
+                       "año_cruce": {cod: (int(q[q.brecha_pp > 0].año.min()) if (q.brecha_pp > 0).any() else None)
+                                     for cod, q in sx.groupby("codigo")}}
     (T / "evolucion_ccaa_resumen.json").write_text(json.dumps({k: v for k, v in out.items() if k != "serie"},
                                                               ensure_ascii=False, indent=1, default=float))
     f = W / "datos.json"
