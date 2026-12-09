@@ -245,6 +245,52 @@ def calcular() -> dict[str, str]:
     c["se_pct_decl"] = num(se["pct_declaraciones_trabajo_en_se"], 1) + " %"
     c["se_mun"] = ent(se["municipios_se"])
     c["se_mediana"] = ent(se["mediana_declaraciones_se"])
+
+    # cruce con la EPA (src/epa_cruce.py)
+    fe = T / "epa_cruce_resumen.json"
+    if fe.exists():
+        ep = json.loads(fe.read_text())
+        r = lambda x: num(x["r"], 2)
+        c["epa_r_publicos_m"] = r(ep["p1_mujeres"]["corr_cambios"])
+        c["epa_publicos_m_dif"] = num(ep["p1_mujeres"]["cambio_publicos_m_medio"], 1)
+        c["epa_panel_publicos_m"] = num(ep["p1_mujeres"]["panel"]["pct_publicos_m"]["coef"], 2)
+        c["epa_r_industria_v"] = r(ep["p2_hombres"]["corr_cambios"])
+        c["epa_industria_v_dif"] = num(ep["p2_hombres"]["cambio_industria_v_medio"], 1)
+        p3 = ep["p3_reforma"]
+        c["epa_temp_antes"], c["epa_temp_despues"] = pct(p3["temporal_nac_antes"]), pct(p3["temporal_nac_despues"])
+        c["epa_temp_fin"] = pct(p3["temporal_nac_fin"])
+        c["epa_tasa_rc_2021"], c["epa_tasa_rc_fin"] = pct(p3["tasa_rc_antes"]), pct(p3["tasa_rc_fin"])
+        c["epa_r_reforma"] = r(p3["corr_cambios"])
+        n4 = ep["p4_niveles"]
+        c["epa_temp_madrid"], c["epa_temp_cataluna"] = pct(n4["pct_temporal"]["madrid"]), pct(n4["pct_temporal"]["cataluna"])
+        c["epa_temp_media"] = pct(n4["pct_temporal"]["media"])
+        c["epa_r_temporal"] = r(n4["pct_temporal"]["corr_nivel"])
+        c["epa_r_parcial"] = r(n4["pct_parcial"]["corr_nivel"])
+        c["epa_r_50"] = r(n4["pct_50_mas"]["corr_nivel"])
+        c["epa_50_madrid"] = pct(n4["pct_50_mas"]["madrid"], 0)
+        c["epa_r_servpriv"] = r(n4["pct_serv_privados"]["corr_nivel"])
+        c["epa_r_industria"] = r(n4["pct_industria_constr"]["corr_nivel"])
+        c["epa_r_publicos"] = r(n4["pct_publicos"]["corr_nivel"])
+        p5 = ep["p5_edad"]
+        c["epa_r_35"], c["epa_r_55"] = r(p5["corr_nivel_35"]), r(p5["corr_nivel_55"])
+        c["epa_r2_35"] = num(p5["r2_menos_35"] * 100, 0) + " %"
+        c["epa_coef_35"] = num(-p5["coef_menos_35"], 1)
+        c["epa_35_madrid"], c["epa_35_cataluna"] = pct(n4["pct_menos_35"]["madrid"]), pct(n4["pct_menos_35"]["cataluna"])
+        c["epa_35_media"] = pct(n4["pct_menos_35"]["media"])
+        c["epa_esp_madrid"], c["epa_esp_cataluna"] = num(p5["esperada_madrid"], 1) + " %", num(p5["esperada_cataluna"], 1) + " %"
+        c["epa_media_ccaa"] = num(p5["media_ccaa"], 1) + " %"
+        gm, gc = p5["media_ccaa"] - p5["real_madrid"], p5["media_ccaa"] - p5["real_cataluna"]
+        c["epa_parte_madrid"] = num((p5["media_ccaa"] - p5["esperada_madrid"]) / gm * 100, 0) + " %"
+        c["epa_parte_cataluna"] = num((p5["media_ccaa"] - p5["esperada_cataluna"]) / gc * 100, 0) + " %"
+        c["epa_r_cambios_55"] = r(p5["corr_cambios_55"])
+        c["epa_55_ini"], c["epa_55_fin"] = pct(p5["pct_55_ini"]), pct(p5["pct_55_fin"])
+        c["epa_panel_55"] = num(p5["panel"]["pct_55_mas"]["coef"], 2)
+        c["epa_panel_55_inf"] = num(p5["panel"]["pct_55_mas"]["inf"], 2).replace("−0,00", "0,00")
+        c["epa_panel_55_sup"] = num(p5["panel"]["pct_55_mas"]["sup"], 2)
+        pv = ep["provincias"]
+        c["epa_prov_n"] = str(pv["n"])
+        c["epa_prov_r_55"] = r(pv["pct_55_activos"])
+        c["epa_prov_r_ind"] = r(pv["pct_industria"])
     return c
 
 

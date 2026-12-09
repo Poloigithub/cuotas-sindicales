@@ -26,6 +26,7 @@ Fuentes: AEAT (Estadística de los declarantes del IRPF; estadística por munici
 17. **Las cuotas se concentran en las capitales medianas, no en las metrópolis.** El 48,3 % de las declaraciones con cuota está en 76 ciudades (capitales y municipios con 50.000 declaraciones del trabajo o más), que tienen el 45,1 % de las declaraciones con rentas del trabajo. Las 40 capitales que no son una de las seis mayores ciudades reúnen el 19,9 % de las cuotas con el 15,1 % de las declaraciones (tasa del 13,4 %); las seis mayores ciudades, el 16,3 % con el 18,7 %. En 39 de 46 provincias la capital supera al resto de su provincia; dentro de cada provincia y con controles, ser capital va con 2,4 puntos más y estar a menos de 10 km de una ciudad, con 2,2; a más de 25 km la ventaja desaparece.
 18. **Radiografía: rentas medias, individual, española, urbana; mujer tanto como hombre.** El 67 % de las declaraciones con cuota tiene rentas del trabajo de 21.000 a 60.000 € (frente al 44 % de todas las declaraciones con trabajo); solo el 10 % está por debajo de 12.000 € (frente al 33 %). Las mujeres son el 51 % de las declaraciones individuales con cuota (el 47 % en 2013). Sin datos de edad ni de sector.
 19. **Desde 2016 la tasa sube en 11 de 15 comunidades; bajan Asturias, Aragón, Cataluña y Madrid.** En todo el periodo, Asturias (−1,7 puntos) y Aragón (−1,4) son las que más bajan; Castilla y León (1,2), la que más sube. En número, todas tienen más declaraciones con cuota que en 2013. La tasa de los hombres baja en todas; la de las mujeres sube en 13. Los cambios no van con el del ingreso medio real del trabajo (correlación 0,22; en el panel, +10 % de ingreso real ≈ 0,7 puntos, intervalo de −0,1 a 1,5).
+20. **Cruce con la EPA: pesa la edad; el sector y el contrato, poco.** Donde los asalariados son más jóvenes se deduce menos cuota (correlación de −0,76 con el % de menores de 35 años entre comunidades, 58 % de la varianza; 0,54 con el % de activos de 55 o más entre 46 provincias). La edad da cuenta de un 71 % de la distancia de Madrid con la media de las comunidades y de un 76 % de la de Cataluña. No se confirman las otras hipótesis: la subida de las mujeres no sigue a su empleo en servicios públicos (0,36), la bajada de los hombres no sigue a la industria (su peso en el empleo masculino ha subido), la caída de la temporalidad tras la reforma de 2022 (25,2 % → 17,2 %) no ha movido la tasa (10,0 % → 10,2 %; correlación entre comunidades −0,09), y Madrid y Cataluña tienen menos temporalidad que la media.
 
 ## 1. Marco: empleo, declaraciones y afiliación
 
@@ -464,7 +465,21 @@ Código en `src/evolucion_ccaa.py`; figura f20. La ratio sobre asalariados EPA (
 - **Sin convergencia**: la tasa de 2013 no predice su cambio (correlación −0,10).
 - **Salarios**: correlación de 0,22 entre el cambio del ingreso medio real del trabajo y el de la tasa. Panel de 15 comunidades × 12 años con efectos fijos de comunidad y año, errores agrupados por comunidad: +10 % de ingreso real ≈ 0,7 puntos [−0,1; 1,5]; el % de declaraciones extranjeras y el % de asalariados públicos (EPA) no se asocian.
 
-- **Sexo** (declaraciones individuales): la tasa de los hombres baja en las 15 comunidades y la de las mujeres sube en 13 (baja solo en Aragón y Madrid). Las mujeres superan a los hombres en 10 comunidades en 2024 (en 1 en 2013). El cambio total sigue sobre todo al de los hombres (correlación 0,91): Asturias, hombres del 19,3 % al 16,3 %; Aragón, −2,6 puntos. Donde sube, la subida es femenina: Castilla y León, mujeres del 12,6 % al 15,4 %; La Rioja, +2,2. Hipótesis (no comprobable con estos datos, que no tienen sector): retroceso de la afiliación masculina industrial y peso creciente de las mujeres en los servicios públicos.
+- **Sexo** (declaraciones individuales): la tasa de los hombres baja en las 15 comunidades y la de las mujeres sube en 13 (baja solo en Aragón y Madrid). Las mujeres superan a los hombres en 10 comunidades en 2024 (en 1 en 2013). El cambio total sigue sobre todo al de los hombres (correlación 0,91): Asturias, hombres del 19,3 % al 16,3 %; Aragón, −2,6 puntos. Donde sube, la subida es femenina: Castilla y León, mujeres del 12,6 % al 15,4 %; La Rioja, +2,2. La EPA no confirma las explicaciones por sector (pérdida de empleo industrial, servicios públicos): lo que más se asocia es la edad de las plantillas (ver «Cruce con la EPA»).
+
+### Cruce con la EPA (estructura del empleo por comunidad, 2013–2024)
+
+Panel de 15 comunidades × 12 años con tablas anuales de la EPA: ocupados por rama y sexo (66042), asalariados por contrato (66050), ocupados por jornada (66041), asalariados por edad (66047) y por tamaño del establecimiento (65832, 65803). Comprobación con 46 provincias en 2024 (ocupados por sector, 65354; activos por edad, 65351). La EPA no pregunta por afiliación: son asociaciones entre territorios.
+
+| Pregunta | Resultado |
+|---|---|
+| 1. ¿Sube la tasa de las mujeres donde crece su empleo en servicios públicos? | No se confirma: correlación de cambios 0,36 (no significativa); en el panel, −0,01 puntos por punto. |
+| 2. ¿Baja la de los hombres donde se pierde empleo industrial? | No: industria y construcción ganan peso en el empleo masculino (+1,2 puntos de media) y la tasa de los hombres baja en todas; correlación −0,26. |
+| 3. ¿Sube la tasa con la reforma laboral? | No, o todavía no: temporalidad 25,2 % (2021) → 17,2 % (2023); tasa 10,0 % → 10,2 %; correlación entre comunidades −0,09. |
+| 4. ¿Explican Madrid y Cataluña la temporalidad, la parcialidad, el tamaño o los servicios privados? | No: temporalidad de 11,8 % y 12,2 % (media 16,4 %); parcialidad (0,05) y establecimientos de 50 o más (0,05) sin relación; servicios privados (−0,49) e industria (0,51), débil. |
+| 5. ¿Pesa la edad? | Sí: −0,76 con menores de 35 y 0,68 con 55 o más; cambios de 55+ y de tasa, 0,59; panel, 0,15 puntos por punto de 55+ (IC 0,00 a 0,31); provincias, 0,54. |
+
+Con su estructura de edad se esperaría un 9,7 % en Madrid y un 8,6 % en Cataluña (media de las comunidades, 11,4 %; reales, 8,9 % y 7,7 %). Lectura posible: la afiliación declarada se concentra en generaciones mayores y el envejecimiento de las plantillas (12,4 % → 19,9 % de asalariados de 55 o más) ha sostenido la tasa. La edad va unida a otros rasgos (ruralidad, menos población extranjera, pasado industrial) que 15 comunidades no permiten separar.
 
 ## 7. Qué significa para la acción sindical
 
@@ -472,19 +487,20 @@ Conclusiones a partir de asociaciones, no de causas; las cifras son un mínimo y
 
 **Dónde hay margen**
 
+- **La gente joven (el relevo)**: es la relación más fuerte del análisis (correlación −0,76 entre comunidades); da cuenta de unas tres cuartas partes de la distancia de Madrid y Cataluña con la media. La tasa se ha sostenido en parte por el envejecimiento de las plantillas.
 - **Empleo precario y mal pagado**: el 33 % de las declaraciones con rentas del trabajo está por debajo de 12.000 €, frente al 10 % de las que deducen cuota.
 - **Población extranjera**: 7,8 % de las declaraciones con trabajo, 1,9 % de las que tienen cuota (tasa 2,5 % frente a 10,8 %).
 - **Grandes áreas metropolitanas**: las seis mayores ciudades tienen una tasa del 8,9 %, frente al 13,4 % de las demás capitales; Madrid (8,9 %) y Cataluña (7,7 %) están abajo sin que lo expliquen renta ni nacionalidad.
 - **Territorio a más de 25 km de una ciudad**: tasa de 8,6 %–8,9 %.
-- **Hombres del norte industrial**: la tasa de los hombres baja en las 15 comunidades (Asturias, −3,1 puntos).
+- **Hombres**: la tasa de los hombres baja en las 15 comunidades (Asturias, −3,1 puntos), sin que haya caído el peso del empleo industrial masculino.
 
-**Lo que crece**: la afiliación declarada de las mujeres (sube en 13 comunidades; superan a los hombres en 10), el interior y las islas. Hipótesis: servicios públicos.
+**Lo que crece**: la afiliación declarada de las mujeres (sube en 13 comunidades; superan a los hombres en 10), el interior y las islas; la EPA no lo asocia a los servicios públicos. La reforma laboral redujo la temporalidad (25,2 % → 17,2 %) sin mover la tasa: más contratos indefinidos no traen, por sí solos, más cuota.
 
 **Una medida sencilla**: recordar a la afiliación, en cada campaña de la renta, que anote la cuota (el borrador no la trae). Ahorra impuestos y acerca la estadística a la afiliación real.
 
 **Castellón**: tasa provincial 9,4 % (régimen común, 10,2 %); capital 11,6 % frente a 8,5 % del resto. Márgenes en las ciudades del azulejo (Vila-real 8,3 %, Onda 8,9 %) y el litoral turístico del norte (Peníscola, Alcalà de Xivert, Orpesa, en torno al 5 %).
 
-**Para ir más allá**: temporalidad y tamaño de empresa por comunidad (EPA); delegados por provincia y sindicato (Portal de Transparencia); afiliación de los propios sindicatos.
+**Para ir más allá**: afiliación por edad a nivel de persona (Encuesta Social Europea); delegados por provincia y sindicato (Portal de Transparencia); afiliación de los propios sindicatos.
 
 ## Métodos
 

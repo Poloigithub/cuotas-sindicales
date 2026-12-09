@@ -1,0 +1,836 @@
+{
+ "desde": 2013,
+ "hasta": 2024,
+ "tablas_ine": {
+  "66042": "Ocupados por rama de actividad, sexo y comunidad autónoma (anual)",
+  "66050": "Asalariados por tipo de contrato, sexo y comunidad autónoma (anual)",
+  "66041": "Ocupados por tipo de jornada, sexo y comunidad autónoma (anual)",
+  "66047": "Asalariados por grupo de edad, sexo y comunidad autónoma (anual)",
+  "65832": "Asalariados por tamaño del establecimiento, sexo y comunidad autónoma (anual, 2006-2020)",
+  "65803": "Asalariados por tamaño del establecimiento, sexo y comunidad autónoma (anual, 2021-)",
+  "65354": "Ocupados por sector económico y provincia (trimestral)"
+ },
+ "p1_mujeres": {
+  "corr_cambios": {
+   "r": 0.36,
+   "p": 0.183,
+   "rho": 0.36,
+   "n": 15
+  },
+  "panel": {
+   "pct_publicos_m": {
+    "coef": -0.007698272676119319,
+    "inf": -0.06686389817985991,
+    "sup": 0.05146735282762128,
+    "p": 0.7987087045848438
+   },
+   "n": 180
+  },
+  "cambio_publicos_m_medio": 2.881974204401404
+ },
+ "p2_hombres": {
+  "corr_cambios": {
+   "r": -0.26,
+   "p": 0.345,
+   "rho": -0.3,
+   "n": 15
+  },
+  "panel": {
+   "pct_industria_constr_v": {
+    "coef": 0.01565044828479667,
+    "inf": -0.024304620658404386,
+    "sup": 0.055605517227997725,
+    "p": 0.44265341092965704
+   },
+   "n": 180
+  },
+  "cambio_industria_v_medio": 1.2193755157202728
+ },
+ "p3_reforma": {
+  "antes": 2021,
+  "despues": 2023,
+  "corr_cambios": {
+   "r": -0.09,
+   "p": 0.744,
+   "rho": -0.09,
+   "n": 15
+  },
+  "panel": {
+   "pct_temporal": {
+    "coef": -0.016977280576345344,
+    "inf": -0.07863152448252173,
+    "sup": 0.044676963329831045,
+    "p": 0.5894032346381457
+   },
+   "n": 180
+  },
+  "temporal_antes": 0.2586447825723328,
+  "temporal_despues": 0.17791337753104192,
+  "tasa_antes": 0.11155493554798095,
+  "tasa_fin": 0.11422565455351842,
+  "comunidades": [
+   {
+    "codigo": "01",
+    "pct_temporal": -11.743,
+    "nombre": "Andalucía",
+    "tasa": 0.125
+   },
+   {
+    "codigo": "02",
+    "pct_temporal": -8.118,
+    "nombre": "Aragón",
+    "tasa": -0.246
+   },
+   {
+    "codigo": "03",
+    "pct_temporal": -5.847,
+    "nombre": "Asturias",
+    "tasa": -0.021
+   },
+   {
+    "codigo": "04",
+    "pct_temporal": -8.267,
+    "nombre": "Baleares",
+    "tasa": 0.364
+   },
+   {
+    "codigo": "05",
+    "pct_temporal": -10.454,
+    "nombre": "Canarias",
+    "tasa": 0.953
+   },
+   {
+    "codigo": "06",
+    "pct_temporal": -7.974,
+    "nombre": "Cantabria",
+    "tasa": 0.19
+   },
+   {
+    "codigo": "07",
+    "pct_temporal": -6.603,
+    "nombre": "Castilla y León",
+    "tasa": 0.261
+   },
+   {
+    "codigo": "08",
+    "pct_temporal": -7.272,
+    "nombre": "Castilla-La Mancha",
+    "tasa": 0.405
+   },
+   {
+    "codigo": "09",
+    "pct_temporal": -6.625,
+    "nombre": "Cataluña",
+    "tasa": 0.075
+   },
+   {
+    "codigo": "10",
+    "pct_temporal": -8.859,
+    "nombre": "C. Valenciana",
+    "tasa": 0.068
+   },
+   {
+    "codigo": "11",
+    "pct_temporal": -6.997,
+    "nombre": "Extremadura",
+    "tasa": 0.191
+   },
+   {
+    "codigo": "12",
+    "pct_temporal": -7.748,
+    "nombre": "Galicia",
+    "tasa": 0.286
+   },
+   {
+    "codigo": "13",
+    "pct_temporal": -6.815,
+    "nombre": "Madrid",
+    "tasa": -0.135
+   },
+   {
+    "codigo": "14",
+    "pct_temporal": -11.018,
+    "nombre": "Murcia",
+    "tasa": 0.216
+   },
+   {
+    "codigo": "17",
+    "pct_temporal": -6.757,
+    "nombre": "La Rioja",
+    "tasa": 1.275
+   }
+  ],
+  "temporal_nac_antes": 0.25247438583012716,
+  "temporal_nac_despues": 0.17243222178923343,
+  "temporal_nac_fin": 0.15889000965303313,
+  "tasa_rc_antes": 0.10049470770949133,
+  "tasa_rc_fin": 0.1017431832695213
+ },
+ "p4_niveles": {
+  "pct_temporal": {
+   "corr_nivel": {
+    "r": 0.16,
+    "p": 0.579,
+    "rho": 0.09,
+    "n": 15
+   },
+   "madrid": 0.11791472944900586,
+   "cataluna": 0.12190769975201114,
+   "media": 0.16402904905763013,
+   "rango_madrid": 14,
+   "rango_cataluna": 13,
+   "panel": {
+    "coef": -0.016977280576345344,
+    "inf": -0.07863152448252173,
+    "sup": 0.044676963329831045,
+    "p": 0.5894032346381457
+   }
+  },
+  "pct_parcial": {
+   "corr_nivel": {
+    "r": 0.05,
+    "p": 0.861,
+    "rho": 0.13,
+    "n": 15
+   },
+   "madrid": 0.1256577990987062,
+   "cataluna": 0.13770217658279116,
+   "media": 0.13098573053802406,
+   "rango_madrid": 13,
+   "rango_cataluna": 2,
+   "panel": {
+    "coef": -0.010408391127292443,
+    "inf": -0.12346944067211588,
+    "sup": 0.10265265841753099,
+    "p": 0.8568117646737239
+   }
+  },
+  "pct_50_mas": {
+   "corr_nivel": {
+    "r": 0.05,
+    "p": 0.873,
+    "rho": 0.13,
+    "n": 15
+   },
+   "madrid": 0.446420838746211,
+   "cataluna": 0.3498467672349668,
+   "media": 0.3377356025149173,
+   "rango_madrid": 1,
+   "rango_cataluna": 6,
+   "panel": {
+    "coef": -0.0008728172080939567,
+    "inf": -0.027806739884140164,
+    "sup": 0.02606110546795225,
+    "p": 0.9493569415008006
+   }
+  },
+  "pct_serv_privados": {
+   "corr_nivel": {
+    "r": -0.49,
+    "p": 0.066,
+    "rho": -0.52,
+    "n": 15
+   },
+   "madrid": 0.6333478703299898,
+   "cataluna": 0.5506519296595334,
+   "media": 0.5048185601527109,
+   "rango_madrid": 2,
+   "rango_cataluna": 4,
+   "panel": {
+    "coef": -0.008888751348654592,
+    "inf": -0.08510992019164691,
+    "sup": 0.06733241749433773,
+    "p": 0.8192055919200801
+   }
+  },
+  "pct_publicos": {
+   "corr_nivel": {
+    "r": 0.34,
+    "p": 0.216,
+    "rho": 0.58,
+    "n": 15
+   },
+   "madrid": 0.21322866695740658,
+   "cataluna": 0.20934911551827756,
+   "media": 0.2366061384316873,
+   "rango_madrid": 13,
+   "rango_cataluna": 14,
+   "panel": {
+    "coef": -0.05157941434998059,
+    "inf": -0.1320654696655159,
+    "sup": 0.02890664096555473,
+    "p": 0.20910106458671784
+   }
+  },
+  "pct_industria_constr": {
+   "corr_nivel": {
+    "r": 0.51,
+    "p": 0.054,
+    "rho": 0.53,
+    "n": 15
+   },
+   "madrid": 0.15051606338130544,
+   "cataluna": 0.22818844555930076,
+   "media": 0.2118441011281009,
+   "rango_madrid": 14,
+   "rango_cataluna": 9,
+   "panel": {
+    "coef": 0.04809220274700668,
+    "inf": -0.0295179046037585,
+    "sup": 0.12570231009777186,
+    "p": 0.2245494250617006
+   }
+  },
+  "pct_55_mas": {
+   "corr_nivel": {
+    "r": 0.68,
+    "p": 0.005,
+    "rho": 0.71,
+    "n": 15
+   },
+   "madrid": 0.18412635605236258,
+   "cataluna": 0.1818484243633944,
+   "media": 0.19867692790800923,
+   "rango_madrid": 12,
+   "rango_cataluna": 14,
+   "panel": {
+    "coef": 0.15469015743447206,
+    "inf": -0.0014140072743664966,
+    "sup": 0.3107943221433106,
+    "p": 0.052111630590419
+   }
+  },
+  "pct_menos_35": {
+   "corr_nivel": {
+    "r": -0.76,
+    "p": 0.001,
+    "rho": -0.74,
+    "n": 15
+   },
+   "madrid": 0.2845978830744881,
+   "cataluna": 0.2999153208734047,
+   "media": 0.26022394824127826,
+   "rango_madrid": 3,
+   "rango_cataluna": 2,
+   "panel": {
+    "coef": -0.0372380096770054,
+    "inf": -0.1361091396311916,
+    "sup": 0.06163312027718079,
+    "p": 0.460402204148166
+   }
+  }
+ },
+ "p4_modelo": {
+  "r2": 0.36,
+  "n": 15,
+  "residuo_madrid": -0.42059915137408943,
+  "residuo_cataluna": -3.652612656338434,
+  "esperada_madrid": 9.363634054989518,
+  "esperada_cataluna": 11.308105689389873,
+  "coef": {
+   "pct_publicos": 0.2958944202342,
+   "pct_industria_constr": 0.23896249999439756,
+   "pct_temporal": -0.07856038885145833,
+   "pct_50_mas": -0.02428764372311537
+  },
+  "p": {
+   "pct_publicos": 0.35835859111602414,
+   "pct_industria_constr": 0.0952895127374231,
+   "pct_temporal": 0.82961713176871,
+   "pct_50_mas": 0.8778284089721602
+  }
+ },
+ "p5_edad": {
+  "corr_nivel_55": {
+   "r": 0.68,
+   "p": 0.005,
+   "rho": 0.71,
+   "n": 15
+  },
+  "corr_nivel_35": {
+   "r": -0.76,
+   "p": 0.001,
+   "rho": -0.74,
+   "n": 15
+  },
+  "corr_cambios_55": {
+   "r": 0.59,
+   "p": 0.021,
+   "rho": 0.6,
+   "n": 15
+  },
+  "panel": {
+   "pct_55_mas": {
+    "coef": 0.15469015743447206,
+    "inf": -0.0014140072743664966,
+    "sup": 0.3107943221433106,
+    "p": 0.052111630590419
+   },
+   "n": 180
+  },
+  "pct_55_ini": 0.12380391546858803,
+  "pct_55_fin": 0.19867692790800923,
+  "r2_menos_35": 0.58,
+  "coef_menos_35": -0.7209764678820925,
+  "esperada_madrid": 9.665262110908259,
+  "esperada_cataluna": 8.5609108907816,
+  "real_madrid": 8.943034903615429,
+  "real_cataluna": 7.655493033051439,
+  "media_ccaa": 11.422565455351844,
+  "corr_cambios_55_mujer": {
+   "r": 0.5,
+   "p": 0.059,
+   "rho": 0.2,
+   "n": 15
+  },
+  "corr_cambios_55_varon": {
+   "r": 0.47,
+   "p": 0.075,
+   "rho": 0.41,
+   "n": 15
+  }
+ },
+ "corte": [
+  {
+   "codigo": "01",
+   "nombre": "Andalucía",
+   "tasa": 0.104,
+   "pct_menos_35": 0.2659,
+   "pct_55_mas": 0.1872,
+   "pct_temporal": 0.2041,
+   "pct_parcial": 0.1355,
+   "pct_50_mas": 0.2954,
+   "pct_serv_privados": 0.5137,
+   "pct_publicos": 0.2565,
+   "pct_industria_constr": 0.1606
+  },
+  {
+   "codigo": "02",
+   "nombre": "Aragón",
+   "tasa": 0.105,
+   "pct_menos_35": 0.2584,
+   "pct_55_mas": 0.2029,
+   "pct_temporal": 0.1611,
+   "pct_parcial": 0.1269,
+   "pct_50_mas": 0.4183,
+   "pct_serv_privados": 0.456,
+   "pct_publicos": 0.2332,
+   "pct_industria_constr": 0.2546
+  },
+  {
+   "codigo": "03",
+   "nombre": "Asturias",
+   "tasa": 0.1503,
+   "pct_menos_35": 0.2153,
+   "pct_55_mas": 0.2194,
+   "pct_temporal": 0.1747,
+   "pct_parcial": 0.1277,
+   "pct_50_mas": 0.3623,
+   "pct_serv_privados": 0.4867,
+   "pct_publicos": 0.2495,
+   "pct_industria_constr": 0.2304
+  },
+  {
+   "codigo": "04",
+   "nombre": "Baleares",
+   "tasa": 0.0955,
+   "pct_menos_35": 0.3021,
+   "pct_55_mas": 0.1793,
+   "pct_temporal": 0.1168,
+   "pct_parcial": 0.1016,
+   "pct_50_mas": 0.2799,
+   "pct_serv_privados": 0.6254,
+   "pct_publicos": 0.191,
+   "pct_industria_constr": 0.1765
+  },
+  {
+   "codigo": "05",
+   "nombre": "Canarias",
+   "tasa": 0.1222,
+   "pct_menos_35": 0.2733,
+   "pct_55_mas": 0.1912,
+   "pct_temporal": 0.1648,
+   "pct_parcial": 0.1131,
+   "pct_50_mas": 0.2975,
+   "pct_serv_privados": 0.6412,
+   "pct_publicos": 0.2165,
+   "pct_industria_constr": 0.12
+  },
+  {
+   "codigo": "06",
+   "nombre": "Cantabria",
+   "tasa": 0.1536,
+   "pct_menos_35": 0.2295,
+   "pct_55_mas": 0.2031,
+   "pct_temporal": 0.1607,
+   "pct_parcial": 0.1366,
+   "pct_50_mas": 0.3256,
+   "pct_serv_privados": 0.4805,
+   "pct_publicos": 0.26,
+   "pct_industria_constr": 0.2402
+  },
+  {
+   "codigo": "07",
+   "nombre": "Castilla y León",
+   "tasa": 0.14,
+   "pct_menos_35": 0.2298,
+   "pct_55_mas": 0.237,
+   "pct_temporal": 0.1645,
+   "pct_parcial": 0.1377,
+   "pct_50_mas": 0.3599,
+   "pct_serv_privados": 0.4348,
+   "pct_publicos": 0.2728,
+   "pct_industria_constr": 0.233
+  },
+  {
+   "codigo": "08",
+   "nombre": "Castilla-La Mancha",
+   "tasa": 0.116,
+   "pct_menos_35": 0.2606,
+   "pct_55_mas": 0.1922,
+   "pct_temporal": 0.1762,
+   "pct_parcial": 0.137,
+   "pct_50_mas": 0.3332,
+   "pct_serv_privados": 0.4616,
+   "pct_publicos": 0.2362,
+   "pct_industria_constr": 0.246
+  },
+  {
+   "codigo": "09",
+   "nombre": "Cataluña",
+   "tasa": 0.0766,
+   "pct_menos_35": 0.2999,
+   "pct_55_mas": 0.1818,
+   "pct_temporal": 0.1219,
+   "pct_parcial": 0.1377,
+   "pct_50_mas": 0.3498,
+   "pct_serv_privados": 0.5507,
+   "pct_publicos": 0.2093,
+   "pct_industria_constr": 0.2282
+  },
+  {
+   "codigo": "10",
+   "nombre": "C. Valenciana",
+   "tasa": 0.0983,
+   "pct_menos_35": 0.2731,
+   "pct_55_mas": 0.1935,
+   "pct_temporal": 0.1725,
+   "pct_parcial": 0.16,
+   "pct_50_mas": 0.3246,
+   "pct_serv_privados": 0.5329,
+   "pct_publicos": 0.2133,
+   "pct_industria_constr": 0.2346
+  },
+  {
+   "codigo": "11",
+   "nombre": "Extremadura",
+   "tasa": 0.0982,
+   "pct_menos_35": 0.2484,
+   "pct_55_mas": 0.2111,
+   "pct_temporal": 0.2241,
+   "pct_parcial": 0.1258,
+   "pct_50_mas": 0.2595,
+   "pct_serv_privados": 0.4181,
+   "pct_publicos": 0.3193,
+   "pct_industria_constr": 0.1698
+  },
+  {
+   "codigo": "12",
+   "nombre": "Galicia",
+   "tasa": 0.113,
+   "pct_menos_35": 0.227,
+   "pct_55_mas": 0.2059,
+   "pct_temporal": 0.1594,
+   "pct_parcial": 0.1347,
+   "pct_50_mas": 0.3157,
+   "pct_serv_privados": 0.4807,
+   "pct_publicos": 0.2236,
+   "pct_industria_constr": 0.2322
+  },
+  {
+   "codigo": "13",
+   "nombre": "Madrid",
+   "tasa": 0.0894,
+   "pct_menos_35": 0.2846,
+   "pct_55_mas": 0.1841,
+   "pct_temporal": 0.1179,
+   "pct_parcial": 0.1257,
+   "pct_50_mas": 0.4464,
+   "pct_serv_privados": 0.6333,
+   "pct_publicos": 0.2132,
+   "pct_industria_constr": 0.1505
+  },
+  {
+   "codigo": "14",
+   "nombre": "Murcia",
+   "tasa": 0.0936,
+   "pct_menos_35": 0.2828,
+   "pct_55_mas": 0.1837,
+   "pct_temporal": 0.1858,
+   "pct_parcial": 0.1322,
+   "pct_50_mas": 0.337,
+   "pct_serv_privados": 0.488,
+   "pct_publicos": 0.2194,
+   "pct_industria_constr": 0.1741
+  },
+  {
+   "codigo": "17",
+   "nombre": "La Rioja",
+   "tasa": 0.1576,
+   "pct_menos_35": 0.2527,
+   "pct_55_mas": 0.2075,
+   "pct_temporal": 0.1559,
+   "pct_parcial": 0.1327,
+   "pct_50_mas": 0.361,
+   "pct_serv_privados": 0.3687,
+   "pct_publicos": 0.2353,
+   "pct_industria_constr": 0.3269
+  }
+ ],
+ "cambios": [
+  {
+   "codigo": "01",
+   "tasa_mujer": 0.282,
+   "pct_publicos_m": 2.555,
+   "tasa_varon": -1.905,
+   "pct_industria_constr_v": 3.026,
+   "tasa": -0.545,
+   "pct_temporal": -11.025,
+   "pct_parcial": -3.841,
+   "pct_55_mas": 7.76,
+   "pct_50_mas": 4.84,
+   "pct_serv_privados": -2.407,
+   "nombre": "Andalucía"
+  },
+  {
+   "codigo": "02",
+   "tasa_mujer": -0.378,
+   "pct_publicos_m": 1.514,
+   "tasa_varon": -2.609,
+   "pct_industria_constr_v": 2.853,
+   "tasa": -1.431,
+   "pct_temporal": -5.439,
+   "pct_parcial": -2.7,
+   "pct_55_mas": 7.81,
+   "pct_50_mas": 10.78,
+   "pct_serv_privados": -2.549,
+   "nombre": "Aragón"
+  },
+  {
+   "codigo": "03",
+   "tasa_mujer": 0.804,
+   "pct_publicos_m": 4.903,
+   "tasa_varon": -3.069,
+   "pct_industria_constr_v": 4.352,
+   "tasa": -1.703,
+   "pct_temporal": -5.574,
+   "pct_parcial": -0.986,
+   "pct_55_mas": 6.355,
+   "pct_50_mas": 2.821,
+   "pct_serv_privados": -2.819,
+   "nombre": "Asturias"
+  },
+  {
+   "codigo": "04",
+   "tasa_mujer": 1.458,
+   "pct_publicos_m": 1.292,
+   "tasa_varon": -1.572,
+   "pct_industria_constr_v": 6.141,
+   "tasa": 0.119,
+   "pct_temporal": -13.384,
+   "pct_parcial": -3.565,
+   "pct_55_mas": 6.469,
+   "pct_50_mas": 3.152,
+   "pct_serv_privados": -4.485,
+   "nombre": "Baleares"
+  },
+  {
+   "codigo": "05",
+   "tasa_mujer": 0.959,
+   "pct_publicos_m": -1.639,
+   "tasa_varon": -1.692,
+   "pct_industria_constr_v": 1.506,
+   "tasa": -0.133,
+   "pct_temporal": -12.439,
+   "pct_parcial": -4.823,
+   "pct_55_mas": 7.264,
+   "pct_50_mas": 3.718,
+   "pct_serv_privados": 1.575,
+   "nombre": "Canarias"
+  },
+  {
+   "codigo": "06",
+   "tasa_mujer": 1.083,
+   "pct_publicos_m": 5.983,
+   "tasa_varon": -1.421,
+   "pct_industria_constr_v": 1.268,
+   "tasa": -0.23,
+   "pct_temporal": -4.313,
+   "pct_parcial": -0.54,
+   "pct_55_mas": 6.411,
+   "pct_50_mas": -0.844,
+   "pct_serv_privados": -1.123,
+   "nombre": "Cantabria"
+  },
+  {
+   "codigo": "07",
+   "tasa_mujer": 2.839,
+   "pct_publicos_m": 4.941,
+   "tasa_varon": -0.377,
+   "pct_industria_constr_v": 1.414,
+   "tasa": 1.223,
+   "pct_temporal": -4.337,
+   "pct_parcial": -2.046,
+   "pct_55_mas": 9.607,
+   "pct_50_mas": 2.852,
+   "pct_serv_privados": -1.137,
+   "nombre": "Castilla y León"
+  },
+  {
+   "codigo": "08",
+   "tasa_mujer": 0.854,
+   "pct_publicos_m": 1.552,
+   "tasa_varon": -1.191,
+   "pct_industria_constr_v": 1.897,
+   "tasa": 0.217,
+   "pct_temporal": -5.574,
+   "pct_parcial": -1.026,
+   "pct_55_mas": 8.409,
+   "pct_50_mas": 3.019,
+   "pct_serv_privados": 0.41,
+   "nombre": "Castilla-La Mancha"
+  },
+  {
+   "codigo": "09",
+   "tasa_mujer": 0.078,
+   "pct_publicos_m": 0.556,
+   "tasa_varon": -1.521,
+   "pct_industria_constr_v": -4.142,
+   "tasa": -0.623,
+   "pct_temporal": -6.424,
+   "pct_parcial": -1.508,
+   "pct_55_mas": 5.943,
+   "pct_50_mas": 4.9,
+   "pct_serv_privados": 1.381,
+   "nombre": "Cataluña"
+  },
+  {
+   "codigo": "10",
+   "tasa_mujer": 0.719,
+   "pct_publicos_m": 4.445,
+   "tasa_varon": -1.888,
+   "pct_industria_constr_v": 1.07,
+   "tasa": -0.557,
+   "pct_temporal": -9.538,
+   "pct_parcial": -3.007,
+   "pct_55_mas": 7.033,
+   "pct_50_mas": 3.26,
+   "pct_serv_privados": -1.682,
+   "nombre": "C. Valenciana"
+  },
+  {
+   "codigo": "11",
+   "tasa_mujer": 0.448,
+   "pct_publicos_m": 6.575,
+   "tasa_varon": -1.144,
+   "pct_industria_constr_v": -0.315,
+   "tasa": 0.005,
+   "pct_temporal": -10.376,
+   "pct_parcial": -3.963,
+   "pct_55_mas": 9.507,
+   "pct_50_mas": 2.593,
+   "pct_serv_privados": -0.317,
+   "nombre": "Extremadura"
+  },
+  {
+   "codigo": "12",
+   "tasa_mujer": 0.617,
+   "pct_publicos_m": 3.993,
+   "tasa_varon": -1.562,
+   "pct_industria_constr_v": 2.278,
+   "tasa": -0.493,
+   "pct_temporal": -6.852,
+   "pct_parcial": -0.957,
+   "pct_55_mas": 7.32,
+   "pct_50_mas": 4.655,
+   "pct_serv_privados": -1.137,
+   "nombre": "Galicia"
+  },
+  {
+   "codigo": "13",
+   "tasa_mujer": -0.196,
+   "pct_publicos_m": -1.382,
+   "tasa_varon": -1.922,
+   "pct_industria_constr_v": 0.407,
+   "tasa": -0.901,
+   "pct_temporal": -4.622,
+   "pct_parcial": -1.124,
+   "pct_55_mas": 6.059,
+   "pct_50_mas": -0.755,
+   "pct_serv_privados": 0.276,
+   "nombre": "Madrid"
+  },
+  {
+   "codigo": "14",
+   "tasa_mujer": 0.056,
+   "pct_publicos_m": 3.476,
+   "tasa_varon": -1.506,
+   "pct_industria_constr_v": -0.659,
+   "tasa": -0.555,
+   "pct_temporal": -12.728,
+   "pct_parcial": -3.697,
+   "pct_55_mas": 7.649,
+   "pct_50_mas": 5.736,
+   "pct_serv_privados": 1.258,
+   "nombre": "Murcia"
+  },
+  {
+   "codigo": "17",
+   "tasa_mujer": 2.214,
+   "pct_publicos_m": 4.466,
+   "tasa_varon": -1.913,
+   "pct_industria_constr_v": -2.804,
+   "tasa": 0.001,
+   "pct_temporal": -4.96,
+   "pct_parcial": -3.036,
+   "pct_55_mas": 8.71,
+   "pct_50_mas": 7.1,
+   "pct_serv_privados": -2.651,
+   "nombre": "La Rioja"
+  }
+ ],
+ "provincias": {
+  "n": 46,
+  "año": 2024,
+  "pct_agricultura": {
+   "r": -0.1,
+   "p": 0.497,
+   "rho": 0.01,
+   "n": 46
+  },
+  "pct_industria": {
+   "r": 0.28,
+   "p": 0.056,
+   "rho": 0.21,
+   "n": 46
+  },
+  "pct_construccion": {
+   "r": -0.15,
+   "p": 0.334,
+   "rho": -0.05,
+   "n": 46
+  },
+  "pct_servicios": {
+   "r": -0.11,
+   "p": 0.448,
+   "rho": -0.08,
+   "n": 46
+  },
+  "pct_55_activos": {
+   "r": 0.54,
+   "p": 0.0,
+   "rho": 0.57,
+   "n": 46
+  }
+ }
+}

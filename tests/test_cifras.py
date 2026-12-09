@@ -20,7 +20,7 @@ EN_INFORME = ["tasa_rc", "tasa_madrid", "tasa_cataluña", "tasa_rioja", "tasa_bu
               "asal_tasa_madrid", "asal_tasa_cataluña", "esp_tramo_madrid", "esp_tramo_cataluña",
               "e20_t20_den19", "del_cataluña", "moran_eb", "se_pct_decl",
               "conc_cap_cuota", "conc_g6_cuota", "conc_mod_capital", "conc_cs_cuota",
-              "pf_21_60_cuota_fin", "pf_mujer_cuota_fin", "ev_ast_dif", "ev_cyl_dif", "ev_r_ingreso"]
+              "pf_21_60_cuota_fin", "pf_mujer_cuota_fin", "ev_ast_dif", "ev_cyl_dif", "ev_r_ingreso", "epa_r_35", "epa_parte_madrid", "epa_temp_antes"]
 
 
 @pytest.fixture(scope="module")
@@ -117,5 +117,13 @@ def test_datos_web_tienen_todos_los_bloques():
     """Los gráficos de la web leen estos bloques de datos.json; si falta uno, el gráfico sale vacío sin error."""
     d = json.loads((ROOT / "web" / "datos.json").read_text())
     for k in ["evolucion", "tramos", "sexo", "nacionalidad", "ccaa", "provincias", "serie_ccaa", "marco",
-              "profundizar", "concentracion", "perfil", "evolucion_ccaa"]:
+              "profundizar", "concentracion", "perfil", "evolucion_ccaa", "epa_cruce"]:
         assert k in d, k
+
+
+def test_epa_cruce_panel_completo():
+    """El panel EPA × IRPF tiene las 15 comunidades en todos los años y proporciones entre 0 y 1."""
+    s = pd.read_csv(ROOT / "outputs" / "tablas" / "epa_cruce_panel.csv", dtype={"codigo": str})
+    assert s.groupby("año").codigo.nunique().eq(15).all()
+    for v in ["pct_temporal", "pct_parcial", "pct_menos_35", "pct_55_mas", "pct_50_mas", "pct_publicos_m", "pct_industria_constr_v"]:
+        assert s[v].notna().all() and s[v].between(0, 1).all(), v

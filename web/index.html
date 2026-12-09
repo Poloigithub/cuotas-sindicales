@@ -7,7 +7,7 @@
 <title>¿Quién se desgrava la cuota sindical en España?</title>
 <meta name="description" content="Las cuotas sindicales en el IRPF (2013-2024): cuántas declaraciones las deducen, quiénes, dónde y cómo se comparan con la afiliación de la OCDE y la EPA.">
 <meta name="author" content="@poloi">
-<link rel="stylesheet" href="estilos.css?v=1796811635">
+<link rel="stylesheet" href="estilos.css?v=1796812587">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -26,8 +26,9 @@
   <a href="#explicacion">11. Madrid y Cataluña</a>
   <span class="grupo">Evolución</span>
   <a href="#evolucion-ccaa">12. Quién sube y quién baja</a>
-  <a href="#serie">13. 2020</a>
-  <a href="#conclusiones" class="destacado">14. Conclusiones</a>
+  <a href="#epa">13. Lo que dice la EPA</a>
+  <a href="#serie">14. 2020</a>
+  <a href="#conclusiones" class="destacado">15. Conclusiones</a>
   <span class="grupo">Anexo</span>
   <a href="#marco">A1. EPA y OCDE</a>
   <a href="#normativa">A2. Normativa</a>
@@ -53,12 +54,13 @@
   <li><b>Norte alto, Mediterráneo y Madrid bajos.</b> Cantabria, La Rioja, Asturias y Castilla y León están en el 14 % o más; Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) y Madrid (<span data-c="tasa_madrid">8,9 %</span>) son las comunidades más bajas. Burgos (<span data-c="tasa_burgos">17,1 %</span>) y Palencia (16,5 %) encabezan las provincias; Girona (<span data-c="tasa_girona">5,5 %</span>) es la última.</li>
   <li><b>Las cuotas se concentran en las capitales medianas, no en las metrópolis.</b> Las 40 capitales de provincia que no son una de las seis mayores ciudades reúnen el <span data-c="conc_cap_cuota">19,9 %</span> de las declaraciones con cuota con solo el <span data-c="conc_cap_trab">15,1 %</span> de las declaraciones con rentas del trabajo. Madrid, Barcelona y las otras cuatro mayores ciudades quedan por debajo de su peso. <a href="#concentracion">Sección 8</a>.</li>
   <li><b>Madrid y Cataluña no están abajo por declarar menos, ni por su renta, ni por su población extranjera</b>: con su mezcla de rentas deberían estar por encima de la media, y entre las declaraciones españolas también están abajo. Cataluña tiene más delegados sindicales por asalariado que Madrid o Andalucía. <a href="#explicacion">Ver sección 11</a>.</li>
+  <li><b>Lo que más pesa es la edad.</b> Donde los asalariados son más jóvenes, se deduce menos cuota (correlación de <span data-c="epa_r_35">−0,76</span> con el % de menores de 35 años). Madrid y Cataluña tienen de las plantillas más jóvenes, y eso da cuenta de unas tres cuartas partes de su distancia con la media. El sector, la temporalidad o el tamaño de empresa apenas se relacionan con la tasa. <a href="#epa">Sección 13</a>.</li>
 </ul>
 <p class="claves-etq">Cómo evoluciona</p>
 <ul class="claves">
   <li><b>Bajó hasta 2016 y desde entonces sube.</b> Entre 2013 y 2016 cayó un 3 %; entre 2016 y 2024 creció un 27 %, algo más que el empleo asalariado (22 %). La proporción sobre las declaraciones con rentas del trabajo apenas se mueve: entre el 9,7 % y el 10,7 %.</li>
   <li><b>El mapa es estable desde 2013, pero no inmóvil.</b> Desde 2016 la tasa sube en <span data-c="ev_n_suben16">11</span> de <span data-c="ev_n_ccaa">15</span> comunidades; bajan Asturias, Aragón, Cataluña y Madrid. No va con la subida de los salarios. <b>La tasa de los hombres baja en las <span data-c="ev_sx_varon_baja">15</span> comunidades y la de las mujeres sube en <span data-c="ev_sx_mujer_sube">13</span></b>. <a href="#evolucion-ccaa">Sección 12</a>.</li>
-  <li><b>La caída de 2020 no fue una pérdida de cuotas</b>: los ERTE obligaron a declarar a más gente. Con el denominador de 2019, la tasa habría subido al <span data-c="e20_t20_den19">10,2 %</span>. <a href="#serie">Sección 13</a>.</li>
+  <li><b>La caída de 2020 no fue una pérdida de cuotas</b>: los ERTE obligaron a declarar a más gente. Con el denominador de 2019, la tasa habría subido al <span data-c="e20_t20_den19">10,2 %</span>. <a href="#serie">Sección 14</a>.</li>
 </ul>
 <p class="claves-concl"><a href="#conclusiones">Qué significa para la acción sindical →</a></p>
 <div class="nota-metodo"><b>Cómo leer los datos.</b> La unidad es la <b>declaración</b>, no la persona: una declaración conjunta puede incluir dos cuotas. Solo cubre el <b>régimen fiscal común</b>: no incluye el País Vasco ni Navarra, que tienen Hacienda propia. Es un <b>mínimo</b>: no cuenta a quien no declara ni a quien no anota la cuota. «Tasa» = declaraciones con cuota sindical / declaraciones con rentas del trabajo, salvo que se diga otra cosa.</div>
@@ -284,7 +286,9 @@
 
 <h3>¿Pesa el empleo público?</h3>
 <p>Algo. Cataluña y Madrid son las comunidades con menos asalariados públicos (EPA), y entre las 15 comunidades la relación con la tasa es positiva (correlación de <span data-c="pub_r">0,29</span>; de rangos, <span data-c="pub_rho">0,52</span>). Pero Extremadura, con el mayor peso del empleo público, está por debajo de la media.</p>
-<div class="nota-metodo"><b>Lo que queda.</b> Ni la renta, ni la nacionalidad, ni declarar menos, ni los delegados explican por qué en Madrid y Cataluña se deduce menos. Queda una diferencia propia de esos territorios que estos datos no permiten atribuir: pueden pesar la forma de pagar la cuota, el uso de asesorías y del borrador, el tipo de empresa o la afiliación misma. Son hipótesis, no resultados.</div>
+<h3>¿Y la edad?</h3>
+<p>Es lo que más se acerca. Madrid y Cataluña tienen de los asalariados más jóvenes de España (<span data-c="epa_35_madrid">28,5 %</span> y <span data-c="epa_35_cataluna">30,0 %</span> de menores de 35 años, frente al <span data-c="epa_35_media">26,0 %</span> de media), y entre comunidades la edad es lo que más va con la tasa. Con su estructura de edad, se esperaría un <span data-c="epa_esp_madrid">9,7 %</span> en Madrid y un <span data-c="epa_esp_cataluna">8,6 %</span> en Cataluña: cerca de tres cuartas partes de su distancia con la media. En cambio, la temporalidad, la jornada parcial y el tamaño de empresa no lo explican: Madrid y Cataluña tienen menos temporalidad que la media (<a href="#epa">sección 13</a>).</p>
+<div class="nota-metodo"><b>Lo que queda.</b> Ni la renta, ni la nacionalidad, ni declarar menos, ni los delegados, ni la estructura del empleo explican por qué en Madrid y Cataluña se deduce menos. La edad de los asalariados es lo único que da cuenta de buena parte, y es una asociación entre territorios, no una prueba. Del resto pueden pesar la forma de pagar la cuota, el uso de asesorías y del borrador o la afiliación misma. Son hipótesis, no resultados.</div>
 </section>
 
 <header class="bloque" id="bloque-evolucion"><span class="bloque-num">Bloque III</span><span class="bloque-tit">Cómo evoluciona, 2013–2024</span></header>
@@ -326,7 +330,7 @@
 <p class="nota">Cada punto, una comunidad. Modelo: tasa anual de cada comunidad (180 observaciones) con efectos fijos de comunidad y de año, logaritmo del ingreso medio real, % de declaraciones extranjeras y % de asalariados públicos (EPA); errores agrupados por comunidad (solo 15 grupos: intervalos orientativos). Asociaciones, no causas.</p>
 <h3>La bajada es de los hombres; la subida, de las mujeres</h3>
 <p>Separando por sexo (declaraciones individuales), el patrón es muy claro: <b>la tasa de los hombres baja en las <span data-c="ev_sx_varon_baja">15</span> comunidades</b> y la de las mujeres <b>sube en <span data-c="ev_sx_mujer_sube">13</span></b> (solo baja, poco, en Aragón y Madrid). En 2013 las mujeres superaban a los hombres en <span data-c="ev_sx_mujer_ini">1</span> comunidad (Extremadura); en <span data-c="ev_hasta">2024</span>, en <span data-c="ev_sx_mujer_fin">10</span>. Los hombres siguen por delante en Asturias, Cantabria, Galicia, Cataluña y Madrid.</p>
-<p>Dónde baja más la tasa total depende sobre todo de cuánto baja la de los hombres (correlación entre los dos cambios: <span data-c="ev_sx_corr_v">0,91</span>). En Asturias, la tasa de los hombres pasa del <span data-c="ev_sx_ast_v13">19,3 %</span> al <span data-c="ev_sx_ast_v24">16,3 %</span> (<span data-c="ev_sx_ast_v">−3,1</span> puntos), y en Aragón cae <span data-c="ev_sx_ara_v">−2,6</span>: es el retroceso de la afiliación masculina en la industria y la minería. Donde más sube, la subida es femenina: en Castilla y León, las mujeres pasan del <span data-c="ev_sx_cyl_m13">12,6 %</span> al <span data-c="ev_sx_cyl_m24">15,4 %</span> (<span data-c="ev_sx_cyl_m">2,8</span> puntos), y en La Rioja suben <span data-c="ev_sx_rio_m">2,2</span>. La explicación más probable es el peso creciente de las mujeres en los servicios públicos (sanidad, enseñanza, cuidados), con más afiliación, pero estos datos no tienen el sector y no permiten comprobarlo.</p>
+<p>Dónde baja más la tasa total depende sobre todo de cuánto baja la de los hombres (correlación entre los dos cambios: <span data-c="ev_sx_corr_v">0,91</span>). En Asturias, la tasa de los hombres pasa del <span data-c="ev_sx_ast_v13">19,3 %</span> al <span data-c="ev_sx_ast_v24">16,3 %</span> (<span data-c="ev_sx_ast_v">−3,1</span> puntos), y en Aragón cae <span data-c="ev_sx_ara_v">−2,6</span>. Donde más sube, la subida es femenina: en Castilla y León, las mujeres pasan del <span data-c="ev_sx_cyl_m13">12,6 %</span> al <span data-c="ev_sx_cyl_m24">15,4 %</span> (<span data-c="ev_sx_cyl_m">2,8</span> puntos), y en La Rioja suben <span data-c="ev_sx_rio_m">2,2</span>. Parecía lógico atribuir la bajada de los hombres a la pérdida de empleo industrial y la subida de las mujeres a su peso en los servicios públicos, pero la EPA no confirma ninguna de las dos cosas: lo que más se asocia con estos cambios es la edad de las plantillas (<a href="#epa">sección 13</a>).</p>
 <p class="titulo-graf">Cambio de la tasa de mujeres y de hombres por comunidad, <span data-c="ev_desde">2013</span>–<span data-c="ev_hasta">2024</span> (puntos)</p>
 <div class="grafico" id="g-ev-sexo"></div>
 <p class="titulo-graf">Tasa de mujeres y de hombres por comunidad, <span data-c="ev_hasta">2024</span></p>
@@ -334,8 +338,40 @@
 <p class="nota">Solo declaraciones individuales; las conjuntas no se pueden asignar a un sexo. AEAT, tablas por comunidad y sexo (variantes del menú «Sexo» de cada tabla; antes solo se había descargado el total).</p>
 </section>
 
+<section id="epa">
+<h2><span class="num">13.</span>Lo que dice la EPA: pesa la edad; el sector y el contrato, poco</h2>
+<p class="entradilla">Hemos cruzado la tasa de cada comunidad, año a año, con la estructura de su empleo según la Encuesta de Población Activa: sector, tipo de contrato, jornada, tamaño del establecimiento y edad. De las cinco explicaciones que se ponían a prueba, solo una sale con claridad: <b>donde los asalariados son más jóvenes, se deduce menos cuota</b>.</p>
+<div class="nota-metodo"><b>Qué se puede decir y qué no.</b> La EPA no pregunta si la persona está afiliada. Lo que se compara son territorios: «donde hay más asalariados jóvenes hay menos cuota», no «los jóvenes se afilian menos». Son 15 comunidades durante 12 años (<span data-c="ev_desde">2013</span>–<span data-c="ev_hasta">2024</span>), y para la edad y el sector hay una comprobación con las <span data-c="epa_prov_n">46</span> provincias en <span data-c="ev_hasta">2024</span>. Asociaciones, no causas.</div>
+
+<table class="datos" id="t-epa">
+<thead><tr><th>Pregunta</th><th>Resultado</th></tr></thead>
+<tbody>
+<tr><td><b>1.</b> ¿Sube la cuota de las mujeres donde crece su empleo en servicios públicos (administración, educación, sanidad, servicios sociales)?</td><td><b>No se confirma.</b> Ese empleo crece en casi todas (<span data-c="epa_publicos_m_dif">2,9</span> puntos de media en el empleo femenino), pero no más donde más sube la tasa de las mujeres (correlación de <span data-c="epa_r_publicos_m">0,36</span>, no significativa; año a año, <span data-c="epa_panel_publicos_m">−0,01</span> puntos por punto).</td></tr>
+<tr><td><b>2.</b> ¿Baja la de los hombres donde se pierde empleo industrial?</td><td><b>No.</b> El peso de la industria y la construcción en el empleo masculino ha <b>subido</b> desde 2013 (<span data-c="epa_industria_v_dif">1,2</span> puntos de media) y la tasa de los hombres ha bajado en todas las comunidades. Entre comunidades, correlación de <span data-c="epa_r_industria_v">−0,26</span>.</td></tr>
+<tr><td><b>3.</b> ¿Ha subido la cuota con la reforma laboral de 2022?</td><td><b>No, o todavía no.</b> La temporalidad cayó del <span data-c="epa_temp_antes">25,2 %</span> (2021) al <span data-c="epa_temp_despues">17,2 %</span> (2023); la tasa apenas pasó del <span data-c="epa_tasa_rc_2021">10,0 %</span> al <span data-c="epa_tasa_rc_fin">10,2 %</span> en <span data-c="ev_hasta">2024</span>, y no subió más donde más cayó la temporalidad (<span data-c="epa_r_reforma">−0,09</span>).</td></tr>
+<tr><td><b>4.</b> ¿Explican Madrid y Cataluña la temporalidad, la jornada parcial, el tamaño de empresa o los servicios privados?</td><td><b>No.</b> Madrid (<span data-c="epa_temp_madrid">11,8 %</span>) y Cataluña (<span data-c="epa_temp_cataluna">12,2 %</span>) tienen <b>menos</b> temporalidad que la media (<span data-c="epa_temp_media">16,4 %</span>). La jornada parcial (<span data-c="epa_r_parcial">0,05</span>) y el peso de los establecimientos de 50 o más personas (<span data-c="epa_r_50">0,05</span>; Madrid es la más alta, <span data-c="epa_50_madrid">45 %</span>) no se relacionan con la tasa. Los servicios privados (<span data-c="epa_r_servpriv">−0,49</span>) y la industria (<span data-c="epa_r_industria">0,51</span>) algo, pero poco robusto.</td></tr>
+<tr><td><b>5.</b> ¿Pesa la edad?</td><td><b>Sí.</b> Es la relación más fuerte de todas: correlación de <span data-c="epa_r_35">−0,76</span> con el % de asalariados de menos de 35 años y de <span data-c="epa_r_55">0,68</span> con el de 55 o más. Se repite en las provincias y en la evolución.</td></tr>
+</tbody>
+</table>
+<p class="nota">Correlaciones de Pearson entre las 15 comunidades. «Año a año»: modelo con efectos fijos de comunidad y de año (180 observaciones), errores agrupados por comunidad. EPA, medias anuales: ocupados por rama de actividad y sexo (tabla 66042), asalariados por tipo de contrato (66050), ocupados por tipo de jornada (66041), asalariados por edad (66047) y por tamaño del establecimiento (65832 y 65803).</p>
+
+<h3>La edad: donde hay más asalariados jóvenes, menos cuota</h3>
+<p>El peso de los menores de 35 años explica por sí solo el <span data-c="epa_r2_35">58 %</span> de las diferencias de tasa entre comunidades: cada punto más de asalariados jóvenes va con <span data-c="epa_coef_35">0,7</span> puntos menos de tasa. Asturias, Galicia, Cantabria y Castilla y León, con las plantillas de más edad, están arriba; Baleares, Cataluña, Madrid y Murcia, con las más jóvenes, abajo.</p>
+<p class="titulo-graf">% con cuota sindical y % de asalariados de menos de 35 años, por comunidad, <span data-c="ev_hasta">2024</span></p>
+<div class="grafico" id="g-epa-edad"></div>
+<p class="nota">Cada punto, una comunidad. IRPF (AEAT) y EPA (INE, asalariados por grupo de edad, media anual).</p>
+<p><b>Es lo que más se acerca a explicar Madrid y Cataluña.</b> Tienen de los asalariados más jóvenes (<span data-c="epa_35_madrid">28,5 %</span> y <span data-c="epa_35_cataluna">30,0 %</span> de menores de 35, frente al <span data-c="epa_35_media">26,0 %</span> de media). Con su estructura de edad, se esperaría un <span data-c="epa_esp_madrid">9,7 %</span> en Madrid y un <span data-c="epa_esp_cataluna">8,6 %</span> en Cataluña: la edad da cuenta de cerca de tres cuartas partes de su distancia con la media de las comunidades (<span data-c="epa_media_ccaa">11,4 %</span>): el <span data-c="epa_parte_madrid">71 %</span> en Madrid y el <span data-c="epa_parte_cataluna">76 %</span> en Cataluña.</p>
+<p><b>También en la evolución.</b> Los asalariados de 55 años o más han pasado del <span data-c="epa_55_ini">12,4 %</span> al <span data-c="epa_55_fin">19,9 %</span> (media de las comunidades). Donde más han crecido, más ha subido la tasa (correlación de <span data-c="epa_r_cambios_55">0,59</span>); año a año, cada punto más de mayores de 55 va con <span data-c="epa_panel_55">0,15</span> puntos más de tasa, en el límite de la significación (intervalo de <span data-c="epa_panel_55_inf">0,00</span> a <span data-c="epa_panel_55_sup">0,31</span>). <b>Y en las provincias</b>: entre las <span data-c="epa_prov_n">46</span> de régimen común, la tasa va con el peso de los activos de 55 años o más (correlación de <span data-c="epa_prov_r_55">0,54</span>), mucho más que con el de la industria (<span data-c="epa_prov_r_ind">0,28</span>).</p>
+<p>Una lectura posible: la afiliación que se declara se concentra en las generaciones mayores, y el envejecimiento de las plantillas ha sostenido una tasa que, sin él, habría bajado. Si es así, el problema de fondo es el relevo: las personas jóvenes que entran no deducen cuota en la misma proporción. Pero son datos agregados: las comunidades con plantillas mayores también son más rurales, tienen menos población extranjera y más pasado industrial, y eso no se puede separar del todo con 15 comunidades.</p>
+
+<h3>La reforma laboral, comunidad a comunidad</h3>
+<p class="titulo-graf">Cambio de la temporalidad (2021–2023) y de la tasa (2021–<span data-c="ev_hasta">2024</span>), en puntos</p>
+<div class="grafico" id="g-epa-reforma"></div>
+<p class="nota">Temporalidad: % de asalariados con contrato temporal (EPA, tabla 66050). La temporalidad bajó en todas; la tasa no subió más donde bajó más.</p>
+</section>
+
 <section id="serie">
-<h2><span class="num">13.</span>El bache de 2020: más cuotas, no menos</h2>
+<h2><span class="num">14.</span>El bache de 2020: más cuotas, no menos</h2>
 <p class="entradilla">En 2020 la tasa bajó del <span data-c="e20_t19">9,9 %</span> al <span data-c="e20_t20">9,7 %</span>. Pero las declaraciones con cuota <b>subieron</b> un <span data-c="e20_var_cuota">3,5 %</span>.</p>
 <p>Lo que creció más fue el denominador: las declaraciones con rentas del trabajo, un <span data-c="e20_var_trabajo">5,9 %</span>. En 2020, <span data-c="e20_erte">3,7</span> millones de personas cobraron prestación por ERTE y quienes cobraron a la vez salario y prestación de desempleo pasaron de <span data-c="e20_ad_2019">3,3</span> a <span data-c="e20_ad_2020">6,5</span> millones (modelo 190). Con dos pagadores, mucha más gente quedó obligada a declarar. Con el denominador de 2019, la tasa de 2020 habría sido del <span data-c="e20_t20_den19">10,2 %</span>: <b>la caída es un efecto del denominador, no una pérdida de cuotas</b>.</p>
 <div class="grafico" id="g-2020"></div>
@@ -343,21 +379,23 @@
 </section>
 
 <section id="conclusiones">
-<h2><span class="num">14.</span>Qué significa para la acción sindical</h2>
+<h2><span class="num">15.</span>Qué significa para la acción sindical</h2>
 <p class="entradilla">La cuota que aparece en el IRPF es la de una afiliación de rentas medias, de nacionalidad española, que vive en capitales medianas y en el norte y el interior. Los huecos están justo en el otro lado: el empleo precario, la población extranjera, las grandes áreas metropolitanas y el territorio lejos de las ciudades.</p>
 <div class="nota-metodo"><b>Antes de leer.</b> Son conclusiones a partir de asociaciones, no de causas. Las cifras son un mínimo (quien no declara o no anota la cuota no aparece) y la estadística no tiene ni la edad ni el sector de quien declara.</div>
 
 <h3>Dónde hay margen</h3>
 <ul class="conclusiones">
+  <li><b>La gente joven: el relevo.</b> Es la relación más fuerte de todo el análisis. Donde los asalariados son más jóvenes, se deduce menos cuota (correlación de <span data-c="epa_r_35">−0,76</span> entre comunidades; también entre provincias y en la evolución). La edad da cuenta de cerca de tres cuartas partes de la distancia de Madrid y Cataluña con la media. La tasa se ha sostenido en parte porque las plantillas han envejecido: si las personas jóvenes que entran no se afilian o no anotan la cuota, la base se irá reduciendo (<a href="#epa">sección 13</a>).</li>
   <li><b>El empleo precario y mal pagado.</b> Un tercio de las declaraciones con rentas del trabajo (<span data-c="pf_menos_12_trabajo_fin">33 %</span>) está por debajo de 12.000 €, pero solo el <span data-c="pf_menos_12_cuota_fin">10 %</span> de las que deducen cuota. Es el hueco más grande en número (<a href="#renta">sección 3</a>).</li>
   <li><b>La población extranjera.</b> Son el <span data-c="pf_extranjero_trabajo_fin">7,8 %</span> de las declaraciones con rentas del trabajo y el <span data-c="pf_extranjero_cuota_fin">1,9 %</span> de las que deducen cuota; su tasa es del <span data-c="tasa_extranjero">2,5 %</span>, frente al <span data-c="tasa_nacional">10,8 %</span> (<a href="#nacionalidad">sección 5</a>).</li>
   <li><b>Las grandes áreas metropolitanas.</b> Las seis mayores ciudades tienen una tasa del <span data-c="conc_g6_tasa">8,9 %</span>, frente al <span data-c="conc_cap_tasa">13,4 %</span> de las demás capitales. Madrid (<span data-c="tasa_madrid">8,9 %</span>) y Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) están abajo sin que lo expliquen su renta ni su población extranjera: con su mezcla de rentas deberían estar por encima de la media (<a href="#explicacion">sección 11</a>).</li>
   <li><b>El territorio lejos de las ciudades.</b> A más de 25 km de una capital o ciudad grande, la tasa baja a la zona del <span data-c="conc_dist_25_50">8,6 %</span>–<span data-c="conc_dist_50">8,9 %</span> (<a href="#concentracion">sección 8</a>).</li>
-  <li><b>Los hombres, sobre todo en el norte industrial.</b> La tasa de los hombres baja en las <span data-c="ev_sx_varon_baja">15</span> comunidades; en Asturias, <span data-c="ev_sx_ast_v">−3,1</span> puntos. Es la pérdida que explica casi toda la bajada (<a href="#evolucion-ccaa">sección 12</a>).</li>
+  <li><b>Los hombres.</b> La tasa de los hombres baja en las <span data-c="ev_sx_varon_baja">15</span> comunidades; en Asturias, <span data-c="ev_sx_ast_v">−3,1</span> puntos. Es la pérdida que explica casi toda la bajada, y no se debe a que haya menos empleo industrial: su peso en el empleo masculino ha subido (<a href="#evolucion-ccaa">sección 12</a> y <a href="#epa">sección 13</a>).</li>
 </ul>
 
 <h3>Lo que crece</h3>
-<p>La afiliación que se declara es cada vez más <b>femenina</b>: la tasa de las mujeres sube en <span data-c="ev_sx_mujer_sube">13</span> de 15 comunidades, y ya superan a los hombres en <span data-c="ev_sx_mujer_fin">10</span>. Crece también en el <b>interior</b> (las dos Castillas, La Rioja) y en las islas. La hipótesis más razonable es el peso de los servicios públicos (sanidad, enseñanza, cuidados), pero estos datos no lo pueden comprobar.</p>
+<p>La afiliación que se declara es cada vez más <b>femenina</b>: la tasa de las mujeres sube en <span data-c="ev_sx_mujer_sube">13</span> de 15 comunidades, y ya superan a los hombres en <span data-c="ev_sx_mujer_fin">10</span>. Crece también en el <b>interior</b> (las dos Castillas, La Rioja) y en las islas. La EPA no confirma que sea por el peso de los servicios públicos.</p>
+<p>La <b>reforma laboral de 2022</b> redujo la temporalidad del <span data-c="epa_temp_antes">25,2 %</span> al <span data-c="epa_temp_despues">17,2 %</span>, pero la tasa apenas se ha movido (del <span data-c="epa_tasa_rc_2021">10,0 %</span> al <span data-c="epa_tasa_rc_fin">10,2 %</span>). Más contratos indefinidos no se han traducido, por sí solos, en más cuota: hace falta afiliar.</p>
 
 <h3>Una medida sencilla: que la afiliación anote la cuota</h3>
 <p>La empresa no comunica la cuota a Hacienda y el borrador no la incluye: hay que anotarla a mano (<a href="#normativa">anexo A2</a>). Es un gasto deducible del trabajo, sin límite. Recordarlo a la afiliación en cada campaña de la renta tiene dos efectos: le ahorra impuestos y hace que la estadística se acerque a la afiliación real. Parte de lo que parece poca afiliación en algunos territorios puede ser cuota que no se anota.</p>
@@ -367,7 +405,7 @@
 
 <h3>Lo que haría falta para ir más allá</h3>
 <ul>
-  <li><b>Temporalidad y tamaño de empresa por comunidad</b> (EPA): las candidatas más serias para explicar Madrid y Cataluña.</li>
+  <li><b>Afiliación por edad, persona a persona</b>: la Encuesta Social Europea pregunta por la afiliación junto con la edad, el sector y el contrato. Permitiría comprobar si el efecto de la edad que se ve entre territorios se da también en las personas.</li>
   <li><b>Delegados sindicales por provincia y sindicato</b>, pidiéndolos al Ministerio de Trabajo por el Portal de Transparencia: los que hay están incompletos.</li>
   <li><b>La afiliación de los propios sindicatos</b>, para saber cuánta cuota no se anota y dónde.</li>
 </ul>
@@ -476,9 +514,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796811635"></script>
-<script src="geo_provincias.js?v=1796811635"></script>
-<script src="graficos.js?v=1796811635"></script>
-<script src="app.js?v=1796811635"></script>
+<script src="datos.js?v=1796812587"></script>
+<script src="geo_provincias.js?v=1796812587"></script>
+<script src="graficos.js?v=1796812587"></script>
+<script src="app.js?v=1796812587"></script>
 </body>
 </html>

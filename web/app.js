@@ -418,4 +418,18 @@
     c.addEventListener("click", (e) => e.target.dataset.v && set(e.target.dataset.v));
     G.registrar(() => set(actual));
   }
+
+  // 13. cruce con la EPA
+  const EP = D.epa_cruce;
+  if (EP && document.getElementById("g-epa-edad")) {
+    const fp2 = (v) => (v < 0 ? "\u2212" : "+") + n(Math.abs(v), 1);
+    G.registrar(() => G.dispersion("g-epa-edad", EP.corte.map((r) => ({ x: r.pct_menos_35 * 100, y: r.tasa * 100, etq: r.nombre,
+      grupo: ["13", "09"].includes(r.codigo) ? 1 : 0,
+      tip: `<b>${r.nombre}</b><br>Asalariados de menos de 35 años: ${pct(r.pct_menos_35)}<br>Con cuota: ${pct(r.tasa)}` })),
+      { ejeX: "% de asalariados de menos de 35 años (EPA)", ejeY: "% con cuota sindical", grupos: ["Resto de comunidades", "Madrid y Cataluña"] }));
+    const ref = EP.p3_reforma;
+    G.registrar(() => G.dispersion("g-epa-reforma", ref.comunidades.map((r) => ({ x: r.pct_temporal, y: r.tasa, etq: r.nombre, grupo: 0,
+      tip: `<b>${r.nombre}</b><br>Temporalidad ${ref.antes}–${ref.despues}: ${fp2(r.pct_temporal)} puntos<br>Tasa ${ref.antes}–${EP.hasta}: ${fp2(r.tasa)} puntos` })),
+      { ejeX: `Cambio de la temporalidad, ${ref.antes}–${ref.despues} (puntos)`, ejeY: `Cambio de la tasa, ${ref.antes}–${EP.hasta} (puntos)` }));
+  }
 })();
