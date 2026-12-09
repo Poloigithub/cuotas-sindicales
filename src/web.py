@@ -70,9 +70,49 @@ def rellenar_cifras(html: str, c: dict[str, str]) -> str:
     return re.sub(r"\?v=\d+", f"?v={int(time.time())}", html)  # evita la caché del navegador
 
 
+URL = "https://poloigithub.github.io/cuotas-sindicales/"
+
+
+def metadatos(html: str, c: dict[str, str]) -> str:
+    """Descripción e imagen al compartir el enlace (Open Graph y X), con las cifras del último año.
+    Reescribe el bloque entre <!-- compartir --> y <!-- /compartir -->."""
+    titulo = "¿Quién se desgrava la cuota sindical en España?"
+    desc = (f"{c['decl_cuota_mill']} millones de declaraciones deducen la cuota sindical en el IRPF ({c['año']}), "
+            f"el {c['tasa_rc']} de las que tienen rentas del trabajo. Quién lo hace, dónde y cómo ha cambiado desde 2013: "
+            "renta, sexo, edad y territorio hasta el municipio, con datos de la AEAT, la EPA y la Encuesta Social Europea.")
+    alt = (f"¿Quién se desgrava la cuota sindical? {c['decl_cuota_mill']} millones de declaraciones la deducen "
+           f"({c['año']}). Mapa de España por provincias: más cuota en el norte y el interior, menos en Cataluña.")
+    e = lambda t: t.replace("&", "&amp;").replace('"', "&quot;")
+    bloque = f"""<!-- compartir -->
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{URL}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Cuotas sindicales en el IRPF">
+<meta property="og:url" content="{URL}">
+<meta property="og:title" content="{e(titulo)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:image" content="{URL}miniatura.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(alt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{e(titulo)}">
+<meta name="twitter:description" content="{e(desc)}">
+<meta name="twitter:image" content="{URL}miniatura.png">
+<meta name="twitter:image:alt" content="{e(alt)}">
+<!-- /compartir -->"""
+    if "<!-- compartir -->" in html:
+        return re.sub(r"(?s)<!-- compartir -->.*?<!-- /compartir -->", lambda m: bloque, html)
+    html = re.sub(r'<meta name="description" content="[^"]*">\n', "", html, count=1)
+    return html.replace('<meta name="author" content="@poloi">', '<meta name="author" content="@poloi">\n' + bloque, 1)
+
+
 def main():
     idx = W / "index.html"
-    idx.write_text(rellenar_cifras(idx.read_text(encoding="utf-8"), calcular()), encoding="utf-8")
+    c = calcular()
+    idx.write_text(metadatos(rellenar_cifras(idx.read_text(encoding="utf-8"), c), c), encoding="utf-8")
     d = json.loads((W / "datos.json").read_text())
     prov = gpd.read_file(GEO / "es_provincias.topojson", layer="provinces")
     gp, alto, caja = _proyectar(prov, 0.01)

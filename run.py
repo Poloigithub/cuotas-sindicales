@@ -44,6 +44,7 @@ PROCESADO = [
     ["src/ess_contraste.py"],  # necesita el proyecto hermano ~/Documents/sindicacion; si no está, no hace nada
     ["src/cifras.py"],
     ["src/web.py"],
+    ["src/miniatura.py"],
     ["src/geo_cp.py"],
 ]
 TESTS = [["-m", "pytest", "-q", "tests"]]
