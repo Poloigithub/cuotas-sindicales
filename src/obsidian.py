@@ -88,7 +88,7 @@ def main(actualizar=False):
 
 Análisis de las cuotas sindicales deducidas en el IRPF (AEAT, 2013–2024): evolución, perfil
 (renta, sexo, nacionalidad), territorio, y comparación con la EPA y la afiliación de la OCDE.
-Incluye una profundización: denominador del modelo 190, delegados sindicales, descomposición
+Incluye una profundización: denominador del modelo 190, delegados sindicales, afiliación de CCOO por comunidades, descomposición
 por renta y nacionalidad, modelo municipal con autocorrelación espacial, efecto ERTE de 2020
 y convergencia entre comunidades.
 

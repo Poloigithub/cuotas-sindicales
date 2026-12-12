@@ -20,7 +20,7 @@ Fuentes: AEAT (Estadística de los declarantes del IRPF; estadística por munici
 11. **El mapa es estable desde 2013.** Solo Asturias (−1,7 puntos) y Aragón (−1,4) bajan más de un punto; Castilla y León es la única que sube claramente (+1,2).
 12. **Municipios: ciudades industriales arriba, coronas ricas abajo.** Entre los municipios con más de 20.000 declaraciones, Avilés (20,3 %), Algeciras (19,8 %) y Burgos (19,1 %) encabezan; Olot (3,5 %), Vic (3,9 %) y Pozuelo de Alarcón (4,1 %) cierran. Madrid capital, 7,8 %; Barcelona, 6,5 %.
 13. **Madrid y Cataluña no están abajo por declarar menos, ni por su renta.** Sobre personas asalariadas (modelo 190) quedan en el 9,5 % y el 8,0 % (régimen común, 11,0 %). Con la tasa nacional de cada tramo de renta tendrían un 11,4 % y un 11,2 %: por encima de la media. Tampoco por su población extranjera: entre las declaraciones españolas también están abajo (8,3 % en Cataluña, 9,5 % en Madrid, frente al 10,8 %).
-14. **Cataluña tiene representación, pero poca cuota deducida**: 15,7 delegados sindicales por 1.000 asalariados, más que Madrid (13,1) o Andalucía (12,4). El empleo público acompaña algo a la tasa (correlación de rangos 0,52), pero tampoco lo explica.
+14. **Cataluña tiene representación, pero poca afiliación**: 15,7 delegados sindicales por 1.000 asalariados, más que Madrid (13,1) o Andalucía (12,4). Según la tabla de afiliación de CCOO por comunidades (al corriente de pago, marzo de 2025), CCOO tiene en Cataluña un 17 % menos de afiliados por asalariado que en el resto del régimen común: la tasa baja es sobre todo menos afiliación, y la cuota pagada y no deducida explicaría como mucho 0,8 de los 3 puntos de distancia. El empleo público acompaña algo a la tasa (correlación de rangos 0,52), pero tampoco lo explica.
 15. **En los municipios, la tasa forma manchas** (I de Moran 0,58) y baja donde hay más ocupados extranjeros y más empleo agrario. Lo que el modelo no explica sigue agrupado en el mapa (I = 0,51).
 16. **La caída de 2020 es un efecto del denominador** (ERTE: más gente obligada a declarar). Con el denominador de 2019, la tasa de 2020 habría sido del 10,2 %. Las diferencias entre comunidades no se reducen desde 2013 (desviación típica de 2,5 puntos).
 17. **Las cuotas se concentran en las capitales medianas, no en las metrópolis.** El 48,3 % de las declaraciones con cuota está en 76 ciudades (capitales y municipios con 50.000 declaraciones del trabajo o más), que tienen el 45,1 % de las declaraciones con rentas del trabajo. Las 40 capitales que no son una de las seis mayores ciudades reúnen el 19,9 % de las cuotas con el 15,1 % de las declaraciones (tasa del 13,4 %); las seis mayores ciudades, el 16,3 % con el 18,7 %. En 39 de 46 provincias la capital supera al resto de su provincia; dentro de cada provincia y con controles, ser capital va con 2,4 puntos más y estar a menos de 10 km de una ciudad, con 2,2; a más de 25 km la ventaja desaparece.
@@ -342,11 +342,29 @@ Cataluña tiene **15,7 delegados por 1.000 asalariados** (modelo 190), más que 
 
 ![Delegados](outputs/figuras/f15_delegados.png)
 
+### Afiliación de CCOO: ¿menos afiliación o cuota sin declarar?
+
+Para separar las dos explicaciones de la tasa baja de Cataluña se usa un dato de afiliación ajeno al IRPF: la tabla interna de CCOO por comunidades (marzo de 2025, afiliados al corriente de pago, misma definición en todas; suma estatal 961.930), recogida en [Afiliación sindical en España](https://poloigithub.github.io/afiliacio-espana/comunidades.html). Asalariados: EPA, media de 2025. Declaraciones con cuota: 2024.
+
+| | Cataluña | Resto del régimen común | Cociente |
+|---|---:|---:|---:|
+| Afiliados de CCOO por 100 asalariados | 4,37 | 5,24 | 0,83 |
+| Declaraciones con cuota por afiliado de CCOO | 2,08 | 2,61 | 0,80 |
+| Declaraciones con cuota por 100 asalariados | 9,1 | 13,7 | 0,66 |
+
+- **La distancia se reparte a partes casi iguales** entre menos afiliación a CCOO (−17 %) y menos declaraciones por afiliado de CCOO (−20 %). Cataluña tiene el 16,3 % de los afiliados de CCOO del régimen común y el 13,4 % de las declaraciones con cuota.
+- **El segundo factor no es todo cuota sin declarar.** CCOO pesa más en el sindicalismo catalán (39,7 % de los delegados en 2025, frente al 35,0 % estatal en 2023); corregido, faltaría alrededor de un 10 %. Castilla-La Mancha tiene la misma proporción (2,04) y una tasa por encima de la media.
+- **Suma de todos los sindicatos.** Afiliados por declaración con cuota: 1,19–1,21 en el resto del régimen común (total estatal estimado menos País Vasco y Navarra); en Cataluña, 1,15–1,31 según la cifra de UGT (cotizantes o no) y los 20.000–50.000 afiliados de sindicatos sin cifra (IAC-USTEC, CSIF, SATSE…). Cociente Cataluña/resto 0,95–1,11, central 1,00–1,07.
+- **Entre comunidades** (15, régimen común), la afiliación a CCOO por asalariado va con las declaraciones por asalariado (correlación 0,87). Cataluña queda 2,1–3,2 puntos por debajo de lo esperado (ponderado o no), solo por detrás de Castilla-La Mancha.
+- **Representación sin afiliación.** CCOO tiene en Cataluña 5,8 afiliados por delegado, frente a unos 9 en España.
+
+**Balance.** La cuota pagada y no deducida sería entre un 0 % y un 10 % de los afiliados: entre 0 y 0,8 de los 3 puntos (1,9 en el caso extremo). El resto es afiliación más baja. Cautelas: salvo CCOO, las cifras de afiliación son autodeclaradas y de calidad desigual; fechas distintas (IRPF 2024, afiliación y asalariados 2025, delegados catalanes 2025 y estatales 2023).
+
 ### Empleo público
 
 Cataluña (14,3 %) y Madrid (16,7 %) son las comunidades con menos asalariados públicos (EPA, 2024). Entre las 15 comunidades la correlación con la tasa es de 0,29 (Pearson) y 0,52 (rangos). Extremadura, con el mayor peso público (31,3 %), queda por debajo de la media.
 
-**Balance.** Ni declarar menos, ni la renta, ni la nacionalidad, ni los delegados explican que Madrid y Cataluña estén abajo; el empleo público acompaña algo. Queda una diferencia territorial propia que estos datos no permiten atribuir (forma de pago de la cuota, asesorías y borrador, tipo de empresa, afiliación).
+**Balance.** Ni declarar menos, ni la renta, ni la nacionalidad, ni los delegados explican que Madrid y Cataluña estén abajo; el empleo público acompaña algo. Queda una diferencia territorial propia. En Cataluña, los datos de afiliación de CCOO indican que es sobre todo afiliación más baja; la cuota pagada y no deducida sería una parte pequeña (ver «Afiliación de CCOO»).
 
 ### Modelo municipal y autocorrelación espacial
 
@@ -487,7 +505,7 @@ Con su estructura de edad se esperaría un 9,7 % en Madrid y un 8,6 % en Catalu�
 Microdatos de España preparados en el proyecto hermano «Perfil de la afiliación sindical en España» (https://poloigithub.github.io/afiliacion-sindical/); aquí solo se usan resultados agregados. Afiliación actual (`mbtru` = 1) de asalariados ocupados de 16 a 64 años, peso `pspwght`, 3.590 entrevistas.
 
 - **El mapa del IRPF refleja afiliación real.** Afiliación ESS 18,0 %. Correlación entre la afiliación ESS y la tasa media del IRPF por comunidad: 0,77 (15 comunidades), 0,58 (10 con 100 entrevistas o más), 0,93 (6 con más muestra).
-- **Madrid y Cataluña, casos distintos.** Madrid, afiliación ESS baja (15,5 %, IC 13 %–19 %). Cataluña, cerca de la media (16,8 %, IC 14 %–20 %) pero última en el IRPF: ratio IRPF/ESS 0,46, frente a 0,50–0,55 en las demás comunidades grandes y 0,58 en Madrid. Indicio de cuota no anotada en Cataluña, con márgenes de error amplios.
+- **Madrid y Cataluña, casos distintos.** Madrid, afiliación ESS baja (15,5 %, IC 13 %–19 %). Cataluña, cerca de la media (16,8 %, IC 14 %–20 %) pero última en el IRPF: ratio IRPF/ESS 0,46, frente a 0,50–0,55 en las demás comunidades grandes y 0,58 en Madrid. Indicio de cuota no anotada en Cataluña, con márgenes de error amplios; los datos de afiliación de CCOO lo limitan a una parte pequeña (sección 5).
 - **Edad: ciclo de vida.** Generación 1965-1979: 10,4 % a los 31 años, 21,9 % a los 48. Generación 1980-1994: 13,6 % a los 37, frente al 10,4 % de la anterior a los 36.
 - **Individuo frente a territorio.** Odds ratios (5.271 casos): sector público 3,2, temporal 0,58, centro de menos de 10 0,46, 16-24 años 0,26, mujer 0,90. Entre comunidades, solo la edad va con la tasa.
 
