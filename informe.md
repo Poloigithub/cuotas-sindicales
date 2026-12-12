@@ -344,7 +344,7 @@ Cataluña tiene **15,7 delegados por 1.000 asalariados** (modelo 190), más que 
 
 ### Afiliación de CCOO: ¿menos afiliación o cuota sin declarar?
 
-Para separar las dos explicaciones de la tasa baja de Cataluña se usa un dato de afiliación ajeno al IRPF: la tabla interna de CCOO por comunidades (marzo de 2025, afiliados al corriente de pago, misma definición en todas; suma estatal 961.930), recogida en [Afiliación sindical en España](https://poloigithub.github.io/afiliacio-espana/comunidades.html). Asalariados: EPA, media de 2025. Declaraciones con cuota: 2024.
+Para separar las dos explicaciones de la tasa baja de Cataluña se usa un dato de afiliación ajeno al IRPF: la tabla interna de CCOO por comunidades (marzo de 2025, afiliados al corriente de pago, misma definición en todas; suma estatal 961.930), publicada con datos confederales en el [informe de afiliación del 13.º Congreso de CCOO de Castilla y León](https://castillayleon.ccoo.es/2ec105268898f03b1212a0cbf3aaf968000054.pdf). Asalariados: EPA, media de 2025. Declaraciones con cuota: 2024.
 
 | | Cataluña | Resto del régimen común | Cociente |
 |---|---:|---:|---:|
@@ -358,7 +358,7 @@ Para separar las dos explicaciones de la tasa baja de Cataluña se usa un dato d
 - **Entre comunidades** (15, régimen común), la afiliación a CCOO por asalariado va con las declaraciones por asalariado (correlación 0,87). Cataluña queda 2,1–3,2 puntos por debajo de lo esperado (ponderado o no), solo por detrás de Castilla-La Mancha.
 - **Representación sin afiliación.** CCOO tiene en Cataluña 5,8 afiliados por delegado, frente a unos 9 en España.
 
-**Balance.** La cuota pagada y no deducida sería entre un 0 % y un 10 % de los afiliados: entre 0 y 0,8 de los 3 puntos (1,9 en el caso extremo). El resto es afiliación más baja. Cautelas: salvo CCOO, las cifras de afiliación son autodeclaradas y de calidad desigual; fechas distintas (IRPF 2024, afiliación y asalariados 2025, delegados catalanes 2025 y estatales 2023).
+**Balance.** La cuota pagada y no deducida sería entre un 0 % y un 10 % de los afiliados: entre 0 y 0,8 de los 3 puntos (1,9 en el caso extremo). El resto es afiliación más baja. Delegados: Cataluña, [Memòria de CCOO de Catalunya 2025](https://www.ccoo.cat/wp-content/uploads/2026/07/memoria-ccoo-catalunya-2025.pdf) (25.319 de 63.751); España, cómputo del Ministerio a 31/12/2023 en la [Gaceta Sindical de CCOO n.º 516](https://www.ccoo.es/5a1c113443d473fdb757319fa0989caa000001.pdf) (104.206 de 297.874). Cautelas: salvo CCOO, las cifras de afiliación son autodeclaradas y de calidad desigual; fechas distintas (IRPF 2024, afiliación y asalariados 2025, delegados catalanes 2025 y estatales 2023).
 
 ### Empleo público
 
