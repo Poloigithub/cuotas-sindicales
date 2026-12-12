@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://poloigithub.github.io/cuotas-sindicales/miniatura.png">
 <meta name="twitter:image:alt" content="¿Quién se desgrava la cuota sindical? 2,28 millones de declaraciones la deducen (2024). Mapa de España por provincias: más cuota en el norte y el interior, menos en Cataluña.">
 <!-- /compartir -->
-<link rel="stylesheet" href="estilos.css?v=1796818643">
+<link rel="stylesheet" href="estilos.css?v=1797088268">
 </head>
 <body>
 <nav class="indice" aria-label="Secciones">
@@ -72,7 +72,7 @@
 <ul class="claves">
   <li><b>Norte alto, Mediterráneo y Madrid bajos.</b> Cantabria, La Rioja, Asturias y Castilla y León están en el 14 % o más; Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) y Madrid (<span data-c="tasa_madrid">8,9 %</span>) son las comunidades más bajas. Burgos (<span data-c="tasa_burgos">17,1 %</span>) y Palencia (16,5 %) encabezan las provincias; Girona (<span data-c="tasa_girona">5,5 %</span>) es la última.</li>
   <li><b>Las cuotas se concentran en las capitales medianas, no en las metrópolis.</b> Las 40 capitales de provincia que no son una de las seis mayores ciudades reúnen el <span data-c="conc_cap_cuota">19,9 %</span> de las declaraciones con cuota con solo el <span data-c="conc_cap_trab">15,1 %</span> de las declaraciones con rentas del trabajo. Madrid, Barcelona y las otras cuatro mayores ciudades quedan por debajo de su peso. <a href="#concentracion">Sección 8</a>.</li>
-  <li><b>Madrid y Cataluña no están abajo por declarar menos ni por su renta</b>: con su mezcla de rentas deberían estar por encima de la media. Por nacionalidad, su población extranjera tampoco lo explica; pero por <b>lugar de nacimiento</b> son, tras Baleares, las comunidades con más población nacida fuera, y eso, junto con la edad, da cuenta de alrededor de un tercio de su distancia. Cataluña tiene más delegados sindicales por asalariado que Madrid o Andalucía. <a href="#explicacion">Ver sección 11</a>.</li>
+  <li><b>Madrid y Cataluña no están abajo por declarar menos ni por su renta</b>: con su mezcla de rentas deberían estar por encima de la media. En Cataluña, según los datos de afiliación de CCOO, la tasa baja es sobre todo menos afiliación; la cuota sin declarar explicaría como mucho un punto. Por nacionalidad, su población extranjera tampoco lo explica; pero por <b>lugar de nacimiento</b> son, tras Baleares, las comunidades con más población nacida fuera, y eso, junto con la edad, da cuenta de alrededor de un tercio de su distancia. Cataluña tiene más delegados sindicales por asalariado que Madrid o Andalucía. <a href="#explicacion">Ver sección 11</a>.</li>
   <li><b>Lo que más pesa es la edad.</b> Donde los asalariados son más jóvenes, se deduce menos cuota (correlación de <span data-c="epa_r_35">−0,76</span> con el % de menores de 35 años). Madrid y Cataluña tienen de las plantillas más jóvenes, y eso da cuenta de unas tres cuartas partes de su distancia con la media. El sector, la temporalidad o el tamaño de empresa apenas se relacionan con la tasa. <a href="#epa">Sección 13</a>.</li>
 </ul>
 <p class="claves-etq">Cómo evoluciona</p>
@@ -316,11 +316,25 @@
 <div class="grafico" id="g-delegados"></div>
 <p class="nota">Delegados con mandato vigente a 31/12/2024, datos del Ministerio de Trabajo obtenidos por el Portal de Transparencia y publicados por <a href="https://theobjective.com/economia/2025-04-20/espana-320882-delegados-sindicales-cataluna-andalucia/">The Objective (20/04/2025)</a>. Para Aragón, Canarias, Castilla-La Mancha y Murcia solo se publicó un índice delegados/población; el recuento se estima con la población del INE. Faltan Asturias, Baleares, Castilla y León y Galicia. Asalariados: modelo 190, 2024.</p>
 
+<h3>¿Se afilian menos o declaran menos la cuota?</h3>
+<p>Para separar las dos cosas hace falta un dato de afiliación que no venga del IRPF. El mejor que existe es la tabla interna de afiliación de CCOO por comunidades (marzo de 2025, afiliados al corriente de pago, con la misma definición en todas partes). Comparando Cataluña con el resto de comunidades de régimen común:</p>
+<table class="datos">
+<thead><tr><th></th><th>Cataluña</th><th>Resto</th><th>Diferencia</th></tr></thead>
+<tbody>
+<tr><td>Afiliados de CCOO por cada 100 asalariados</td><td>4,4</td><td>5,2</td><td>−17 %</td></tr>
+<tr><td>Declaraciones con cuota por cada afiliado de CCOO</td><td>2,1</td><td>2,6</td><td>−20 %</td></tr>
+</tbody>
+</table>
+<p><b>La mayor parte es afiliación más baja.</b> CCOO tiene en Cataluña un 17 % menos de afiliados por asalariado que en el resto, según sus propios datos, sin pasar por el IRPF.</p>
+<p><b>Una parte pequeña podría ser cuota sin declarar.</b> Cada afiliado de CCOO «arrastra» menos declaraciones en Cataluña, pero en parte porque allí CCOO pesa más dentro del sindicalismo: tiene el 40 % de los delegados, frente al 35 % en España. Castilla-La Mancha, donde CCOO también es fuerte, tiene la misma proporción y una tasa por encima de la media. Y sumando todos los sindicatos con dato, Cataluña tiene casi los mismos afiliados por cada declaración con cuota que el resto. Lo que queda es compatible con que no se deduzca entre un 0 % y un 10 % de las cuotas: como mucho, unos 0,8 de los 3 puntos que separan a Cataluña (<span data-c="tasa_cataluña">7,7 %</span>) del resto (10,7 %).</p>
+<p><b>Lo llamativo es otra cosa.</b> Cataluña tiene más delegados por asalariado que Madrid o Andalucía, pero pocos afiliados detrás de cada uno: CCOO tiene allí 5,8 afiliados por delegado, frente a unos 9 en el conjunto de España. Mucha representación y poca base que cotice.</p>
+<div class="nota-metodo"><b>Cautelas.</b> Salvo la tabla de CCOO, las cifras de afiliación las dan los propios sindicatos y su calidad es desigual. En Cataluña faltan los afiliados de IAC-USTEC, CSIF, SATSE y otros, y no se sabe si la cifra de UGT de Catalunya es de cotizantes. Las fechas tampoco coinciden: IRPF de 2024, afiliación de 2025, delegados catalanes de 2025 y estatales de 2023. Detalle y fuentes en <a href="https://poloigithub.github.io/afiliacio-espana/comunidades.html">Afiliación sindical en España</a>.</div>
+
 <h3>¿Pesa el empleo público?</h3>
 <p>Algo. Cataluña y Madrid son las comunidades con menos asalariados públicos (EPA), y entre las 15 comunidades la relación con la tasa es positiva (correlación de <span data-c="pub_r">0,29</span>; de rangos, <span data-c="pub_rho">0,52</span>). Pero Extremadura, con el mayor peso del empleo público, está por debajo de la media.</p>
 <h3>¿Y la edad?</h3>
 <p>Es, con el lugar de nacimiento (ver arriba), lo que más se acerca. Madrid y Cataluña tienen de los asalariados más jóvenes de España (<span data-c="epa_35_madrid">28,5 %</span> y <span data-c="epa_35_cataluna">30,0 %</span> de menores de 35 años, frente al <span data-c="epa_35_media">26,0 %</span> de media), y entre comunidades la edad es lo que más va con la tasa. Con su estructura de edad, se esperaría un <span data-c="epa_esp_madrid">9,7 %</span> en Madrid y un <span data-c="epa_esp_cataluna">8,6 %</span> en Cataluña: cerca de tres cuartas partes de su distancia con la media. En cambio, la temporalidad, la jornada parcial y el tamaño de empresa no lo explican: Madrid y Cataluña tienen menos temporalidad que la media (<a href="#epa">sección 13</a>).</p>
-<div class="nota-metodo"><b>Lo que queda.</b> Ni la renta, ni declarar menos, ni los delegados, ni la estructura del empleo explican por qué en Madrid y Cataluña se deduce menos. La edad de los asalariados y el peso de la población nacida fuera dan cuenta de una parte (alrededor de un tercio en los municipios), y son asociaciones, no pruebas. Del resto pueden pesar la forma de pagar la cuota, el uso de asesorías y del borrador o la afiliación misma. Son hipótesis, no resultados.</div>
+<div class="nota-metodo"><b>Lo que queda.</b> Ni la renta, ni declarar menos, ni los delegados, ni la estructura del empleo explican por qué en Madrid y Cataluña se deduce menos. La edad de los asalariados y el peso de la población nacida fuera dan cuenta de una parte (alrededor de un tercio en los municipios), y son asociaciones, no pruebas. En Cataluña, los datos de afiliación de CCOO indican que el resto es sobre todo afiliación más baja; la cuota pagada y no deducida sería como mucho una parte pequeña. Por qué se afilia menos, con tanta representación en las empresas, sigue sin respuesta.</div>
 </section>
 
 <header class="bloque" id="bloque-evolucion"><span class="bloque-num">Bloque III</span><span class="bloque-tit">Cómo evoluciona, 2013–2024</span></header>
@@ -402,7 +416,7 @@
 <p class="titulo-graf">Afiliación según la ESS (<span data-c="ess_desde">2014</span>–<span data-c="ess_hasta">2023</span>) y % con cuota en el IRPF, por comunidad</p>
 <div class="grafico" id="g-ess-ccaa"></div>
 <p class="nota">ESS: asalariados ocupados de 16 a 64 años, rondas 7 a 11, peso <i>pspwght</i>. IRPF: media de la tasa de <span data-c="ess_desde">2014</span>–<span data-c="ev_hasta">2024</span>. Los puntos verdes, sin nombre, son comunidades con menos de 100 entrevistas (intervalos muy amplios); su dato aparece al pasar por encima. Los niveles no son comparables (la ESS divide por personas asalariadas, el IRPF por declaraciones): solo se comparan las posiciones.</p>
-<p><b>2. Madrid y Cataluña no son el mismo caso.</b> Según la ESS, la afiliación en Madrid es baja (<span data-c="ess_madrid">15,5 %</span>, entre el <span data-c="ess_madrid_inf">13 %</span> y el <span data-c="ess_madrid_sup">19 %</span>): su tasa baja en el IRPF parece real. Cataluña, en cambio, está cerca de la media en la ESS (<span data-c="ess_cataluna">16,8 %</span>, entre el <span data-c="ess_cataluna_inf">14 %</span> y el <span data-c="ess_cataluna_sup">20 %</span>) y es la última en el IRPF. Por cada punto de afiliación de la ESS, en Cataluña se deducen <span data-c="ess_ratio_cataluna">0,46</span> puntos de cuota, menos que en las demás comunidades con muestra grande (entre <span data-c="ess_ratio_otros_min">0,50</span> y <span data-c="ess_ratio_otros_max">0,55</span>; Madrid, <span data-c="ess_ratio_madrid">0,58</span>). Puede haber en Cataluña una parte de cuota que no se anota en la declaración. Es un indicio, no una prueba: los márgenes de error de la ESS son amplios.</p>
+<p><b>2. Madrid y Cataluña no son el mismo caso.</b> Según la ESS, la afiliación en Madrid es baja (<span data-c="ess_madrid">15,5 %</span>, entre el <span data-c="ess_madrid_inf">13 %</span> y el <span data-c="ess_madrid_sup">19 %</span>): su tasa baja en el IRPF parece real. Cataluña, en cambio, está cerca de la media en la ESS (<span data-c="ess_cataluna">16,8 %</span>, entre el <span data-c="ess_cataluna_inf">14 %</span> y el <span data-c="ess_cataluna_sup">20 %</span>) y es la última en el IRPF. Por cada punto de afiliación de la ESS, en Cataluña se deducen <span data-c="ess_ratio_cataluna">0,46</span> puntos de cuota, menos que en las demás comunidades con muestra grande (entre <span data-c="ess_ratio_otros_min">0,50</span> y <span data-c="ess_ratio_otros_max">0,55</span>; Madrid, <span data-c="ess_ratio_madrid">0,58</span>). Podría haber en Cataluña una parte de cuota que no se anota en la declaración, pero los datos de afiliación de CCOO la limitan a una parte pequeña (<a href="#explicacion">sección 11</a>): la afiliación catalana también es baja según el propio sindicato. Los márgenes de error de la ESS son amplios.</p>
 <p><b>3. La edad es ciclo de vida, no generación.</b> La generación nacida entre 1965 y 1979 tenía una afiliación del <span data-c="ess_c65_2002">10,4 %</span> a los <span data-c="ess_c65_2002_edad">31</span> años y del <span data-c="ess_c65_2020">21,9 %</span> a los <span data-c="ess_c65_2020_edad">48</span>. La de 1980-1994, a una edad parecida, está igual o por encima: <span data-c="ess_c80_2023">13,6 %</span> a los <span data-c="ess_c80_2023_edad">37</span> años, frente al <span data-c="ess_c65_2008">10,4 %</span> de la anterior a los <span data-c="ess_c65_2008_edad">36</span>.</p>
 <p class="titulo-graf">Afiliación según la ESS por generación y edad media</p>
 <div class="grafico" id="g-ess-cohortes"></div>
@@ -551,9 +565,9 @@
 </section>
 <footer>Datos: AEAT, INE, OCDE, BOE. Elaboración propia.</footer>
 </main>
-<script src="datos.js?v=1796818643"></script>
-<script src="geo_provincias.js?v=1796818643"></script>
-<script src="graficos.js?v=1796818643"></script>
-<script src="app.js?v=1796818643"></script>
+<script src="datos.js?v=1797088268"></script>
+<script src="geo_provincias.js?v=1797088268"></script>
+<script src="graficos.js?v=1797088268"></script>
+<script src="app.js?v=1797088268"></script>
 </body>
 </html>
